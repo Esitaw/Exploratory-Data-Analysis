@@ -1,0 +1,1201 @@
+order_id,order_date,customer_name,customer_city,product_name,category,unit_price,quantity,discount_percent,total_amount,payment_method,order_status,sales_rep
+ORD-00001,2024-11-06,Cody Goodwin,Bacoor,Cyberpunk 2077,PC Game,1716.75,3,0,5150.25,GCash,Completed,Paolo Mendoza
+ORD-00002,2025-04-26,Steven Richardson,Caloocan,AMD RX 7800 XT,GPU,28372.07,1,0,28372.07,Cash,Completed,Carlos Reyes
+ORD-00003,2024-08-20,Theresa Morgan,Mandaluyong,be quiet! Dark Rock Pro 4,CPU Cooler,4758.31,3,10,12847.44,Cash,Completed,Miguel Torres
+ORD-00004,2025-09-28,Elizabeth Huber,Makati,Keychron Q1 Pro,Gaming Keyboard,9042.48,1,15,7686.11,Maya,Completed,Ana Bautista
+ORD-00005,2024-06-11,Kari Taylor,Pasig,Razer BlackWidow V4 Pro,Gaming Keyboard,7239.99,2,0,14479.98,Cash,Completed,Miguel Torres
+ORD-00006,2026-01-10,Rachael Smith,Taguig,Keychron Q1 Pro,Gaming Keyboard,9005.41,3,0,27016.23,GCash,Refunded,Paolo Mendoza
+ORD-00007,2024-07-17,Renee Price,Quezon City,Crucial P5 Plus 2TB,SSD,8121.13,2,10,14618.03,GCash,Completed,Ana Bautista
+ORD-00008,2025-11-28,James Freeman,Makati,Razer BlackWidow V4 Pro,Gaming Keyboard,8233.37,1,20,6586.7,Debit Card,Completed,Liza Aquino
+ORD-00009,2024-05-24,Kevin Medina,Dasmarinas,Kingston Fury 64GB DDR5,RAM,16052.65,3,0,48157.95,Bank Transfer,Shipped,Maria Santos
+ORD-00010,2026-01-28,Amy Santana,Makati,"Samsung Odyssey G7 27""",Monitor,22662.66,1,0,22662.66,Bank Transfer,Completed,Paolo Mendoza
+ORD-00011,2025-12-02,Audrey Lowe,Imus,Gigabyte B650 AORUS,Motherboard,15069.99,1,0,15069.99,Credit Card,Shipped,Ramon Flores
+ORD-00012,2024-09-16,Edwin Randolph,Dasmarinas,Samsung 990 Pro 2TB,SSD,8834.83,3,15,22528.82,Debit Card,Completed,Ramon Flores
+ORD-00013,2025-06-16,Sandra Morrison,Caloocan,Corsair TC100 Relaxed,Gaming Chair,7771.45,1,0,7771.45,Credit Card,Shipped,Grace Villanueva
+ORD-00014,2025-04-04,Claudia Brown,Quezon City,Thermaltake Toughpower 850W,Power Supply,6059.46,1,0,6059.46,Installment,Completed,Carlos Reyes
+ORD-00015,2025-07-27,Daniel Dennis,Antipolo,Sony WH-1000XM5,Gaming Headset,17512.67,1,20,14010.14,GCash,Pending,Ramon Flores
+ORD-00016,2025-12-04,Jessica Ramirez,Las Pinas,Thermaltake Toughpower 850W,Power Supply,6596.51,3,0,19789.53,GCash,Refunded,Maria Santos
+ORD-00017,2025-04-09,Danielle Nguyen,Cebu City,FIFA 24,PC Game,2337.79,3,0,7013.37,Debit Card,Completed,Carlos Reyes
+ORD-00018,2025-04-19,Cole Carroll,Las Pinas,SteelSeries Rival 650,Gaming Mouse,3835.24,1,10,3451.72,Bank Transfer,Cancelled,Miguel Torres
+ORD-00019,2025-11-30,Michael Johnson,Caloocan,HyperX Cloud Alpha Wireless,Gaming Headset,7289.42,1,0,7289.42,Installment,Shipped,Paolo Mendoza
+ORD-00020,2024-07-08,Jodi Craig,Pasig,Secretlab Titan Evo 2022,Gaming Chair,22876.52,2,0,45753.04,Installment,Completed,Miguel Torres
+ORD-00021,2024-09-08,Jeffrey Clark,Mandaluyong,ASUS ROG Maximus Z790,Motherboard,31556.18,3,0,94668.54,Installment,Completed,Maria Santos
+ORD-00022,2025-09-21,Kevin Meyers,Caloocan,Corsair K100 RGB,Gaming Keyboard,10116.31,1,15,8598.86,Maya,Completed,Miguel Torres
+ORD-00023,2025-05-22,Christopher Morgan,Bacoor,DeepCool AK620,CPU Cooler,3547.15,1,10,3192.44,Maya,Shipped,Miguel Torres
+ORD-00024,2024-12-19,Robin Marshall,Davao City,Seasonic Focus GX 750W,Power Supply,6602.15,3,5,18816.13,GCash,Completed,Liza Aquino
+ORD-00025,2024-06-11,Michael Miller,Bacoor,AMD Ryzen 7 7700X,CPU,20661.76,3,0,61985.28,Bank Transfer,Completed,Carlos Reyes
+ORD-00026,2024-08-03,Tyler Drake,Makati,ASUS ROG Maximus Z790,Motherboard,34746.02,2,0,69492.04,Bank Transfer,Completed,Jenny Castro
+ORD-00027,2025-10-30,Frances Cannon,Imus,MSI PRO B660M,Motherboard,7273.85,3,10,19639.39,Debit Card,Completed,Ramon Flores
+ORD-00028,2026-02-08,Ryan Gray,Mandaluyong,ASUS ROG Maximus Z790,Motherboard,30865.27,2,0,61730.54,Installment,Completed,Carlos Reyes
+ORD-00029,2025-03-07,Robert Vance,Davao City,Cyberpunk 2077,PC Game,1726.37,3,20,4143.29,Maya,Cancelled,Ana Bautista
+ORD-00030,2024-11-04,Christopher Sims,Las Pinas,NZXT Kraken Z73,CPU Cooler,8739.25,1,0,8739.25,GCash,Completed,Jenny Castro
+ORD-00031,2024-09-22,Brandon Ochoa,Quezon City,Corsair K100 RGB,Gaming Keyboard,9164.52,3,10,24744.2,Installment,Shipped,Ana Bautista
+ORD-00032,2024-05-11,Brenda Solis,Manila,TeamGroup T-Force 32GB DDR4,RAM,7159.92,1,20,5727.94,Maya,Completed,Ramon Flores
+ORD-00033,2026-03-11,Tanner Perez,Bacoor,AMD Ryzen 9 7950X,CPU,37611.66,2,0,75223.32,Installment,Completed,Paolo Mendoza
+ORD-00034,2024-11-26,Megan Griffin,Antipolo,Call of Duty MW3,PC Game,2725.01,3,0,8175.03,Bank Transfer,Refunded,Paolo Mendoza
+ORD-00035,2024-12-26,David Chandler,Paranaque,AMD Ryzen 5 7600X,CPU,13958.57,1,10,12562.71,Installment,Completed,Paolo Mendoza
+ORD-00036,2024-09-29,Alexandra Turner,Antipolo,Corsair Vengeance 32GB DDR5,RAM,9299.99,1,20,7439.99,GCash,Completed,Ana Bautista
+ORD-00037,2024-08-08,David Martinez,Manila,Corsair RM1000x 1000W,Power Supply,10366.77,3,0,31100.31,Cash,Pending,Maria Santos
+ORD-00038,2026-04-07,Nathan Caldwell,Bacoor,Thermaltake Toughpower 850W,Power Supply,6208.7,2,0,12417.4,Credit Card,Completed,Ana Bautista
+ORD-00039,2025-11-13,Nicole Elliott,Paranaque,Kingston KC3000 1TB,SSD,5332.97,3,0,15998.91,Installment,Completed,Maria Santos
+ORD-00040,2025-04-18,Jennifer Hanson,Davao City,AMD Ryzen 9 7950X,CPU,39640.61,3,0,118921.83,Cash,Completed,Miguel Torres
+ORD-00041,2025-03-13,Raymond King,Mandaluyong,Kingston Fury 64GB DDR5,RAM,17314.07,1,0,17314.07,Installment,Completed,Paolo Mendoza
+ORD-00042,2025-02-07,Rachel Andrews,Las Pinas,SteelSeries Rival 650,Gaming Mouse,3646.13,3,10,9844.55,Cash,Completed,Miguel Torres
+ORD-00043,2025-08-27,Randy Lewis,Quezon City,Secretlab Titan Evo 2022,Gaming Chair,23998.47,1,0,23998.47,Bank Transfer,Completed,Paolo Mendoza
+ORD-00044,2024-12-27,Sara Schultz,Dasmarinas,Kingston Fury 64GB DDR5,RAM,15876.22,1,15,13494.79,Bank Transfer,Completed,Miguel Torres
+ORD-00045,2026-04-20,Anna Pearson,Las Pinas,NZXT Kraken Z73,CPU Cooler,8889.01,1,0,8889.01,Credit Card,Pending,Carlos Reyes
+ORD-00046,2025-05-02,Susan Middleton,Mandaluyong,Intel Core i5-14600K,CPU,17050.69,3,0,51152.07,Cash,Completed,Ramon Flores
+ORD-00047,2026-03-10,Mr. Devon Long,Las Pinas,Noctua NH-D15,CPU Cooler,5317.3,3,0,15951.9,Credit Card,Completed,Grace Villanueva
+ORD-00048,2026-04-08,Scott Butler,Paranaque,be quiet! Dark Rock Pro 4,CPU Cooler,4565.11,1,0,4565.11,Installment,Completed,Carlos Reyes
+ORD-00049,2025-05-26,Tonya Hopkins,Imus,Herman Miller Embody,Gaming Chair,83428.48,1,15,70914.21,Cash,Completed,Ramon Flores
+ORD-00050,2025-02-24,Scott Owens,Imus,"Samsung Odyssey G7 27""",Monitor,23955.02,1,20,19164.02,Installment,Completed,Jose Dela Cruz
+ORD-00051,2025-04-23,Larry Bates,Taguig,Corsair TC100 Relaxed,Gaming Chair,7629.74,3,0,22889.22,Installment,Shipped,Ana Bautista
+ORD-00052,2025-09-30,Pamela Carpenter,Las Pinas,WD Black SN850X 1TB,SSD,6408.64,1,5,6088.21,Debit Card,Cancelled,Ana Bautista
+ORD-00053,2026-03-02,Brianna Buck,Davao City,ASUS TUF B760M,Motherboard,9022.04,1,0,9022.04,Debit Card,Completed,Liza Aquino
+ORD-00054,2024-12-17,Sue Sandoval,Taguig,Samsung 990 Pro 2TB,SSD,9855.3,2,0,19710.6,Bank Transfer,Pending,Paolo Mendoza
+ORD-00055,2025-06-06,Richard Cook,Makati,Seagate Barracuda 4TB,HDD,3869.21,2,0,7738.42,GCash,Pending,Maria Santos
+ORD-00056,2025-08-05,Sarah Walsh,Caloocan,"Dell S2722DGM 27""",Monitor,14025.94,2,5,26649.29,GCash,Pending,Ramon Flores
+ORD-00057,2025-04-03,Joe Shannon,Caloocan,AndaSeat Kaiser 3,Gaming Chair,17613.21,1,15,14971.23,Installment,Completed,Paolo Mendoza
+ORD-00058,2026-01-19,Meghan Cortez,Antipolo,GTA V Premium,PC Game,1205.56,1,15,1024.73,Credit Card,Cancelled,Maria Santos
+ORD-00059,2024-10-26,James Dillon,Bacoor,SteelSeries Rival 650,Gaming Mouse,3591.24,3,5,10235.03,Credit Card,Completed,Paolo Mendoza
+ORD-00060,2025-06-27,Nancy Jones,Cebu City,G.Skill Trident Z 16GB DDR4,RAM,4558.8,2,15,7749.96,Cash,Shipped,Grace Villanueva
+ORD-00061,2025-02-18,Sean Rojas,Taguig,Kingston KC3000 1TB,SSD,5677.05,1,0,5677.05,Installment,Completed,Grace Villanueva
+ORD-00062,2024-12-01,Nathan Jones,Mandaluyong,ASUS ROG Swift PG279QM,Monitor,32631.94,2,15,55474.3,Installment,Completed,Jose Dela Cruz
+ORD-00063,2025-05-12,Aaron Massey,Imus,Cyberpunk 2077,PC Game,1786.62,5,0,8933.1,Maya,Completed,Miguel Torres
+ORD-00064,2024-06-03,Ethan Holmes,Antipolo,MSI MEG Z790 ACE,Motherboard,27218.89,1,0,27218.89,Installment,Refunded,Maria Santos
+ORD-00065,2024-05-09,Chloe Parrish,Taguig,Corsair 4000D Airflow,PC Case,6497.52,3,0,19492.56,Debit Card,Shipped,Ramon Flores
+ORD-00066,2024-07-10,Hector Hamilton,Paranaque,MSI MEG Z790 ACE,Motherboard,29355.44,1,20,23484.35,GCash,Cancelled,Ramon Flores
+ORD-00067,2025-09-02,Rachel Roberts,Caloocan,MSI MEG Z790 ACE,Motherboard,29977.26,3,10,80938.6,Maya,Completed,Maria Santos
+ORD-00068,2026-01-21,Robert Parker,Antipolo,NZXT H510 Flow,PC Case,5886.17,3,10,15892.66,Credit Card,Refunded,Jenny Castro
+ORD-00069,2025-10-06,Ryan Poole,Bacoor,BenQ MOBIUZ EX2710Q,Monitor,16224.18,3,5,46238.91,Installment,Cancelled,Jenny Castro
+ORD-00070,2025-01-24,Amy Taylor,Caloocan,Fractal Design Torrent,PC Case,9564.9,3,0,28694.7,Debit Card,Shipped,Ana Bautista
+ORD-00071,2026-01-02,Shari Hubbard,Pasig,Kingston KC3000 1TB,SSD,5288.92,2,0,10577.84,Cash,Completed,Maria Santos
+ORD-00072,2025-05-25,Glenda Reilly,Quezon City,G.Skill Trident Z 16GB DDR4,RAM,4431.1,3,0,13293.3,Debit Card,Shipped,Ramon Flores
+ORD-00073,2025-09-17,Jocelyn Bennett,Taguig,Seagate IronWolf 8TB,HDD,9688.94,1,0,9688.94,Installment,Shipped,Grace Villanueva
+ORD-00074,2025-04-05,Kimberly Lam,Pasig,Logitech G Pro X Superlight 2,Gaming Mouse,5931.8,3,5,16905.63,Credit Card,Completed,Ramon Flores
+ORD-00075,2024-09-29,Shannon Torres,Paranaque,Logitech G535,Gaming Headset,5153.67,3,10,13914.91,Maya,Shipped,Jenny Castro
+ORD-00076,2025-10-29,Brendan Ferguson,Dasmarinas,Gigabyte B650 AORUS,Motherboard,14215.26,1,5,13504.5,Installment,Completed,Ramon Flores
+ORD-00077,2024-09-30,Jeffery Singleton,Paranaque,Razer DeathAdder V3 Pro,Gaming Mouse,5165.16,1,10,4648.64,Debit Card,Completed,Grace Villanueva
+ORD-00078,2025-04-25,Heather Myers,Cebu City,LG 27GN950-B 4K 144Hz,Monitor,26952.58,2,0,53905.16,GCash,Cancelled,Miguel Torres
+ORD-00079,2025-11-21,Kayla Santos,Taguig,Seasonic Focus GX 750W,Power Supply,6381.37,2,0,12762.74,Credit Card,Shipped,Ramon Flores
+ORD-00080,2026-01-17,Amber Mcdonald,Pasig,Samsung 990 Pro 2TB,SSD,9184.91,3,10,24799.26,Maya,Completed,Maria Santos
+ORD-00081,2025-02-22,Peter Reyes,Antipolo,Keychron Q1 Pro,Gaming Keyboard,9036.65,1,0,9036.65,Maya,Shipped,Ana Bautista
+ORD-00082,2025-04-19,Alexandra Perez,Makati,TeamGroup T-Force 32GB DDR4,RAM,7352.93,3,0,22058.79,Installment,Completed,Liza Aquino
+ORD-00083,2026-03-07,Tiffany Li,Las Pinas,Crucial 16GB DDR4,RAM,3643.8,3,15,9291.69,Maya,Completed,Miguel Torres
+ORD-00084,2025-02-21,Andrea Wall,Taguig,AMD RX 7800 XT,GPU,26707.85,2,10,48074.13,Debit Card,Pending,Ana Bautista
+ORD-00085,2024-10-25,Thomas Hernandez,Imus,AMD RX 7800 XT,GPU,29500.58,3,0,88501.74,Credit Card,Completed,Grace Villanueva
+ORD-00086,2025-04-09,Anita Reyes,Caloocan,Keychron Q1 Pro,Gaming Keyboard,9090.19,3,20,21816.46,Debit Card,Completed,Liza Aquino
+ORD-00087,2025-11-11,Amanda Murphy,Mandaluyong,AMD RX 7800 XT,GPU,29319.68,1,20,23455.74,GCash,Completed,Ramon Flores
+ORD-00088,2025-06-09,Katie Miller,Dasmarinas,WD Red Plus 4TB,HDD,5280.48,2,0,10560.96,Credit Card,Shipped,Grace Villanueva
+ORD-00089,2025-04-11,Renee Diaz,Antipolo,Corsair K100 RGB,Gaming Keyboard,10128.86,2,5,19244.83,Credit Card,Shipped,Liza Aquino
+ORD-00090,2025-01-24,Stephanie Hicks,Davao City,SteelSeries Arctis Nova Pro,Gaming Headset,12895.32,1,0,12895.32,Installment,Cancelled,Jenny Castro
+ORD-00091,2026-01-20,Amber Moore,Pasig,BenQ MOBIUZ EX2710Q,Monitor,16803.65,2,0,33607.3,Maya,Completed,Jenny Castro
+ORD-00092,2024-10-12,Jessica Brown,Bacoor,Gigabyte B650 AORUS,Motherboard,14975.45,2,0,29950.9,Credit Card,Cancelled,Paolo Mendoza
+ORD-00093,2025-04-03,Ann Allen,Mandaluyong,AMD Ryzen 7 7700X,CPU,21844.19,1,0,21844.19,Cash,Shipped,Ana Bautista
+ORD-00094,2026-04-13,William Brewer,Quezon City,Corsair Dark Core RGB Pro,Gaming Mouse,3140.66,2,5,5967.25,Credit Card,Shipped,Ana Bautista
+ORD-00095,2026-04-16,Heidi Schneider,Caloocan,EVGA SuperNOVA 850W,Power Supply,6971.52,3,0,20914.56,Credit Card,Completed,Ramon Flores
+ORD-00096,2026-03-10,Douglas Dean,Makati,HyperX Pulsefire Haste 2,Gaming Mouse,2798.93,3,5,7976.95,Maya,Completed,Maria Santos
+ORD-00097,2025-04-15,Jillian Gordon,Bacoor,Razer DeathAdder V3 Pro,Gaming Mouse,4787.19,3,10,12925.41,Maya,Refunded,Ana Bautista
+ORD-00098,2025-07-11,Amanda Leonard,Makati,ASUS TUF B760M,Motherboard,8923.27,3,20,21415.85,GCash,Completed,Ana Bautista
+ORD-00099,2026-04-24,Elizabeth Wilson,Cebu City,WD Black SN850X 1TB,SSD,6024.79,2,0,12049.58,Credit Card,Shipped,Carlos Reyes
+ORD-00100,2025-04-25,Shirley Norris,Mandaluyong,AMD Ryzen 7 7700X,CPU,19876.41,1,15,16894.95,GCash,Cancelled,Carlos Reyes
+ORD-00101,2024-11-08,Denise Cox,Manila,ASUS ROG Swift PG279QM,Monitor,32653.11,2,0,65306.22,Credit Card,Completed,Jenny Castro
+ORD-00102,2026-01-02,Jennifer Gomez,Manila,NVIDIA RTX 4090,GPU,90909.55,1,10,81818.6,Maya,Pending,Jose Dela Cruz
+ORD-00103,2024-08-18,Nancy Gillespie,Imus,Corsair K100 RGB,Gaming Keyboard,10377.5,1,0,10377.5,Debit Card,Completed,Grace Villanueva
+ORD-00104,2026-04-04,Ashley Murphy,Mandaluyong,BenQ MOBIUZ EX2710Q,Monitor,15741.65,3,5,44863.7,Credit Card,Completed,Grace Villanueva
+ORD-00105,2025-02-01,Madison Miller,Quezon City,Seasonic Focus GX 750W,Power Supply,6729.41,1,10,6056.47,Installment,Refunded,Ana Bautista
+ORD-00106,2024-10-31,Eric Garcia,Caloocan,GTA V Premium,PC Game,1187.64,1,0,1187.64,GCash,Completed,Jose Dela Cruz
+ORD-00107,2025-07-12,Amy Taylor,Davao City,AMD Ryzen 9 7950X,CPU,38667.87,3,5,110203.43,Credit Card,Completed,Miguel Torres
+ORD-00108,2025-05-22,William Hill,Dasmarinas,Corsair Dark Core RGB Pro,Gaming Mouse,2882.03,1,0,2882.03,Cash,Shipped,Ana Bautista
+ORD-00109,2026-04-16,Steven Garcia,Las Pinas,Corsair RM1000x 1000W,Power Supply,9801.0,3,0,29403.0,Maya,Cancelled,Maria Santos
+ORD-00110,2025-05-10,Gordon Mclaughlin,Paranaque,Intel Core i7-14700K,CPU,23515.67,3,15,59964.96,Credit Card,Shipped,Jenny Castro
+ORD-00111,2026-01-01,Mr. Daniel Pollard MD,Caloocan,AMD RX 7900 XTX,GPU,57931.59,3,5,165105.03,Cash,Cancelled,Jenny Castro
+ORD-00112,2025-07-30,Steven Bennett,Makati,Lian Li O11 Dynamic EVO,PC Case,8837.5,2,15,15023.75,GCash,Completed,Maria Santos
+ORD-00113,2026-02-14,Paul Brown,Makati,MSI PRO B660M,Motherboard,7785.51,1,20,6228.41,Cash,Pending,Carlos Reyes
+ORD-00114,2025-05-27,Kyle Hernandez,Cebu City,Logitech G915 TKL,Gaming Keyboard,9185.18,3,5,26177.76,Cash,Cancelled,Ramon Flores
+ORD-00115,2024-09-18,Cindy Carroll,Pasig,Call of Duty MW3,PC Game,3067.0,4,0,12268.0,Bank Transfer,Completed,Maria Santos
+ORD-00116,2024-08-09,Mark Steele,Taguig,SteelSeries Arctis Nova Pro,Gaming Headset,11993.65,3,5,34181.9,Installment,Completed,Paolo Mendoza
+ORD-00117,2025-04-18,Timothy Hunter,Imus,AMD Ryzen 9 7950X,CPU,36601.94,2,0,73203.88,Debit Card,Completed,Paolo Mendoza
+ORD-00118,2025-04-06,Jacob Carlson,Davao City,Sony WH-1000XM5,Gaming Headset,18875.68,3,5,53795.69,Cash,Completed,Liza Aquino
+ORD-00119,2024-10-03,Michelle Brown,Cebu City,"Dell S2722DGM 27""",Monitor,14613.36,1,0,14613.36,Credit Card,Completed,Jenny Castro
+ORD-00120,2024-04-30,Cody Shields,Bacoor,Corsair TC100 Relaxed,Gaming Chair,7745.71,3,10,20913.42,Maya,Shipped,Miguel Torres
+ORD-00121,2024-09-14,Melanie Alvarez,Paranaque,Noctua NH-D15,CPU Cooler,5680.61,1,0,5680.61,GCash,Refunded,Jenny Castro
+ORD-00122,2026-02-20,Jane Jennings,Bacoor,NVIDIA RTX 4060,GPU,21496.43,2,15,36543.93,Credit Card,Completed,Ramon Flores
+ORD-00123,2025-05-22,Carlos Richards,Taguig,Logitech G535,Gaming Headset,5485.18,1,5,5210.92,Maya,Pending,Grace Villanueva
+ORD-00124,2025-11-18,Kelly May,Taguig,be quiet! Dark Rock Pro 4,CPU Cooler,4858.22,2,20,7773.15,Credit Card,Shipped,Paolo Mendoza
+ORD-00125,2026-02-09,Steven Vasquez,Dasmarinas,Samsung 990 Pro 2TB,SSD,8931.83,2,20,14290.93,Debit Card,Pending,Jose Dela Cruz
+ORD-00126,2025-06-21,Lisa Hernandez,Taguig,Phanteks Eclipse P500A,PC Case,7669.88,2,10,13805.78,Debit Card,Shipped,Liza Aquino
+ORD-00127,2025-07-08,Ashley Ewing,Las Pinas,SteelSeries Arctis Nova Pro,Gaming Headset,13165.39,1,10,11848.85,Installment,Completed,Ramon Flores
+ORD-00128,2024-08-16,Angelica Dougherty,Dasmarinas,Intel Core i5-14600K,CPU,16987.29,3,20,40769.5,Installment,Completed,Jose Dela Cruz
+ORD-00129,2024-10-13,Rhonda Davis,Las Pinas,Lian Li O11 Dynamic EVO,PC Case,8235.96,3,0,24707.88,Installment,Cancelled,Jenny Castro
+ORD-00130,2025-12-18,Barbara Perez,Las Pinas,AMD RX 7800 XT,GPU,30423.86,1,15,25860.28,Bank Transfer,Completed,Jose Dela Cruz
+ORD-00131,2024-11-06,Kyle Wright,Taguig,AMD RX 7900 XTX,GPU,58697.58,2,0,117395.16,Bank Transfer,Pending,Maria Santos
+ORD-00132,2024-09-01,Antonio Walker,Dasmarinas,Razer BlackShark V2 Pro,Gaming Headset,9161.74,3,5,26110.96,Bank Transfer,Refunded,Jenny Castro
+ORD-00133,2026-03-26,Alex Juarez,Paranaque,HyperX Cloud Alpha Wireless,Gaming Headset,6687.69,1,0,6687.69,Credit Card,Pending,Ana Bautista
+ORD-00134,2026-02-16,Katie Levine,Las Pinas,Logitech G Pro X Superlight 2,Gaming Mouse,5583.03,1,20,4466.42,GCash,Pending,Jenny Castro
+ORD-00135,2024-10-08,Kevin Walter,Makati,Kingston Fury 64GB DDR5,RAM,17368.22,1,0,17368.22,Credit Card,Shipped,Liza Aquino
+ORD-00136,2025-11-12,Allison Paul,Cebu City,EVGA SuperNOVA 850W,Power Supply,6906.41,2,10,12431.54,Maya,Pending,Jose Dela Cruz
+ORD-00137,2026-04-03,Anne Adams,Paranaque,AMD RX 7800 XT,GPU,30257.53,3,15,77156.7,Cash,Completed,Jose Dela Cruz
+ORD-00138,2025-05-23,Lee Stephens,Paranaque,ASUS TUF B760M,Motherboard,9411.17,2,0,18822.34,Installment,Pending,Jenny Castro
+ORD-00139,2025-05-13,Ryan Baker,Pasig,Herman Miller Embody,Gaming Chair,89389.54,1,0,89389.54,Cash,Completed,Miguel Torres
+ORD-00140,2025-08-06,Jessica Bruce,Taguig,Battlefield 2042,PC Game,1053.55,4,20,3371.36,Installment,Completed,Jenny Castro
+ORD-00141,2024-08-12,Rachel Brown,Bacoor,NVIDIA RTX 4080,GPU,65468.3,2,10,117842.94,Credit Card,Completed,Carlos Reyes
+ORD-00142,2026-04-25,Roy Garcia,Bacoor,Logitech G535,Gaming Headset,4955.86,3,20,11894.06,GCash,Pending,Grace Villanueva
+ORD-00143,2025-12-10,Linda Miller,Antipolo,Corsair Dark Core RGB Pro,Gaming Mouse,3224.78,2,20,5159.65,Installment,Shipped,Liza Aquino
+ORD-00144,2026-01-01,Anthony Flores,Dasmarinas,MSI MEG Z790 ACE,Motherboard,29207.74,3,20,70098.58,Bank Transfer,Shipped,Jose Dela Cruz
+ORD-00145,2024-10-15,Susan Pierce,Manila,Cyberpunk 2077,PC Game,1953.92,1,0,1953.92,Cash,Shipped,Liza Aquino
+ORD-00146,2024-11-15,Raymond Velez,Cebu City,Razer DeathAdder V3 Pro,Gaming Mouse,4624.9,2,0,9249.8,Maya,Shipped,Jose Dela Cruz
+ORD-00147,2024-07-30,David Davis,Makati,Corsair K100 RGB,Gaming Keyboard,10273.96,2,10,18493.13,Installment,Completed,Jose Dela Cruz
+ORD-00148,2024-05-18,Kelly Brewer,Imus,Kingston KC3000 1TB,SSD,6023.09,2,15,10239.25,GCash,Cancelled,Jenny Castro
+ORD-00149,2025-03-28,Brandon Hill,Dasmarinas,NVIDIA RTX 4080,GPU,69102.98,1,20,55282.38,Debit Card,Pending,Paolo Mendoza
+ORD-00150,2025-04-26,Scott Osborn,Mandaluyong,Seagate Barracuda 4TB,HDD,4274.41,1,0,4274.41,Credit Card,Completed,Miguel Torres
+ORD-00151,2025-02-25,Elizabeth Bailey,Mandaluyong,"Dell S2722DGM 27""",Monitor,15027.08,2,0,30054.16,GCash,Pending,Grace Villanueva
+ORD-00152,2026-04-24,Anna Lewis,Dasmarinas,AndaSeat Kaiser 3,Gaming Chair,17985.62,3,0,53956.86,Installment,Pending,Jenny Castro
+ORD-00153,2026-01-19,Susan Gaines,Manila,Herman Miller Embody,Gaming Chair,89027.8,1,0,89027.8,Credit Card,Completed,Jenny Castro
+ORD-00154,2024-07-26,Jason Howard,Pasig,NVIDIA RTX 4090,GPU,88669.8,3,0,266009.4,Bank Transfer,Completed,Paolo Mendoza
+ORD-00155,2024-08-24,James Huff,Las Pinas,Thermaltake Toughpower 850W,Power Supply,6368.04,1,5,6049.64,Debit Card,Pending,Grace Villanueva
+ORD-00156,2026-03-23,Theresa Kaiser,Davao City,Seasonic Focus GX 750W,Power Supply,6206.9,2,0,12413.8,Installment,Completed,Liza Aquino
+ORD-00157,2024-08-22,Renee Gonzalez,Makati,NVIDIA RTX 4060,GPU,20102.0,3,0,60306.0,Maya,Completed,Maria Santos
+ORD-00158,2024-10-12,John White,Manila,Logitech G535,Gaming Headset,4818.76,1,15,4095.95,GCash,Pending,Liza Aquino
+ORD-00159,2024-07-21,Kristen Lyons,Caloocan,MSI MEG Z790 ACE,Motherboard,29905.31,1,0,29905.31,Maya,Shipped,Grace Villanueva
+ORD-00160,2025-01-07,Melissa Gamble,Manila,MSI MEG Z790 ACE,Motherboard,27979.95,1,20,22383.96,Credit Card,Cancelled,Jose Dela Cruz
+ORD-00161,2024-05-05,James Bradley,Manila,Crucial 16GB DDR4,RAM,3456.59,1,0,3456.59,Maya,Pending,Carlos Reyes
+ORD-00162,2025-04-04,Alexandra Schneider,Cebu City,WD Blue 2TB,HDD,2907.32,1,0,2907.32,Bank Transfer,Completed,Ramon Flores
+ORD-00163,2025-09-09,Alyssa Ward,Caloocan,Noctua NH-D15,CPU Cooler,5840.17,2,5,11096.32,Cash,Shipped,Maria Santos
+ORD-00164,2025-01-15,Elizabeth Wright,Paranaque,Phanteks Eclipse P500A,PC Case,7374.24,3,0,22122.72,Installment,Shipped,Paolo Mendoza
+ORD-00165,2025-05-07,Courtney Sanchez,Las Pinas,Kingston KC3000 1TB,SSD,5755.76,1,0,5755.76,Debit Card,Refunded,Ramon Flores
+ORD-00166,2025-12-18,Sara James,Pasig,Cyberpunk 2077,PC Game,1842.37,4,0,7369.48,Cash,Cancelled,Jose Dela Cruz
+ORD-00167,2026-04-20,Christopher Bentley,Pasig,NVIDIA RTX 4080,GPU,64431.41,3,10,173964.81,Debit Card,Completed,Grace Villanueva
+ORD-00168,2026-02-14,James Miller,Bacoor,Corsair H150i Elite Capellix,CPU Cooler,8144.46,3,5,23211.71,GCash,Completed,Paolo Mendoza
+ORD-00169,2024-10-21,Kayla Garcia,Mandaluyong,Razer DeathAdder V3 Pro,Gaming Mouse,4869.65,1,5,4626.17,Debit Card,Completed,Ramon Flores
+ORD-00170,2025-12-07,Kevin Chambers,Cebu City,Logitech G Pro X Superlight 2,Gaming Mouse,5482.85,2,15,9320.84,Bank Transfer,Completed,Jenny Castro
+ORD-00171,2024-06-07,Ronald James,Bacoor,NVIDIA RTX 4090,GPU,96728.92,1,5,91892.47,Credit Card,Completed,Jose Dela Cruz
+ORD-00172,2026-04-03,Scott Glenn,Quezon City,Noctua NH-D15,CPU Cooler,5708.83,3,10,15413.84,Debit Card,Completed,Liza Aquino
+ORD-00173,2025-08-06,Daniel Smith,Antipolo,Logitech G535,Gaming Headset,5401.07,3,0,16203.21,Credit Card,Refunded,Liza Aquino
+ORD-00174,2025-03-19,David Johnson,Las Pinas,AMD RX 7800 XT,GPU,28731.13,1,15,24421.46,GCash,Completed,Liza Aquino
+ORD-00175,2024-12-13,Rebecca Perry,Taguig,HyperX Cloud Alpha Wireless,Gaming Headset,7035.94,2,10,12664.69,Installment,Completed,Paolo Mendoza
+ORD-00176,2024-11-25,David Hudson,Paranaque,Corsair K100 RGB,Gaming Keyboard,9899.34,3,10,26728.22,Bank Transfer,Completed,Miguel Torres
+ORD-00177,2025-06-05,Todd Juarez,Cebu City,Intel Core i7-14700K,CPU,21801.79,2,0,43603.58,Installment,Completed,Jose Dela Cruz
+ORD-00178,2025-04-29,Emily Aguirre,Quezon City,"Dell S2722DGM 27""",Monitor,13446.13,3,15,34287.63,Bank Transfer,Refunded,Paolo Mendoza
+ORD-00179,2024-12-10,Joyce Houston,Bacoor,ASUS TUF B760M,Motherboard,9116.77,2,0,18233.54,Credit Card,Completed,Grace Villanueva
+ORD-00180,2025-04-24,Connie Clayton,Manila,LG 27GN950-B 4K 144Hz,Monitor,30310.04,1,0,30310.04,Bank Transfer,Shipped,Maria Santos
+ORD-00181,2026-01-16,Matthew Rivera,Makati,Kingston KC3000 1TB,SSD,5771.1,2,10,10387.98,Maya,Completed,Paolo Mendoza
+ORD-00182,2024-09-20,Brooke Khan,Mandaluyong,NVIDIA RTX 4070 Ti,GPU,45651.92,2,15,77608.26,Cash,Pending,Miguel Torres
+ORD-00183,2025-03-09,Lisa Allen,Makati,Intel Core i7-14700K,CPU,22204.37,3,0,66613.11,Maya,Completed,Jose Dela Cruz
+ORD-00184,2024-08-22,Lynn Keller,Taguig,Razer BlackWidow V4 Pro,Gaming Keyboard,7450.63,1,0,7450.63,Maya,Completed,Jose Dela Cruz
+ORD-00185,2025-06-21,Laura Green,Imus,Thermaltake Toughpower 850W,Power Supply,6333.3,3,10,17099.91,Credit Card,Shipped,Maria Santos
+ORD-00186,2025-06-21,Luis Martinez,Antipolo,Corsair RM1000x 1000W,Power Supply,9646.61,2,0,19293.22,Debit Card,Cancelled,Grace Villanueva
+ORD-00187,2024-07-10,Brian Boyd,Cebu City,be quiet! Dark Power 12 1000W,Power Supply,10927.7,2,0,21855.4,Installment,Refunded,Grace Villanueva
+ORD-00188,2025-04-22,Andrew Mendoza,Taguig,Fractal Design Torrent,PC Case,8668.98,1,0,8668.98,Cash,Completed,Maria Santos
+ORD-00189,2025-08-13,Elijah Powell,Quezon City,Seasonic Focus GX 750W,Power Supply,6902.16,1,0,6902.16,Cash,Shipped,Maria Santos
+ORD-00190,2026-03-18,James Ramirez,Las Pinas,DeepCool AK620,CPU Cooler,3426.8,2,0,6853.6,Bank Transfer,Shipped,Jose Dela Cruz
+ORD-00191,2025-10-01,Emma Matthews,Imus,ASUS ROG Maximus Z790,Motherboard,31102.93,1,0,31102.93,Installment,Pending,Maria Santos
+ORD-00192,2025-05-02,Krystal Peck,Dasmarinas,TeamGroup T-Force 32GB DDR4,RAM,7137.15,3,20,17129.16,Cash,Pending,Grace Villanueva
+ORD-00193,2025-09-28,Eduardo Bell,Makati,Toshiba P300 6TB,HDD,6322.18,1,5,6006.07,Installment,Completed,Miguel Torres
+ORD-00194,2024-12-02,Mr. Evan Gill Jr.,Manila,LG 27GN950-B 4K 144Hz,Monitor,28078.16,1,0,28078.16,GCash,Completed,Liza Aquino
+ORD-00195,2025-02-07,Kathryn Donovan,Taguig,Razer BlackShark V2 Pro,Gaming Headset,8172.83,1,10,7355.55,Debit Card,Pending,Grace Villanueva
+ORD-00196,2025-04-09,Stefanie Steele,Antipolo,Noctua NH-D15,CPU Cooler,5596.03,3,15,14269.88,Debit Card,Completed,Paolo Mendoza
+ORD-00197,2024-05-05,Dr. Robert Hunt,Dasmarinas,Corsair Vengeance 32GB DDR5,RAM,8649.42,2,15,14704.01,Maya,Completed,Carlos Reyes
+ORD-00198,2025-07-04,Michael Smith,Pasig,ASUS TUF B760M,Motherboard,9887.83,3,10,26697.14,Credit Card,Pending,Miguel Torres
+ORD-00199,2025-09-08,Christopher Hicks,Dasmarinas,be quiet! Dark Power 12 1000W,Power Supply,11727.87,3,10,31665.25,Bank Transfer,Completed,Liza Aquino
+ORD-00200,2025-09-20,Sandra Carter,Bacoor,NVIDIA RTX 4070 Ti,GPU,43387.92,3,5,123655.57,Installment,Completed,Grace Villanueva
+ORD-00201,2025-06-29,Lydia Bradley,Pasig,SteelSeries Arctis Nova Pro,Gaming Headset,12000.05,3,15,30600.13,Credit Card,Completed,Ramon Flores
+ORD-00202,2025-04-14,Taylor Herrera,Dasmarinas,Crucial 16GB DDR4,RAM,3697.14,1,0,3697.14,Installment,Pending,Liza Aquino
+ORD-00203,2025-02-28,Debra Bryant,Quezon City,SteelSeries Arctis Nova Pro,Gaming Headset,12606.21,3,15,32145.84,Bank Transfer,Cancelled,Ramon Flores
+ORD-00204,2025-12-30,Holly Navarro,Pasig,Corsair H150i Elite Capellix,CPU Cooler,7621.88,2,0,15243.76,Installment,Refunded,Jenny Castro
+ORD-00205,2025-11-08,Amber Smith,Imus,MSI MEG Z790 ACE,Motherboard,30799.9,1,0,30799.9,GCash,Completed,Paolo Mendoza
+ORD-00206,2026-02-04,Terri Lopez,Paranaque,Corsair K100 RGB,Gaming Keyboard,10215.05,3,0,30645.15,Installment,Pending,Grace Villanueva
+ORD-00207,2024-06-12,Larry Swanson,Imus,Crucial 16GB DDR4,RAM,3522.78,1,0,3522.78,Cash,Shipped,Jose Dela Cruz
+ORD-00208,2025-02-28,Richard Arellano,Mandaluyong,Corsair Dark Core RGB Pro,Gaming Mouse,2869.66,2,15,4878.42,Cash,Shipped,Miguel Torres
+ORD-00209,2025-07-23,Gina Perkins,Imus,SteelSeries Apex Pro,Gaming Keyboard,7880.8,1,0,7880.8,Debit Card,Refunded,Ana Bautista
+ORD-00210,2026-01-21,Meagan Sweeney,Taguig,Seagate IronWolf 8TB,HDD,10427.83,2,20,16684.53,Cash,Completed,Paolo Mendoza
+ORD-00211,2024-08-28,Melissa Hernandez,Manila,EVGA SuperNOVA 850W,Power Supply,7507.74,3,0,22523.22,Bank Transfer,Cancelled,Jenny Castro
+ORD-00212,2024-08-17,Patrick Jensen,Las Pinas,Razer BlackShark V2 Pro,Gaming Headset,8782.04,1,15,7464.73,GCash,Shipped,Miguel Torres
+ORD-00213,2024-12-12,Carmen Morris,Quezon City,NVIDIA RTX 4080,GPU,64409.72,3,0,193229.16,Maya,Shipped,Jenny Castro
+ORD-00214,2024-12-14,Casey Mills,Pasig,Herman Miller Embody,Gaming Chair,92613.52,2,0,185227.04,Maya,Completed,Ramon Flores
+ORD-00215,2024-10-09,Jacob Cole,Dasmarinas,NVIDIA RTX 4070 Ti,GPU,44265.64,2,0,88531.28,Credit Card,Shipped,Jose Dela Cruz
+ORD-00216,2025-11-11,Christopher Miles,Imus,Corsair Vengeance 32GB DDR5,RAM,8440.77,2,15,14349.31,Bank Transfer,Shipped,Jenny Castro
+ORD-00217,2024-11-21,Jason Robinson,Las Pinas,Phanteks Eclipse P500A,PC Case,7130.91,1,0,7130.91,Maya,Completed,Paolo Mendoza
+ORD-00218,2024-06-10,Casey Hill,Makati,HyperX Pulsefire Haste 2,Gaming Mouse,2881.66,1,20,2305.33,GCash,Completed,Carlos Reyes
+ORD-00219,2025-07-30,Victor Best PhD,Las Pinas,ASUS TUF B760M,Motherboard,9412.58,3,5,26825.85,Debit Card,Completed,Grace Villanueva
+ORD-00220,2024-07-18,Nicholas Rojas,Makati,Noctua NH-D15,CPU Cooler,5746.36,3,0,17239.08,Debit Card,Shipped,Carlos Reyes
+ORD-00221,2025-10-11,Ashley Brown,Quezon City,ASUS ROG Swift PG279QM,Monitor,31554.71,2,0,63109.42,Cash,Pending,Liza Aquino
+ORD-00222,2024-08-26,Kristen Johnson,Las Pinas,AMD RX 7800 XT,GPU,28885.14,3,10,77989.88,Debit Card,Completed,Carlos Reyes
+ORD-00223,2024-05-09,Corey Galvan,Imus,Battlefield 2042,PC Game,1097.16,3,15,2797.76,GCash,Completed,Liza Aquino
+ORD-00224,2024-07-16,James Harvey,Manila,ASUS ROG Maximus Z790,Motherboard,34103.21,3,20,81847.7,Credit Card,Completed,Paolo Mendoza
+ORD-00225,2025-11-16,Anthony Dorsey,Mandaluyong,WD Blue 2TB,HDD,3008.76,3,5,8574.97,Bank Transfer,Refunded,Jose Dela Cruz
+ORD-00226,2025-10-23,Zoe Neal,Manila,Logitech G915 TKL,Gaming Keyboard,8635.19,2,0,17270.38,Installment,Completed,Ana Bautista
+ORD-00227,2025-03-17,Tim Jacobs,Las Pinas,Secretlab Titan Evo 2022,Gaming Chair,21941.47,2,10,39494.65,Cash,Completed,Jenny Castro
+ORD-00228,2025-10-13,Thomas Coleman,Imus,Samsung 990 Pro 2TB,SSD,9566.94,1,0,9566.94,GCash,Completed,Liza Aquino
+ORD-00229,2026-01-07,Tammy Mora,Paranaque,Samsung 990 Pro 2TB,SSD,9629.11,2,5,18295.31,Debit Card,Shipped,Liza Aquino
+ORD-00230,2024-06-30,Crystal Parrish,Imus,TeamGroup T-Force 32GB DDR4,RAM,7376.67,2,20,11802.67,GCash,Completed,Ramon Flores
+ORD-00231,2025-07-14,Kyle Liu,Quezon City,AMD RX 7900 XTX,GPU,57220.24,1,10,51498.22,GCash,Completed,Liza Aquino
+ORD-00232,2026-01-12,Cameron Diaz,Bacoor,Red Dead Redemption 2,PC Game,1991.95,5,15,8465.79,Debit Card,Completed,Liza Aquino
+ORD-00233,2025-08-27,Mr. Shane Ford II,Makati,Lian Li O11 Dynamic EVO,PC Case,9001.69,2,10,16203.04,Bank Transfer,Refunded,Carlos Reyes
+ORD-00234,2024-11-15,Joe Brown,Dasmarinas,NVIDIA RTX 4060,GPU,20912.54,2,10,37642.57,Maya,Shipped,Carlos Reyes
+ORD-00235,2025-10-07,Daniel King,Davao City,Crucial 16GB DDR4,RAM,3681.0,2,0,7362.0,Installment,Completed,Liza Aquino
+ORD-00236,2025-06-05,Mr. Scott Harper,Mandaluyong,WD Red Plus 4TB,HDD,5462.1,1,10,4915.89,Credit Card,Completed,Liza Aquino
+ORD-00237,2024-10-06,Mitchell Marsh,Dasmarinas,Lian Li O11 Dynamic EVO,PC Case,8806.75,3,0,26420.25,Credit Card,Completed,Ana Bautista
+ORD-00238,2025-12-18,Jacqueline Francis,Caloocan,NVIDIA RTX 4090,GPU,95431.61,2,10,171776.9,GCash,Completed,Miguel Torres
+ORD-00239,2024-06-26,Yolanda Howard,Paranaque,Razer BlackWidow V4 Pro,Gaming Keyboard,7917.04,1,10,7125.34,Debit Card,Completed,Ana Bautista
+ORD-00240,2025-01-25,Tiffany Russell,Mandaluyong,NVIDIA RTX 4080,GPU,70065.06,2,0,140130.12,GCash,Cancelled,Liza Aquino
+ORD-00241,2024-07-28,Christine Barrera,Makati,The Witcher 3 GOTY,PC Game,1584.65,5,10,7130.92,Installment,Completed,Jose Dela Cruz
+ORD-00242,2025-03-01,Gerald Smith,Davao City,Razer DeathAdder V3 Pro,Gaming Mouse,5131.46,3,0,15394.38,Installment,Completed,Jose Dela Cruz
+ORD-00243,2024-06-18,Richard Stewart,Imus,ASUS TUF B760M,Motherboard,8585.48,3,10,23180.8,Cash,Completed,Jose Dela Cruz
+ORD-00244,2025-10-17,Virginia Hansen,Caloocan,LG 27GN950-B 4K 144Hz,Monitor,26876.14,2,15,45689.44,Debit Card,Shipped,Ramon Flores
+ORD-00245,2025-03-01,James Sanchez,Mandaluyong,HyperX Cloud Alpha Wireless,Gaming Headset,6727.44,2,15,11436.65,Bank Transfer,Completed,Paolo Mendoza
+ORD-00246,2025-06-15,Richard Wilson,Imus,WD Blue 2TB,HDD,3028.74,3,15,7723.29,Maya,Pending,Ramon Flores
+ORD-00247,2024-06-06,Jessica Velazquez DDS,Cebu City,Noctua NH-D15,CPU Cooler,5910.9,3,0,17732.7,Credit Card,Completed,Ana Bautista
+ORD-00248,2025-05-25,David White,Caloocan,Seagate IronWolf 8TB,HDD,10300.27,1,0,10300.27,Credit Card,Completed,Jose Dela Cruz
+ORD-00249,2024-05-19,Nicole Mcgrath,Antipolo,Red Dead Redemption 2,PC Game,2084.33,1,10,1875.9,Cash,Pending,Jose Dela Cruz
+ORD-00250,2025-11-22,Maria Burnett,Antipolo,Crucial 16GB DDR4,RAM,3703.33,3,0,11109.99,GCash,Shipped,Carlos Reyes
+ORD-00251,2026-01-17,Jeffrey Jones,Imus,NVIDIA RTX 4090,GPU,98305.38,3,0,294916.14,Cash,Pending,Ramon Flores
+ORD-00252,2025-01-06,Nathan Ortiz,Makati,LG 27GN950-B 4K 144Hz,Monitor,28691.76,3,10,77467.75,Debit Card,Completed,Ana Bautista
+ORD-00253,2025-04-29,April Reynolds,Mandaluyong,SteelSeries Apex Pro,Gaming Keyboard,7956.92,1,15,6763.38,Debit Card,Completed,Jenny Castro
+ORD-00254,2026-02-17,Crystal Holland,Pasig,NZXT H510 Flow,PC Case,5505.66,1,0,5505.66,Bank Transfer,Cancelled,Liza Aquino
+ORD-00255,2025-02-03,Kevin Zuniga,Davao City,EVGA SuperNOVA 850W,Power Supply,7448.7,3,10,20111.49,Debit Card,Completed,Maria Santos
+ORD-00256,2024-09-16,Walter Greene,Taguig,Kingston KC3000 1TB,SSD,5429.53,1,0,5429.53,Installment,Completed,Grace Villanueva
+ORD-00257,2025-06-02,Eric Glover,Antipolo,EVGA SuperNOVA 850W,Power Supply,7660.82,1,20,6128.66,Bank Transfer,Completed,Liza Aquino
+ORD-00258,2024-11-07,Jeffrey Barnett,Makati,MSI MEG Z790 ACE,Motherboard,28692.72,3,5,81774.25,Debit Card,Completed,Carlos Reyes
+ORD-00259,2024-12-26,Gregory Thomas,Manila,AMD RX 7900 XTX,GPU,56419.92,1,0,56419.92,GCash,Pending,Miguel Torres
+ORD-00260,2024-10-07,Sarah Wilkins,Caloocan,Phanteks Eclipse P500A,PC Case,8117.63,3,15,20699.96,GCash,Completed,Maria Santos
+ORD-00261,2025-11-14,Tiffany Thompson,Pasig,EVGA SuperNOVA 850W,Power Supply,7576.58,3,0,22729.74,GCash,Shipped,Ramon Flores
+ORD-00262,2024-09-01,Allison Cuevas,Taguig,AMD Ryzen 7 7700X,CPU,20685.45,2,10,37233.81,Cash,Completed,Jenny Castro
+ORD-00263,2025-03-02,Christine Burnett,Cebu City,Corsair K100 RGB,Gaming Keyboard,9423.6,3,15,24030.18,GCash,Pending,Ramon Flores
+ORD-00264,2025-10-13,Janet Gray,Antipolo,Toshiba P300 6TB,HDD,6718.89,2,20,10750.22,Cash,Completed,Ramon Flores
+ORD-00265,2024-05-20,Rachel Howell,Mandaluyong,Noctua NH-D15,CPU Cooler,5262.38,1,15,4473.02,Cash,Completed,Jenny Castro
+ORD-00266,2026-01-20,Bob Savage,Pasig,Crucial 16GB DDR4,RAM,3793.89,1,0,3793.89,Maya,Cancelled,Ramon Flores
+ORD-00267,2024-11-05,David Marquez,Mandaluyong,ASUS ROG Swift PG279QM,Monitor,33249.88,3,20,79799.71,Bank Transfer,Completed,Grace Villanueva
+ORD-00268,2025-05-31,Barbara Holmes,Taguig,Kingston KC3000 1TB,SSD,5897.99,2,0,11795.98,Cash,Pending,Miguel Torres
+ORD-00269,2025-07-21,Catherine Peterson,Imus,Keychron Q1 Pro,Gaming Keyboard,8836.06,2,15,15021.3,Cash,Shipped,Grace Villanueva
+ORD-00270,2025-11-07,Brian Thompson,Antipolo,ASUS ROG Maximus Z790,Motherboard,33200.91,1,10,29880.82,Installment,Pending,Ramon Flores
+ORD-00271,2025-10-02,Tina Evans,Mandaluyong,G.Skill Trident Z 16GB DDR4,RAM,4296.31,3,0,12888.93,Credit Card,Completed,Ramon Flores
+ORD-00272,2024-05-14,John Orozco,Paranaque,TeamGroup T-Force 32GB DDR4,RAM,7375.03,2,10,13275.05,Debit Card,Shipped,Carlos Reyes
+ORD-00273,2024-10-02,Mary Clements,Mandaluyong,Razer DeathAdder V3 Pro,Gaming Mouse,4933.45,3,0,14800.35,Cash,Refunded,Ramon Flores
+ORD-00274,2025-10-19,Marissa Garza,Dasmarinas,WD Blue 2TB,HDD,2853.06,3,0,8559.18,Installment,Completed,Miguel Torres
+ORD-00275,2026-02-17,Mr. Mark Harris DVM,Davao City,"Dell S2722DGM 27""",Monitor,13703.75,1,0,13703.75,Credit Card,Pending,Miguel Torres
+ORD-00276,2024-05-31,Timothy Kent,Caloocan,Razer DeathAdder V3 Pro,Gaming Mouse,5056.97,2,0,10113.94,Installment,Completed,Miguel Torres
+ORD-00277,2026-04-23,Chad Ortega,Taguig,Samsung 990 Pro 2TB,SSD,9324.19,3,5,26573.94,Installment,Cancelled,Liza Aquino
+ORD-00278,2025-09-12,Lucas Hurst,Paranaque,Logitech G915 TKL,Gaming Keyboard,8942.11,2,15,15201.59,Debit Card,Completed,Miguel Torres
+ORD-00279,2025-01-02,Patrick Valencia,Bacoor,Corsair Dark Core RGB Pro,Gaming Mouse,2946.29,3,0,8838.87,Credit Card,Cancelled,Jose Dela Cruz
+ORD-00280,2025-08-08,Dr. Christopher Zuniga,Paranaque,AMD RX 7800 XT,GPU,29711.74,1,0,29711.74,Cash,Completed,Ana Bautista
+ORD-00281,2024-12-02,Kevin Palmer,Quezon City,GTA V Premium,PC Game,1149.45,4,0,4597.8,Bank Transfer,Shipped,Jose Dela Cruz
+ORD-00282,2024-09-22,Christopher Foley,Paranaque,AMD Ryzen 7 7700X,CPU,21933.73,1,5,20837.04,Debit Card,Pending,Jenny Castro
+ORD-00283,2025-07-16,Pamela Morrison,Manila,GTA V Premium,PC Game,1276.06,3,0,3828.18,Installment,Completed,Maria Santos
+ORD-00284,2025-07-05,Robert Hall,Las Pinas,Starfield,PC Game,2462.08,1,0,2462.08,Maya,Completed,Carlos Reyes
+ORD-00285,2024-05-05,Evelyn Sparks,Paranaque,Logitech G535,Gaming Headset,5340.97,1,15,4539.82,Credit Card,Refunded,Carlos Reyes
+ORD-00286,2026-02-06,Angela Barron,Dasmarinas,Intel Core i5-14600K,CPU,16563.11,1,0,16563.11,Cash,Completed,Paolo Mendoza
+ORD-00287,2024-12-04,Robert Gonzales,Quezon City,NZXT H510 Flow,PC Case,5927.12,2,0,11854.24,Credit Card,Completed,Jose Dela Cruz
+ORD-00288,2024-10-31,Joseph Clark,Pasig,Corsair Dark Core RGB Pro,Gaming Mouse,3141.73,3,0,9425.19,Installment,Completed,Miguel Torres
+ORD-00289,2024-06-20,Aaron Johnson,Caloocan,"Samsung Odyssey G7 27""",Monitor,21479.13,3,5,61215.52,Credit Card,Shipped,Maria Santos
+ORD-00290,2025-04-06,Sonia Perkins,Davao City,Corsair RM1000x 1000W,Power Supply,9288.31,1,5,8823.89,GCash,Completed,Miguel Torres
+ORD-00291,2024-10-30,Alexandra Gonzalez,Bacoor,EVGA SuperNOVA 850W,Power Supply,7119.07,2,0,14238.14,Cash,Completed,Carlos Reyes
+ORD-00292,2025-12-11,Jeff Peters,Makati,Seagate FireCuda 530 4TB,SSD,18970.48,1,15,16124.91,Maya,Completed,Ramon Flores
+ORD-00293,2024-08-25,Daniel Wang,Paranaque,FIFA 24,PC Game,2394.62,3,15,6106.28,Credit Card,Completed,Liza Aquino
+ORD-00294,2025-07-15,Erin Garcia,Bacoor,"Samsung Odyssey G7 27""",Monitor,21623.12,1,5,20541.96,Cash,Completed,Liza Aquino
+ORD-00295,2024-06-12,Mr. Jeremy Thompson,Davao City,Thermaltake Toughpower 850W,Power Supply,6521.52,3,20,15651.65,Installment,Pending,Ana Bautista
+ORD-00296,2025-06-30,Angela Ferrell,Bacoor,Starfield,PC Game,2702.43,1,10,2432.19,Credit Card,Completed,Maria Santos
+ORD-00297,2024-05-10,Dr. Ashley Ford,Caloocan,AndaSeat Kaiser 3,Gaming Chair,17402.96,3,10,46987.99,Maya,Completed,Jose Dela Cruz
+ORD-00298,2024-09-29,Kristen Hill,Mandaluyong,Seagate IronWolf 8TB,HDD,9654.62,3,0,28963.86,GCash,Shipped,Paolo Mendoza
+ORD-00299,2024-08-23,Antonio Mitchell,Manila,Lian Li O11 Dynamic EVO,PC Case,8653.13,3,5,24661.42,Cash,Completed,Jenny Castro
+ORD-00300,2025-02-10,Christopher Schmitt,Bacoor,Red Dead Redemption 2,PC Game,2116.98,4,0,8467.92,Maya,Shipped,Grace Villanueva
+ORD-00301,2025-09-04,Rebecca Carter,Manila,NVIDIA RTX 4090,GPU,91219.91,3,0,273659.73,GCash,Completed,Jenny Castro
+ORD-00302,2024-08-29,Jessica Hoffman,Bacoor,Intel Core i5-14600K,CPU,16181.28,1,20,12945.02,Bank Transfer,Pending,Ramon Flores
+ORD-00303,2026-04-21,Mr. Mark Graves,Dasmarinas,WD Red Plus 4TB,HDD,5086.4,2,5,9664.16,Installment,Completed,Paolo Mendoza
+ORD-00304,2024-11-10,Erica Webb,Bacoor,Kingston Fury 64GB DDR5,RAM,15484.72,3,5,44131.45,Maya,Completed,Carlos Reyes
+ORD-00305,2024-08-18,Amy Mann,Taguig,Keychron Q1 Pro,Gaming Keyboard,9322.58,2,15,15848.39,Cash,Shipped,Ramon Flores
+ORD-00306,2025-01-29,James Kennedy,Paranaque,SteelSeries Arctis Nova Pro,Gaming Headset,11845.52,2,0,23691.04,Bank Transfer,Completed,Maria Santos
+ORD-00307,2026-04-02,James Li,Quezon City,AMD Ryzen 5 7600X,CPU,14180.41,1,0,14180.41,Cash,Completed,Carlos Reyes
+ORD-00308,2024-11-06,Stacy Hoffman,Taguig,Phanteks Eclipse P500A,PC Case,7881.03,1,0,7881.03,Debit Card,Shipped,Ana Bautista
+ORD-00309,2025-06-22,Holly Ayala,Makati,be quiet! Dark Rock Pro 4,CPU Cooler,4784.21,1,0,4784.21,Maya,Completed,Grace Villanueva
+ORD-00310,2024-09-30,Jonathan Waller,Makati,Seagate IronWolf 8TB,HDD,9877.03,3,20,23704.87,Maya,Completed,Paolo Mendoza
+ORD-00311,2024-10-09,Susan Smith,Paranaque,ASUS TUF B760M,Motherboard,8955.68,1,10,8060.11,Bank Transfer,Cancelled,Jose Dela Cruz
+ORD-00312,2024-06-23,Charles Johnson,Dasmarinas,Battlefield 2042,PC Game,1033.38,1,0,1033.38,Debit Card,Cancelled,Paolo Mendoza
+ORD-00313,2024-06-18,Clinton Ramirez,Caloocan,WD Red Plus 4TB,HDD,5056.19,2,5,9606.76,Debit Card,Completed,Ana Bautista
+ORD-00314,2025-05-09,Sharon Pierce,Paranaque,SteelSeries Arctis Nova Pro,Gaming Headset,11941.33,3,0,35823.99,GCash,Shipped,Paolo Mendoza
+ORD-00315,2025-11-10,Kimberly Hernandez,Davao City,be quiet! Dark Power 12 1000W,Power Supply,11369.52,1,5,10801.04,Credit Card,Completed,Maria Santos
+ORD-00316,2025-05-20,Richard Grant,Davao City,Corsair TC100 Relaxed,Gaming Chair,8616.56,1,10,7754.9,GCash,Shipped,Miguel Torres
+ORD-00317,2026-02-15,Joseph Levy,Antipolo,Thermaltake Toughpower 850W,Power Supply,6242.63,1,0,6242.63,Bank Transfer,Shipped,Paolo Mendoza
+ORD-00318,2024-12-02,Donald Martin,Manila,ASUS TUF B760M,Motherboard,8832.0,2,0,17664.0,Maya,Refunded,Ana Bautista
+ORD-00319,2026-03-27,Savannah Griffin,Bacoor,Logitech G Pro X Superlight 2,Gaming Mouse,5841.18,2,0,11682.36,Maya,Pending,Ramon Flores
+ORD-00320,2026-03-16,Lance Nelson,Dasmarinas,DXRacer Formula Series,Gaming Chair,12393.74,2,5,23548.11,Credit Card,Completed,Miguel Torres
+ORD-00321,2024-04-28,Jeffrey Austin,Bacoor,Seagate FireCuda 530 4TB,SSD,18484.6,2,5,35120.74,Debit Card,Completed,Liza Aquino
+ORD-00322,2024-09-14,Shawn Medina,Davao City,DXRacer Formula Series,Gaming Chair,12067.27,2,0,24134.54,Bank Transfer,Pending,Jose Dela Cruz
+ORD-00323,2026-02-02,Brian Barton,Makati,Intel Core i5-14600K,CPU,16527.95,3,10,44625.46,Maya,Shipped,Ana Bautista
+ORD-00324,2025-08-07,Michael Rodriguez,Dasmarinas,WD Blue 2TB,HDD,2819.53,1,5,2678.55,Credit Card,Pending,Miguel Torres
+ORD-00325,2025-08-23,Brian Carson,Cebu City,SteelSeries Apex Pro,Gaming Keyboard,8759.81,3,15,22337.52,Bank Transfer,Completed,Liza Aquino
+ORD-00326,2026-04-28,Nicholas Flores,Caloocan,G.Skill Trident Z 16GB DDR4,RAM,4761.21,2,0,9522.42,Bank Transfer,Cancelled,Carlos Reyes
+ORD-00327,2025-06-12,James Watson,Imus,Noctua NH-D15,CPU Cooler,5917.23,1,20,4733.78,GCash,Pending,Ramon Flores
+ORD-00328,2025-04-04,Chase Moss,Mandaluyong,G.Skill Trident Z 16GB DDR4,RAM,4320.88,1,0,4320.88,Credit Card,Completed,Carlos Reyes
+ORD-00329,2024-10-18,Diane Scott,Caloocan,BenQ MOBIUZ EX2710Q,Monitor,17390.6,3,5,49563.21,Cash,Completed,Ramon Flores
+ORD-00330,2025-01-25,Lisa Reynolds,Manila,Intel Core i9-14900K,CPU,36029.44,2,10,64852.99,Cash,Refunded,Ramon Flores
+ORD-00331,2025-11-25,Linda Robles,Davao City,Logitech G915 TKL,Gaming Keyboard,8694.47,1,10,7825.02,Cash,Completed,Paolo Mendoza
+ORD-00332,2024-09-25,Kenneth Johnson,Taguig,Seagate FireCuda 530 4TB,SSD,17821.78,2,0,35643.56,Debit Card,Completed,Grace Villanueva
+ORD-00333,2025-03-04,Sheila Cooper,Dasmarinas,MSI MEG Z790 ACE,Motherboard,27859.89,1,15,23680.91,Installment,Refunded,Carlos Reyes
+ORD-00334,2024-12-27,Victoria Barrett,Manila,AMD RX 7900 XTX,GPU,55378.93,3,5,157829.95,Bank Transfer,Completed,Jose Dela Cruz
+ORD-00335,2024-08-31,Jamie Brown,Las Pinas,AMD RX 7900 XTX,GPU,59223.97,3,20,142137.53,GCash,Completed,Paolo Mendoza
+ORD-00336,2024-09-10,Curtis Thomas,Manila,Secretlab Titan Evo 2022,Gaming Chair,21658.23,3,10,58477.22,GCash,Completed,Miguel Torres
+ORD-00337,2025-06-23,Frederick Allen,Pasig,AndaSeat Kaiser 3,Gaming Chair,18621.48,1,0,18621.48,GCash,Cancelled,Ana Bautista
+ORD-00338,2024-06-16,Jason Mendoza,Quezon City,"Samsung Odyssey G7 27""",Monitor,23382.44,3,20,56117.86,Credit Card,Completed,Jose Dela Cruz
+ORD-00339,2024-07-12,Jeffrey Cruz,Pasig,"Samsung Odyssey G7 27""",Monitor,22770.1,2,15,38709.17,Debit Card,Cancelled,Jose Dela Cruz
+ORD-00340,2026-02-10,Tasha Blevins MD,Davao City,Keychron Q1 Pro,Gaming Keyboard,8713.51,2,0,17427.02,Installment,Completed,Maria Santos
+ORD-00341,2024-08-24,Mikayla Martinez,Pasig,Seagate IronWolf 8TB,HDD,10120.83,3,5,28844.37,GCash,Refunded,Miguel Torres
+ORD-00342,2025-06-03,Anita Romero,Taguig,SteelSeries Apex Pro,Gaming Keyboard,8188.72,2,10,14739.7,Maya,Cancelled,Grace Villanueva
+ORD-00343,2024-07-23,Amy Thompson,Bacoor,Battlefield 2042,PC Game,962.85,5,0,4814.25,GCash,Shipped,Maria Santos
+ORD-00344,2025-10-13,Kelly Payne,Pasig,WD Black SN850X 1TB,SSD,6042.0,3,0,18126.0,Credit Card,Shipped,Maria Santos
+ORD-00345,2025-02-20,Emily Wright,Quezon City,NVIDIA RTX 4090,GPU,98229.96,2,0,196459.92,Maya,Shipped,Maria Santos
+ORD-00346,2025-01-01,Timothy Hill,Manila,TeamGroup T-Force 32GB DDR4,RAM,7121.29,3,10,19227.48,GCash,Completed,Liza Aquino
+ORD-00347,2024-10-28,Caitlin Mckinney,Makati,Noctua NH-D15,CPU Cooler,5717.46,2,20,9147.94,Debit Card,Completed,Ramon Flores
+ORD-00348,2024-09-08,Gregory Powell,Cebu City,Keychron Q1 Pro,Gaming Keyboard,8999.18,3,0,26997.54,Bank Transfer,Pending,Ramon Flores
+ORD-00349,2025-03-22,Eric Berry,Cebu City,G.Skill Trident Z 16GB DDR4,RAM,4456.52,2,5,8467.39,Debit Card,Completed,Miguel Torres
+ORD-00350,2024-12-10,Leslie Scott,Davao City,Seasonic Focus GX 750W,Power Supply,6647.13,1,0,6647.13,Bank Transfer,Completed,Jenny Castro
+ORD-00351,2026-02-21,Ricardo Thomas,Taguig,BenQ MOBIUZ EX2710Q,Monitor,15669.32,1,0,15669.32,Credit Card,Completed,Grace Villanueva
+ORD-00352,2024-05-29,Marvin Weber,Dasmarinas,Seasonic Focus GX 750W,Power Supply,6604.22,2,20,10566.75,Cash,Shipped,Jose Dela Cruz
+ORD-00353,2026-01-25,Pamela Mitchell,Cebu City,Seagate FireCuda 530 4TB,SSD,18728.67,3,0,56186.01,Debit Card,Completed,Liza Aquino
+ORD-00354,2024-06-13,Tyler Burns,Las Pinas,Kingston KC3000 1TB,SSD,6023.4,1,0,6023.4,Installment,Completed,Ramon Flores
+ORD-00355,2025-05-07,Jacqueline Wallace,Cebu City,Seagate Barracuda 4TB,HDD,4359.24,1,10,3923.32,Bank Transfer,Refunded,Paolo Mendoza
+ORD-00356,2024-05-22,Christy Reyes,Makati,AMD Ryzen 5 7600X,CPU,14269.41,3,0,42808.23,Installment,Completed,Maria Santos
+ORD-00357,2024-11-01,Edgar Chavez,Makati,Logitech G535,Gaming Headset,5254.73,1,15,4466.52,Bank Transfer,Completed,Jose Dela Cruz
+ORD-00358,2024-05-13,Lucas Cox,Mandaluyong,Corsair Dark Core RGB Pro,Gaming Mouse,3205.08,1,5,3044.83,Cash,Refunded,Ramon Flores
+ORD-00359,2024-09-04,Cynthia Davis,Imus,DeepCool AK620,CPU Cooler,3809.84,3,5,10858.04,Credit Card,Completed,Paolo Mendoza
+ORD-00360,2025-06-02,Bailey Perry,Cebu City,LG 27GN950-B 4K 144Hz,Monitor,27059.35,1,15,23000.45,Bank Transfer,Pending,Grace Villanueva
+ORD-00361,2024-05-20,Phillip Hood,Imus,AMD Ryzen 7 7700X,CPU,21950.82,3,15,55974.59,Credit Card,Completed,Ramon Flores
+ORD-00362,2025-04-13,Matthew Williamson,Caloocan,NVIDIA RTX 4090,GPU,86831.19,1,10,78148.07,Cash,Shipped,Grace Villanueva
+ORD-00363,2025-05-05,Valerie Heath,Bacoor,ASUS TUF B760M,Motherboard,9055.06,2,20,14488.1,Cash,Pending,Jose Dela Cruz
+ORD-00364,2024-12-08,Alex Vargas,Quezon City,Seagate Barracuda 4TB,HDD,4089.66,2,5,7770.35,GCash,Cancelled,Jose Dela Cruz
+ORD-00365,2026-01-14,Tyler Bowman,Mandaluyong,Toshiba P300 6TB,HDD,6509.49,1,10,5858.54,GCash,Completed,Jenny Castro
+ORD-00366,2025-06-17,Dawn Green,Quezon City,Corsair Dark Core RGB Pro,Gaming Mouse,2993.51,2,0,5987.02,GCash,Shipped,Liza Aquino
+ORD-00367,2024-06-09,Claudia Martinez MD,Cebu City,Cyberpunk 2077,PC Game,1892.83,2,15,3217.81,Cash,Completed,Jose Dela Cruz
+ORD-00368,2025-01-28,Elijah Rodriguez,Dasmarinas,Seagate IronWolf 8TB,HDD,9632.58,2,0,19265.16,Maya,Shipped,Jose Dela Cruz
+ORD-00369,2024-05-01,Ivan Jones,Taguig,Battlefield 2042,PC Game,1009.34,5,0,5046.7,Debit Card,Completed,Carlos Reyes
+ORD-00370,2024-07-14,James Doyle,Antipolo,Razer DeathAdder V3 Pro,Gaming Mouse,4708.16,3,20,11299.58,GCash,Shipped,Paolo Mendoza
+ORD-00371,2024-06-29,Julie Spears,Las Pinas,Kingston Fury 64GB DDR5,RAM,15982.36,2,0,31964.72,Debit Card,Completed,Paolo Mendoza
+ORD-00372,2024-07-03,Erin Long,Pasig,The Witcher 3 GOTY,PC Game,1559.32,5,5,7406.77,Credit Card,Pending,Jenny Castro
+ORD-00373,2024-08-02,Brooke Swanson,Antipolo,"Samsung Odyssey G7 27""",Monitor,23585.34,3,20,56604.82,Cash,Completed,Maria Santos
+ORD-00374,2025-04-11,Gabrielle Carroll,Pasig,Elden Ring,PC Game,2193.35,2,0,4386.7,Bank Transfer,Completed,Jose Dela Cruz
+ORD-00375,2024-07-22,Tara Bennett,Cebu City,NZXT Kraken Z73,CPU Cooler,9114.62,1,10,8203.16,Debit Card,Completed,Paolo Mendoza
+ORD-00376,2026-01-29,Austin Williams,Pasig,Razer DeathAdder V3 Pro,Gaming Mouse,4959.54,2,0,9919.08,Installment,Completed,Jenny Castro
+ORD-00377,2024-08-21,Alice Shelton,Las Pinas,LG 27GN950-B 4K 144Hz,Monitor,30235.19,1,5,28723.43,Debit Card,Completed,Paolo Mendoza
+ORD-00378,2025-05-14,Monica Wood,Mandaluyong,NZXT Kraken Z73,CPU Cooler,9102.33,2,5,17294.43,Debit Card,Shipped,Jose Dela Cruz
+ORD-00379,2024-08-22,Stephen Meza,Davao City,AMD RX 7800 XT,GPU,26729.61,1,0,26729.61,Cash,Completed,Miguel Torres
+ORD-00380,2024-12-20,Robert Cole,Antipolo,TeamGroup T-Force 32GB DDR4,RAM,7243.93,2,10,13039.07,GCash,Completed,Miguel Torres
+ORD-00381,2024-11-17,Michelle Cox,Manila,Corsair K100 RGB,Gaming Keyboard,10198.18,2,10,18356.72,Installment,Shipped,Jenny Castro
+ORD-00382,2024-09-24,Jessica Caldwell,Imus,be quiet! Dark Rock Pro 4,CPU Cooler,4943.1,1,15,4201.63,Maya,Shipped,Miguel Torres
+ORD-00383,2026-01-18,Scott Simmons PhD,Mandaluyong,Sony WH-1000XM5,Gaming Headset,18314.28,2,20,29302.85,Installment,Shipped,Maria Santos
+ORD-00384,2026-02-01,Nicholas Lee,Las Pinas,Logitech G915 TKL,Gaming Keyboard,8833.34,3,10,23850.02,Bank Transfer,Pending,Grace Villanueva
+ORD-00385,2025-12-10,Monique Chavez,Davao City,Battlefield 2042,PC Game,974.9,2,20,1559.84,Installment,Completed,Carlos Reyes
+ORD-00386,2024-12-12,Makayla Jackson,Bacoor,ASUS ROG Swift PG279QM,Monitor,32954.95,3,10,88978.37,Credit Card,Completed,Miguel Torres
+ORD-00387,2026-01-09,John Olson,Cebu City,ASUS ROG Swift PG279QM,Monitor,34971.51,3,15,89177.35,Installment,Shipped,Ramon Flores
+ORD-00388,2025-11-30,Lauren Collins,Cebu City,Secretlab Titan Evo 2022,Gaming Chair,24175.2,3,0,72525.6,Maya,Shipped,Jose Dela Cruz
+ORD-00389,2024-05-12,Amanda Price,Antipolo,SteelSeries Rival 650,Gaming Mouse,3759.95,3,5,10715.86,Bank Transfer,Completed,Miguel Torres
+ORD-00390,2024-07-08,Thomas Rhodes,Imus,Battlefield 2042,PC Game,1006.28,1,15,855.34,GCash,Shipped,Ramon Flores
+ORD-00391,2025-04-14,Jennifer Rodgers,Pasig,Corsair H150i Elite Capellix,CPU Cooler,8433.64,2,5,16023.92,Cash,Refunded,Carlos Reyes
+ORD-00392,2026-03-18,Angela Johnson,Pasig,Sony WH-1000XM5,Gaming Headset,19073.52,2,15,32424.98,Installment,Pending,Maria Santos
+ORD-00393,2025-01-04,Eric Smith,Makati,Corsair K100 RGB,Gaming Keyboard,9591.75,2,20,15346.8,Credit Card,Completed,Miguel Torres
+ORD-00394,2024-05-20,Kimberly Harper,Pasig,Seagate IronWolf 8TB,HDD,9848.56,3,20,23636.54,Bank Transfer,Completed,Carlos Reyes
+ORD-00395,2025-05-31,Kathleen Lopez,Las Pinas,Intel Core i9-14900K,CPU,36537.44,2,0,73074.88,Maya,Completed,Jenny Castro
+ORD-00396,2025-02-24,Renee Townsend,Paranaque,Lian Li O11 Dynamic EVO,PC Case,9339.59,2,0,18679.18,Maya,Refunded,Miguel Torres
+ORD-00397,2026-03-04,Isaac Adams,Dasmarinas,Kingston Fury 64GB DDR5,RAM,15424.02,2,0,30848.04,Bank Transfer,Completed,Jose Dela Cruz
+ORD-00398,2024-10-03,Sandra Mitchell,Taguig,AMD Ryzen 9 7950X,CPU,39665.94,3,15,101148.15,Bank Transfer,Shipped,Maria Santos
+ORD-00399,2024-05-16,Donna Cooper,Davao City,Logitech G Pro X Superlight 2,Gaming Mouse,5225.9,2,0,10451.8,Cash,Completed,Jenny Castro
+ORD-00400,2025-05-02,Tammy Barnes,Cebu City,Intel Core i9-14900K,CPU,36901.88,1,20,29521.5,Debit Card,Completed,Maria Santos
+ORD-00401,2024-06-16,Cynthia Carter,Paranaque,ASUS TUF B760M,Motherboard,8670.6,1,0,8670.6,Credit Card,Completed,Jose Dela Cruz
+ORD-00402,2024-05-02,Nancy May,Antipolo,EVGA SuperNOVA 850W,Power Supply,7323.65,3,0,21970.95,GCash,Completed,Grace Villanueva
+ORD-00403,2025-04-11,Ronald Kramer,Paranaque,Elden Ring,PC Game,2235.23,2,15,3799.89,Debit Card,Shipped,Grace Villanueva
+ORD-00404,2024-12-11,Patrick Anderson,Quezon City,Call of Duty MW3,PC Game,3021.18,1,0,3021.18,Cash,Completed,Ramon Flores
+ORD-00405,2025-01-10,Mrs. Lori Jordan,Quezon City,WD Red Plus 4TB,HDD,4985.88,1,0,4985.88,Maya,Completed,Paolo Mendoza
+ORD-00406,2025-09-28,Chase Murray,Manila,BenQ MOBIUZ EX2710Q,Monitor,16930.83,2,20,27089.33,Installment,Cancelled,Miguel Torres
+ORD-00407,2026-04-03,Thomas Bowen,Dasmarinas,MSI PRO B660M,Motherboard,7807.79,1,15,6636.62,GCash,Completed,Ana Bautista
+ORD-00408,2024-05-18,Michele Phillips,Caloocan,Corsair 4000D Airflow,PC Case,5801.47,2,15,9862.5,GCash,Pending,Liza Aquino
+ORD-00409,2024-06-21,Kyle Nguyen,Dasmarinas,Herman Miller Embody,Gaming Chair,82432.78,3,5,234933.42,Maya,Completed,Jenny Castro
+ORD-00410,2025-08-09,Collin Rodriguez,Manila,Keychron Q1 Pro,Gaming Keyboard,8096.28,1,0,8096.28,GCash,Completed,Ramon Flores
+ORD-00411,2025-01-05,Tara George,Bacoor,Corsair H150i Elite Capellix,CPU Cooler,8354.28,3,20,20050.27,Debit Card,Completed,Maria Santos
+ORD-00412,2024-06-07,Traci Schmitt,Quezon City,FIFA 24,PC Game,2267.43,2,0,4534.86,Cash,Completed,Ana Bautista
+ORD-00413,2024-08-26,Sandra Stewart,Las Pinas,Logitech G915 TKL,Gaming Keyboard,9274.13,2,10,16693.43,Bank Transfer,Pending,Maria Santos
+ORD-00414,2025-06-28,Alexandra Daniel,Paranaque,Kingston KC3000 1TB,SSD,5827.22,1,0,5827.22,Debit Card,Completed,Maria Santos
+ORD-00415,2026-01-25,Kimberly Taylor,Bacoor,Phanteks Eclipse P500A,PC Case,7809.94,2,15,13276.9,Maya,Shipped,Maria Santos
+ORD-00416,2026-02-26,Darlene Patterson,Pasig,AMD Ryzen 5 7600X,CPU,13588.14,1,0,13588.14,Cash,Completed,Paolo Mendoza
+ORD-00417,2025-06-25,Linda Rubio,Makati,Razer BlackWidow V4 Pro,Gaming Keyboard,7312.83,1,15,6215.91,Bank Transfer,Shipped,Maria Santos
+ORD-00418,2024-09-20,Phillip Savage,Makati,Keychron Q1 Pro,Gaming Keyboard,8502.14,2,0,17004.28,Bank Transfer,Completed,Grace Villanueva
+ORD-00419,2026-01-31,Michael Parker,Las Pinas,Cyberpunk 2077,PC Game,1843.96,5,0,9219.8,Cash,Completed,Jose Dela Cruz
+ORD-00420,2024-10-16,Sherry Bean,Quezon City,WD Blue 2TB,HDD,2767.15,1,10,2490.44,Maya,Pending,Paolo Mendoza
+ORD-00421,2025-07-24,Joe Mosley,Pasig,Intel Core i9-14900K,CPU,37758.12,1,0,37758.12,Debit Card,Completed,Jose Dela Cruz
+ORD-00422,2026-04-01,Linda Wilson,Davao City,Corsair Vengeance 32GB DDR5,RAM,8779.9,3,15,22388.75,Credit Card,Pending,Ana Bautista
+ORD-00423,2024-07-30,Tammy Miller,Caloocan,Seasonic Focus GX 750W,Power Supply,6439.48,1,10,5795.53,Bank Transfer,Completed,Carlos Reyes
+ORD-00424,2025-09-18,Angela Russell,Mandaluyong,G.Skill Trident Z 16GB DDR4,RAM,4817.93,1,5,4577.03,Installment,Completed,Miguel Torres
+ORD-00425,2024-08-17,Robert Warner,Davao City,Razer BlackWidow V4 Pro,Gaming Keyboard,7493.21,3,5,21355.65,Credit Card,Completed,Grace Villanueva
+ORD-00426,2026-03-02,Austin Butler,Mandaluyong,Razer BlackWidow V4 Pro,Gaming Keyboard,7957.02,1,5,7559.17,Installment,Completed,Ana Bautista
+ORD-00427,2025-12-10,Edward Sherman,Taguig,HyperX Pulsefire Haste 2,Gaming Mouse,2979.4,1,0,2979.4,GCash,Completed,Ana Bautista
+ORD-00428,2026-04-10,Heather Sandoval DDS,Manila,Corsair H150i Elite Capellix,CPU Cooler,8363.13,3,0,25089.39,Installment,Refunded,Ramon Flores
+ORD-00429,2024-12-15,Michael Thomas,Manila,Razer BlackShark V2 Pro,Gaming Headset,8207.53,3,0,24622.59,Maya,Completed,Miguel Torres
+ORD-00430,2025-03-28,Hannah Gibson,Pasig,NVIDIA RTX 4090,GPU,97937.2,3,5,279121.02,Debit Card,Shipped,Maria Santos
+ORD-00431,2025-09-18,Susan Wong,Antipolo,LG 27GN950-B 4K 144Hz,Monitor,28722.8,3,20,68934.72,Cash,Completed,Carlos Reyes
+ORD-00432,2025-08-17,Mackenzie Small,Imus,EVGA SuperNOVA 850W,Power Supply,6898.61,2,20,11037.78,Debit Card,Completed,Liza Aquino
+ORD-00433,2024-06-27,Billy Williams,Imus,WD Red Plus 4TB,HDD,4953.97,1,0,4953.97,Cash,Completed,Maria Santos
+ORD-00434,2025-11-22,Robert Ramirez,Caloocan,Corsair Vengeance 32GB DDR5,RAM,8284.58,2,0,16569.16,Credit Card,Completed,Ana Bautista
+ORD-00435,2026-02-11,Jasmine Campos,Dasmarinas,Fractal Design Torrent,PC Case,9175.52,1,0,9175.52,Credit Card,Completed,Grace Villanueva
+ORD-00436,2024-06-15,Adam Cohen,Davao City,Intel Core i7-14700K,CPU,23658.55,2,0,47317.1,Credit Card,Completed,Ramon Flores
+ORD-00437,2025-06-25,James Powell,Manila,Noctua NH-D15,CPU Cooler,5783.68,2,20,9253.89,Debit Card,Refunded,Jenny Castro
+ORD-00438,2025-03-27,Nicholas Ward,Cebu City,DeepCool AK620,CPU Cooler,3456.17,2,0,6912.34,GCash,Shipped,Carlos Reyes
+ORD-00439,2025-04-01,Lori Smith,Dasmarinas,Intel Core i7-14700K,CPU,21331.36,2,0,42662.72,GCash,Pending,Grace Villanueva
+ORD-00440,2024-09-01,Heather Garcia,Davao City,ASUS ROG Swift PG279QM,Monitor,34803.66,1,0,34803.66,Bank Transfer,Refunded,Jenny Castro
+ORD-00441,2026-04-08,Brandon Webb,Mandaluyong,Logitech G915 TKL,Gaming Keyboard,8674.17,2,0,17348.34,GCash,Completed,Jose Dela Cruz
+ORD-00442,2025-07-28,Jackie Johnson,Taguig,AndaSeat Kaiser 3,Gaming Chair,18269.52,3,5,52068.13,Bank Transfer,Completed,Ramon Flores
+ORD-00443,2025-09-09,Rhonda Young,Paranaque,Kingston Fury 64GB DDR5,RAM,15715.32,1,0,15715.32,Maya,Completed,Carlos Reyes
+ORD-00444,2024-06-25,Brandy Allen,Paranaque,BenQ MOBIUZ EX2710Q,Monitor,16680.75,3,0,50042.25,Cash,Completed,Jenny Castro
+ORD-00445,2025-03-23,Zachary Conrad,Paranaque,Intel Core i9-14900K,CPU,34718.82,1,5,32982.88,Installment,Completed,Paolo Mendoza
+ORD-00446,2024-08-12,Christopher Osborne,Mandaluyong,MSI PRO B660M,Motherboard,8019.2,2,20,12830.72,Cash,Shipped,Jenny Castro
+ORD-00447,2025-02-23,Christopher Hamilton,Pasig,Seagate IronWolf 8TB,HDD,9740.91,2,0,19481.82,Cash,Completed,Ana Bautista
+ORD-00448,2024-07-12,Shawn Parker,Antipolo,Intel Core i5-14600K,CPU,15340.62,2,10,27613.12,Maya,Completed,Jose Dela Cruz
+ORD-00449,2026-03-25,Mr. Craig Wilson,Paranaque,NVIDIA RTX 4080,GPU,68154.43,2,10,122677.97,Bank Transfer,Shipped,Carlos Reyes
+ORD-00450,2024-06-17,Michelle Carrillo,Las Pinas,Logitech G915 TKL,Gaming Keyboard,9327.18,2,0,18654.36,Maya,Cancelled,Jose Dela Cruz
+ORD-00451,2026-01-20,Victor Carter,Antipolo,MSI PRO B660M,Motherboard,7482.75,3,15,19081.01,GCash,Completed,Liza Aquino
+ORD-00452,2024-07-14,John Bishop,Paranaque,BenQ MOBIUZ EX2710Q,Monitor,15541.05,1,20,12432.84,Debit Card,Refunded,Paolo Mendoza
+ORD-00453,2025-10-18,Andrew Butler,Davao City,WD Black SN850X 1TB,SSD,6141.39,1,0,6141.39,GCash,Completed,Paolo Mendoza
+ORD-00454,2025-06-16,Andrew Sampson,Pasig,Lian Li O11 Dynamic EVO,PC Case,8497.96,3,0,25493.88,Bank Transfer,Shipped,Jose Dela Cruz
+ORD-00455,2025-09-20,Kimberly Collins,Cebu City,Herman Miller Embody,Gaming Chair,81509.34,1,10,73358.41,Installment,Shipped,Maria Santos
+ORD-00456,2025-03-10,David Dougherty,Dasmarinas,HyperX Cloud Alpha Wireless,Gaming Headset,7553.7,1,0,7553.7,Debit Card,Shipped,Grace Villanueva
+ORD-00457,2025-06-26,Albert Johnston,Taguig,NVIDIA RTX 4070 Ti,GPU,44786.91,1,0,44786.91,Installment,Shipped,Jenny Castro
+ORD-00458,2024-06-01,Allison Taylor,Antipolo,The Witcher 3 GOTY,PC Game,1464.2,5,15,6222.85,Installment,Cancelled,Liza Aquino
+ORD-00459,2026-02-12,Jamie Miller,Makati,MSI PRO B660M,Motherboard,8041.26,2,0,16082.52,Maya,Shipped,Jose Dela Cruz
+ORD-00460,2024-08-19,Austin Butler,Imus,Logitech G Pro X Superlight 2,Gaming Mouse,6007.75,3,5,17122.09,Cash,Cancelled,Carlos Reyes
+ORD-00461,2026-04-25,Bradley Powell,Quezon City,Crucial 16GB DDR4,RAM,3492.06,3,0,10476.18,Debit Card,Pending,Jose Dela Cruz
+ORD-00462,2025-06-11,Sandra Robinson,Quezon City,Seagate Barracuda 4TB,HDD,3942.8,2,0,7885.6,Installment,Pending,Liza Aquino
+ORD-00463,2024-05-19,Chad Fernandez,Makati,Lian Li O11 Dynamic EVO,PC Case,8413.15,1,15,7151.18,Installment,Completed,Maria Santos
+ORD-00464,2025-01-20,Joseph Pham,Cebu City,Logitech G Pro X Superlight 2,Gaming Mouse,5264.72,2,15,8950.02,Debit Card,Completed,Jenny Castro
+ORD-00465,2024-07-24,Mary Ray,Imus,Corsair TC100 Relaxed,Gaming Chair,8021.48,2,0,16042.96,Installment,Shipped,Grace Villanueva
+ORD-00466,2025-05-09,Lisa Jones,Makati,GTA V Premium,PC Game,1169.28,1,20,935.42,GCash,Shipped,Liza Aquino
+ORD-00467,2025-11-20,Corey Green,Quezon City,Samsung 990 Pro 2TB,SSD,8650.17,1,5,8217.66,Cash,Completed,Maria Santos
+ORD-00468,2025-08-18,Russell Clark,Dasmarinas,Seagate IronWolf 8TB,HDD,10429.02,2,15,17729.33,Maya,Completed,Grace Villanueva
+ORD-00469,2025-06-24,Jennifer Young,Davao City,Corsair TC100 Relaxed,Gaming Chair,7788.52,1,0,7788.52,Debit Card,Completed,Paolo Mendoza
+ORD-00470,2025-01-18,Wesley Randall,Manila,HyperX Pulsefire Haste 2,Gaming Mouse,2771.41,2,0,5542.82,Debit Card,Completed,Grace Villanueva
+ORD-00471,2024-11-08,Sarah Burns,Makati,NZXT Kraken Z73,CPU Cooler,8757.35,2,0,17514.7,Installment,Completed,Grace Villanueva
+ORD-00472,2025-11-30,Melissa Miller,Quezon City,NZXT H510 Flow,PC Case,5305.01,1,0,5305.01,Debit Card,Pending,Maria Santos
+ORD-00473,2024-09-01,Debra Anderson,Caloocan,Kingston KC3000 1TB,SSD,5613.53,3,0,16840.59,Debit Card,Completed,Jose Dela Cruz
+ORD-00474,2025-04-12,Jason Franklin,Mandaluyong,WD Red Plus 4TB,HDD,5027.05,2,0,10054.1,Credit Card,Completed,Ana Bautista
+ORD-00475,2026-02-03,Christopher Morgan,Quezon City,Razer BlackShark V2 Pro,Gaming Headset,8794.41,1,20,7035.53,GCash,Pending,Liza Aquino
+ORD-00476,2024-10-31,Vincent Martin,Las Pinas,Corsair K100 RGB,Gaming Keyboard,9614.93,3,0,28844.79,Debit Card,Pending,Paolo Mendoza
+ORD-00477,2025-07-06,Lauren Carpenter,Mandaluyong,Thermaltake Toughpower 850W,Power Supply,6318.36,2,10,11373.05,Credit Card,Cancelled,Maria Santos
+ORD-00478,2024-10-17,Eric Parker,Antipolo,Corsair RM1000x 1000W,Power Supply,9740.49,3,20,23377.18,Maya,Pending,Maria Santos
+ORD-00479,2025-10-11,Thomas Olson,Cebu City,SteelSeries Apex Pro,Gaming Keyboard,7807.45,1,0,7807.45,GCash,Shipped,Ramon Flores
+ORD-00480,2026-02-09,Luke Burke,Makati,NVIDIA RTX 4060,GPU,20306.18,3,0,60918.54,Credit Card,Shipped,Maria Santos
+ORD-00481,2026-03-17,Michelle Miller,Caloocan,AMD RX 7900 XTX,GPU,56840.0,3,0,170520.0,Debit Card,Cancelled,Carlos Reyes
+ORD-00482,2024-09-24,Charles Fox,Cebu City,Corsair K100 RGB,Gaming Keyboard,9862.3,2,0,19724.6,Cash,Completed,Grace Villanueva
+ORD-00483,2025-02-11,Randall Page,Makati,LG 27GN950-B 4K 144Hz,Monitor,30484.7,3,20,73163.28,Installment,Completed,Paolo Mendoza
+ORD-00484,2024-06-15,Jeffrey Rogers,Antipolo,Herman Miller Embody,Gaming Chair,91943.14,2,5,174691.97,Cash,Pending,Jenny Castro
+ORD-00485,2025-12-07,Brandy Smith,Bacoor,Intel Core i7-14700K,CPU,21808.87,1,10,19627.98,Debit Card,Pending,Carlos Reyes
+ORD-00486,2026-04-20,Tyler King,Makati,Seasonic Focus GX 750W,Power Supply,6848.25,1,15,5821.01,Credit Card,Completed,Carlos Reyes
+ORD-00487,2024-09-18,Meagan Nichols,Quezon City,Toshiba P300 6TB,HDD,6478.18,2,20,10365.09,Installment,Pending,Ana Bautista
+ORD-00488,2024-12-22,Mary Murray,Makati,Kingston Fury 64GB DDR5,RAM,17538.13,2,20,28061.01,Bank Transfer,Shipped,Ramon Flores
+ORD-00489,2025-10-04,Joseph Anderson,Mandaluyong,LG 27GN950-B 4K 144Hz,Monitor,27389.33,1,20,21911.46,Installment,Completed,Paolo Mendoza
+ORD-00490,2025-03-27,Robert Rogers,Makati,Razer BlackShark V2 Pro,Gaming Headset,9121.8,3,20,21892.32,Bank Transfer,Completed,Paolo Mendoza
+ORD-00491,2025-08-11,Linda Richardson,Davao City,EVGA SuperNOVA 850W,Power Supply,7469.54,3,10,20167.76,Installment,Completed,Ana Bautista
+ORD-00492,2024-06-11,Anna Young,Bacoor,Sony WH-1000XM5,Gaming Headset,17773.62,2,0,35547.24,Maya,Cancelled,Miguel Torres
+ORD-00493,2026-02-23,Brenda Vargas,Davao City,WD Red Plus 4TB,HDD,5128.84,3,0,15386.52,Credit Card,Pending,Jenny Castro
+ORD-00494,2025-04-02,Samantha Bray,Pasig,"Dell S2722DGM 27""",Monitor,13672.93,2,10,24611.27,Maya,Pending,Miguel Torres
+ORD-00495,2025-05-18,Rodney Edwards,Antipolo,Logitech G Pro X Superlight 2,Gaming Mouse,5460.18,2,0,10920.36,Installment,Completed,Ana Bautista
+ORD-00496,2024-06-05,Jessica Peck,Taguig,SteelSeries Arctis Nova Pro,Gaming Headset,12565.28,3,0,37695.84,Cash,Completed,Carlos Reyes
+ORD-00497,2024-07-26,Patrick Nielsen,Imus,Sony WH-1000XM5,Gaming Headset,18380.06,1,15,15623.05,GCash,Completed,Ana Bautista
+ORD-00498,2025-04-11,Jennifer Johnson,Dasmarinas,Crucial P5 Plus 2TB,SSD,8030.72,2,15,13652.22,Credit Card,Refunded,Ramon Flores
+ORD-00499,2026-04-06,Mr. John Brooks,Makati,Corsair TC100 Relaxed,Gaming Chair,8621.9,2,0,17243.8,Bank Transfer,Completed,Paolo Mendoza
+ORD-00500,2024-06-25,Derek Turner,Dasmarinas,HyperX Cloud Alpha Wireless,Gaming Headset,7067.01,1,0,7067.01,Installment,Completed,Liza Aquino
+ORD-00501,2025-12-23,Rebecca Smith,Quezon City,DeepCool AK620,CPU Cooler,3644.75,2,15,6196.08,Credit Card,Completed,Miguel Torres
+ORD-00502,2024-11-09,Amber Robinson,Paranaque,The Witcher 3 GOTY,PC Game,1618.84,3,15,4128.04,Bank Transfer,Shipped,Miguel Torres
+ORD-00503,2024-12-12,Amanda Gonzalez,Imus,MSI MEG Z790 ACE,Motherboard,28772.63,1,0,28772.63,Installment,Shipped,Grace Villanueva
+ORD-00504,2025-10-04,Richard Nguyen,Makati,Seasonic Focus GX 750W,Power Supply,6838.74,3,0,20516.22,Credit Card,Pending,Ramon Flores
+ORD-00505,2024-05-17,Stacey West,Las Pinas,be quiet! Dark Power 12 1000W,Power Supply,11665.61,3,15,29747.31,Maya,Refunded,Liza Aquino
+ORD-00506,2024-05-25,Emily Wheeler,Dasmarinas,Razer DeathAdder V3 Pro,Gaming Mouse,5054.15,3,20,12129.96,Credit Card,Completed,Paolo Mendoza
+ORD-00507,2024-06-17,Elaine Galloway,Mandaluyong,WD Black SN850X 1TB,SSD,6456.57,3,0,19369.71,Maya,Completed,Miguel Torres
+ORD-00508,2026-03-31,Michael Patterson,Dasmarinas,HyperX Pulsefire Haste 2,Gaming Mouse,2980.43,1,15,2533.37,GCash,Cancelled,Ana Bautista
+ORD-00509,2025-03-17,Audrey Morales,Pasig,WD Blue 2TB,HDD,2972.57,2,5,5647.88,Credit Card,Shipped,Miguel Torres
+ORD-00510,2024-06-28,Michael Cook DDS,Dasmarinas,ASUS ROG Swift PG279QM,Monitor,32626.05,1,5,30994.75,Cash,Completed,Grace Villanueva
+ORD-00511,2025-04-05,Anthony Taylor,Dasmarinas,LG 27GN950-B 4K 144Hz,Monitor,28583.32,1,10,25724.99,Debit Card,Completed,Paolo Mendoza
+ORD-00512,2025-08-09,Abigail Valdez,Pasig,Kingston KC3000 1TB,SSD,5269.6,1,0,5269.6,Debit Card,Refunded,Grace Villanueva
+ORD-00513,2024-11-27,Mrs. Deborah Washington,Mandaluyong,Corsair TC100 Relaxed,Gaming Chair,7771.87,3,0,23315.61,Credit Card,Shipped,Jose Dela Cruz
+ORD-00514,2025-11-18,Mark Hall,Cebu City,Seagate Barracuda 4TB,HDD,3802.83,2,0,7605.66,Cash,Shipped,Jose Dela Cruz
+ORD-00515,2026-01-03,Maxwell Hester,Taguig,Lian Li O11 Dynamic EVO,PC Case,8239.99,2,15,14007.98,Debit Card,Completed,Ramon Flores
+ORD-00516,2026-02-07,Brenda Thompson,Paranaque,Intel Core i9-14900K,CPU,36052.36,3,0,108157.08,Credit Card,Refunded,Paolo Mendoza
+ORD-00517,2024-09-25,Kenneth Gomez,Bacoor,ASUS ROG Maximus Z790,Motherboard,33648.39,3,15,85803.39,Credit Card,Completed,Miguel Torres
+ORD-00518,2025-02-21,James Rogers,Las Pinas,Corsair Vengeance 32GB DDR5,RAM,8564.03,3,0,25692.09,GCash,Completed,Miguel Torres
+ORD-00519,2024-07-11,Christopher Brooks,Paranaque,Kingston KC3000 1TB,SSD,5825.46,3,10,15728.74,Bank Transfer,Completed,Jose Dela Cruz
+ORD-00520,2025-05-24,Kyle Baker,Paranaque,WD Red Plus 4TB,HDD,5019.44,1,0,5019.44,Installment,Cancelled,Ramon Flores
+ORD-00521,2026-01-21,Suzanne Williams,Antipolo,Intel Core i7-14700K,CPU,21640.26,1,0,21640.26,Cash,Shipped,Jose Dela Cruz
+ORD-00522,2025-11-02,Maurice Cruz,Makati,NVIDIA RTX 4070 Ti,GPU,47549.99,1,5,45172.49,Installment,Cancelled,Paolo Mendoza
+ORD-00523,2025-08-28,Edward Brown,Las Pinas,LG 27GN950-B 4K 144Hz,Monitor,29094.48,1,15,24730.31,GCash,Completed,Carlos Reyes
+ORD-00524,2025-03-13,James Turner,Mandaluyong,Logitech G Pro X Superlight 2,Gaming Mouse,5568.84,2,0,11137.68,Bank Transfer,Completed,Jose Dela Cruz
+ORD-00525,2024-11-19,Matthew Griffith,Makati,ASUS ROG Maximus Z790,Motherboard,31845.36,3,0,95536.08,Cash,Pending,Grace Villanueva
+ORD-00526,2025-06-11,Diana Foster,Quezon City,Razer DeathAdder V3 Pro,Gaming Mouse,4861.55,1,10,4375.4,Credit Card,Shipped,Maria Santos
+ORD-00527,2025-12-18,Jennifer Montgomery,Las Pinas,Keychron Q1 Pro,Gaming Keyboard,8709.62,3,0,26128.86,Cash,Shipped,Ana Bautista
+ORD-00528,2025-11-04,Kristina White,Davao City,WD Red Plus 4TB,HDD,4971.51,1,10,4474.36,Bank Transfer,Completed,Jenny Castro
+ORD-00529,2025-09-25,Stacy Browning,Las Pinas,WD Blue 2TB,HDD,2661.15,3,0,7983.45,Cash,Cancelled,Jenny Castro
+ORD-00530,2024-11-23,Anthony Smith,Paranaque,Corsair Vengeance 32GB DDR5,RAM,9068.9,1,15,7708.56,Credit Card,Shipped,Ana Bautista
+ORD-00531,2024-12-23,John Moore,Las Pinas,Fractal Design Torrent,PC Case,8906.57,1,0,8906.57,GCash,Shipped,Miguel Torres
+ORD-00532,2025-07-06,Heidi Wood,Paranaque,Toshiba P300 6TB,HDD,6590.35,1,0,6590.35,GCash,Cancelled,Carlos Reyes
+ORD-00533,2025-09-08,Grace Garcia,Mandaluyong,SteelSeries Arctis Nova Pro,Gaming Headset,12594.04,1,0,12594.04,Cash,Completed,Miguel Torres
+ORD-00534,2025-11-02,Mrs. Leah Hanson,Taguig,Secretlab Titan Evo 2022,Gaming Chair,22129.65,2,0,44259.3,Debit Card,Completed,Miguel Torres
+ORD-00535,2024-12-29,Jean Smith,Paranaque,Logitech G535,Gaming Headset,5267.43,2,20,8427.89,Installment,Completed,Jose Dela Cruz
+ORD-00536,2024-11-10,Carla Campbell,Taguig,NVIDIA RTX 4080,GPU,68537.66,1,20,54830.13,Cash,Completed,Jenny Castro
+ORD-00537,2025-05-17,Nicholas Brown,Pasig,Corsair K100 RGB,Gaming Keyboard,9991.71,1,10,8992.54,Cash,Completed,Carlos Reyes
+ORD-00538,2025-10-21,Yvonne Rhodes,Mandaluyong,SteelSeries Arctis Nova Pro,Gaming Headset,12269.54,2,0,24539.08,GCash,Cancelled,Maria Santos
+ORD-00539,2024-12-10,Gregory Lowe,Antipolo,Seagate FireCuda 530 4TB,SSD,17133.37,3,10,46260.1,Bank Transfer,Shipped,Grace Villanueva
+ORD-00540,2025-04-19,Alexis Benton,Taguig,Gigabyte B650 AORUS,Motherboard,14390.11,3,15,36694.78,Bank Transfer,Pending,Ana Bautista
+ORD-00541,2026-01-05,Brian Lawrence,Las Pinas,Fractal Design Torrent,PC Case,9446.01,3,5,26921.13,Cash,Completed,Grace Villanueva
+ORD-00542,2024-05-11,Roger Kelly,Las Pinas,Intel Core i9-14900K,CPU,36627.84,1,10,32965.06,Debit Card,Shipped,Jose Dela Cruz
+ORD-00543,2025-04-26,John May,Davao City,AMD RX 7900 XTX,GPU,54895.23,2,0,109790.46,Cash,Completed,Ramon Flores
+ORD-00544,2025-09-17,Tina Hernandez,Quezon City,EVGA SuperNOVA 850W,Power Supply,6732.77,2,20,10772.43,Installment,Pending,Jenny Castro
+ORD-00545,2025-06-16,Courtney Bridges,Quezon City,Fractal Design Torrent,PC Case,8710.25,2,15,14807.43,Debit Card,Pending,Ramon Flores
+ORD-00546,2025-03-05,Dawn Parks,Antipolo,AMD Ryzen 7 7700X,CPU,20647.3,1,20,16517.84,Bank Transfer,Pending,Miguel Torres
+ORD-00547,2026-04-07,Ryan Frazier,Pasig,AndaSeat Kaiser 3,Gaming Chair,18618.3,3,15,47476.67,Credit Card,Completed,Carlos Reyes
+ORD-00548,2024-06-18,Gary Warren,Antipolo,SteelSeries Arctis Nova Pro,Gaming Headset,12919.77,2,10,23255.59,Debit Card,Shipped,Liza Aquino
+ORD-00549,2025-11-08,Todd Sanders,Pasig,Corsair Dark Core RGB Pro,Gaming Mouse,2901.31,3,0,8703.93,Installment,Completed,Miguel Torres
+ORD-00550,2024-05-17,Mark Harrington,Mandaluyong,DeepCool AK620,CPU Cooler,3521.29,1,0,3521.29,Maya,Cancelled,Ramon Flores
+ORD-00551,2024-08-05,Lauren Wiley,Taguig,NVIDIA RTX 4070 Ti,GPU,46873.25,1,0,46873.25,Maya,Cancelled,Jenny Castro
+ORD-00552,2024-09-16,Thomas Hawkins,Paranaque,SteelSeries Arctis Nova Pro,Gaming Headset,12690.22,1,20,10152.18,Bank Transfer,Completed,Grace Villanueva
+ORD-00553,2025-04-15,Tracy Dawson,Mandaluyong,AMD RX 7900 XTX,GPU,56023.45,3,10,151263.32,GCash,Completed,Paolo Mendoza
+ORD-00554,2025-11-28,Michael Pearson,Paranaque,Logitech G Pro X Superlight 2,Gaming Mouse,5681.41,2,20,9090.26,Cash,Pending,Jose Dela Cruz
+ORD-00555,2024-06-30,Fernando Taylor,Antipolo,HyperX Pulsefire Haste 2,Gaming Mouse,2732.93,1,0,2732.93,Cash,Completed,Liza Aquino
+ORD-00556,2024-09-09,Ashley Greene,Makati,NZXT Kraken Z73,CPU Cooler,9115.2,3,15,23243.76,Debit Card,Shipped,Liza Aquino
+ORD-00557,2026-01-01,Jorge Perry,Paranaque,Kingston KC3000 1TB,SSD,5888.96,1,5,5594.51,Bank Transfer,Pending,Paolo Mendoza
+ORD-00558,2025-07-20,Lauren Becker,Dasmarinas,Crucial P5 Plus 2TB,SSD,8093.3,3,15,20637.91,Maya,Cancelled,Ana Bautista
+ORD-00559,2024-11-11,Marie Chapman,Cebu City,MSI PRO B660M,Motherboard,7928.68,3,0,23786.04,Bank Transfer,Cancelled,Jose Dela Cruz
+ORD-00560,2025-06-30,Carrie Sanders,Pasig,DeepCool AK620,CPU Cooler,3689.51,2,15,6272.17,Cash,Completed,Jenny Castro
+ORD-00561,2024-10-19,Danielle Allison,Paranaque,BenQ MOBIUZ EX2710Q,Monitor,17462.42,3,5,49767.9,Installment,Pending,Paolo Mendoza
+ORD-00562,2026-01-09,Michael Wilson,Cebu City,Kingston KC3000 1TB,SSD,5891.85,3,0,17675.55,GCash,Completed,Carlos Reyes
+ORD-00563,2025-10-31,Diana Torres,Cebu City,Gigabyte B650 AORUS,Motherboard,14875.39,1,0,14875.39,Installment,Pending,Carlos Reyes
+ORD-00564,2025-08-31,Emily Wolfe,Mandaluyong,SteelSeries Rival 650,Gaming Mouse,3432.1,3,0,10296.3,GCash,Completed,Grace Villanueva
+ORD-00565,2025-05-13,Javier Park,Davao City,HyperX Cloud Alpha Wireless,Gaming Headset,7558.08,3,15,19273.1,Cash,Pending,Miguel Torres
+ORD-00566,2026-01-29,Brian Barton,Dasmarinas,Logitech G Pro X Superlight 2,Gaming Mouse,5989.35,2,5,11379.77,Credit Card,Refunded,Paolo Mendoza
+ORD-00567,2025-12-27,Gary Cox,Las Pinas,Intel Core i9-14900K,CPU,37154.27,1,10,33438.84,Installment,Cancelled,Jenny Castro
+ORD-00568,2026-04-28,Lindsey Thompson,Imus,SteelSeries Arctis Nova Pro,Gaming Headset,13040.68,3,15,33253.73,Cash,Pending,Paolo Mendoza
+ORD-00569,2025-08-16,Mary White MD,Cebu City,HyperX Pulsefire Haste 2,Gaming Mouse,2742.52,3,0,8227.56,Bank Transfer,Completed,Maria Santos
+ORD-00570,2025-04-24,Robert Mills,Makati,G.Skill Trident Z 16GB DDR4,RAM,4771.18,1,5,4532.62,Cash,Completed,Miguel Torres
+ORD-00571,2024-05-26,Vincent Buchanan,Bacoor,G.Skill Trident Z 16GB DDR4,RAM,4669.19,2,0,9338.38,Maya,Completed,Carlos Reyes
+ORD-00572,2025-06-01,Mr. Craig Jones,Makati,Kingston Fury 64GB DDR5,RAM,16632.51,3,10,44907.78,Debit Card,Shipped,Grace Villanueva
+ORD-00573,2024-08-24,Annette Rodriguez,Cebu City,Corsair H150i Elite Capellix,CPU Cooler,7687.46,3,0,23062.38,Cash,Completed,Maria Santos
+ORD-00574,2026-02-15,Lisa Ball,Pasig,Corsair K100 RGB,Gaming Keyboard,9252.1,3,10,24980.67,Maya,Completed,Ana Bautista
+ORD-00575,2025-05-04,Gabrielle Hester,Antipolo,The Witcher 3 GOTY,PC Game,1499.49,3,0,4498.47,Cash,Refunded,Jenny Castro
+ORD-00576,2024-09-21,Thomas Hodges,Dasmarinas,Noctua NH-D15,CPU Cooler,5319.65,2,5,10107.33,Cash,Completed,Grace Villanueva
+ORD-00577,2025-03-26,Brandon Wall,Quezon City,ASUS ROG Maximus Z790,Motherboard,33676.25,2,5,63984.88,Debit Card,Cancelled,Miguel Torres
+ORD-00578,2024-07-15,Terry Frank,Caloocan,Corsair H150i Elite Capellix,CPU Cooler,7629.65,3,20,18311.16,Installment,Shipped,Paolo Mendoza
+ORD-00579,2025-09-24,Dustin Wheeler,Quezon City,Corsair 4000D Airflow,PC Case,5739.47,3,0,17218.41,GCash,Completed,Jose Dela Cruz
+ORD-00580,2025-08-10,Eduardo Peterson,Dasmarinas,Corsair K100 RGB,Gaming Keyboard,9784.82,3,0,29354.46,Installment,Completed,Ana Bautista
+ORD-00581,2025-10-22,Patricia Young,Paranaque,Logitech G535,Gaming Headset,5376.75,1,10,4839.08,Bank Transfer,Shipped,Ramon Flores
+ORD-00582,2025-03-28,Karen Weaver,Pasig,Cyberpunk 2077,PC Game,1911.66,2,0,3823.32,GCash,Completed,Maria Santos
+ORD-00583,2024-10-09,Bruce Dixon,Las Pinas,NVIDIA RTX 4090,GPU,87902.89,2,10,158225.2,Maya,Completed,Miguel Torres
+ORD-00584,2025-04-11,Deborah Hebert,Taguig,be quiet! Dark Power 12 1000W,Power Supply,11194.36,2,5,21269.28,Bank Transfer,Completed,Maria Santos
+ORD-00585,2025-07-15,Tammy Jennings,Antipolo,Noctua NH-D15,CPU Cooler,5754.17,3,0,17262.51,GCash,Shipped,Maria Santos
+ORD-00586,2024-10-28,Kelly Rodriguez,Makati,Seagate IronWolf 8TB,HDD,9176.24,3,0,27528.72,Installment,Pending,Jenny Castro
+ORD-00587,2026-04-10,Matthew Flowers,Davao City,be quiet! Dark Power 12 1000W,Power Supply,11806.5,1,5,11216.17,Maya,Completed,Ramon Flores
+ORD-00588,2026-03-14,Jessica Hall,Paranaque,Corsair K100 RGB,Gaming Keyboard,9445.34,3,0,28336.02,Installment,Completed,Liza Aquino
+ORD-00589,2025-02-05,Joseph Tucker,Antipolo,AMD Ryzen 7 7700X,CPU,21624.3,1,0,21624.3,Cash,Completed,Ramon Flores
+ORD-00590,2025-03-11,Ann Fitzgerald,Paranaque,DeepCool AK620,CPU Cooler,3822.16,2,0,7644.32,Bank Transfer,Shipped,Liza Aquino
+ORD-00591,2024-12-12,Robert Rubio,Davao City,ASUS TUF B760M,Motherboard,9772.6,3,0,29317.8,Cash,Completed,Miguel Torres
+ORD-00592,2025-11-01,Scott Nichols,Imus,ASUS ROG Maximus Z790,Motherboard,31270.52,3,20,75049.25,Cash,Completed,Jenny Castro
+ORD-00593,2026-02-22,Angela Garcia,Bacoor,FIFA 24,PC Game,2114.14,1,0,2114.14,Cash,Completed,Jenny Castro
+ORD-00594,2026-01-01,Stacy Garcia,Antipolo,Toshiba P300 6TB,HDD,6300.01,3,0,18900.03,GCash,Completed,Ana Bautista
+ORD-00595,2025-02-26,Julie Williams,Antipolo,WD Red Plus 4TB,HDD,5087.98,3,15,12974.35,Maya,Completed,Grace Villanueva
+ORD-00596,2025-03-28,Deborah Palmer,Davao City,ASUS ROG Swift PG279QM,Monitor,34276.96,2,0,68553.92,Installment,Completed,Ana Bautista
+ORD-00597,2024-11-06,Roberto Morrison,Pasig,Corsair Dark Core RGB Pro,Gaming Mouse,2974.51,2,0,5949.02,Debit Card,Pending,Jenny Castro
+ORD-00598,2026-04-16,Manuel Jensen,Dasmarinas,Fractal Design Torrent,PC Case,9595.94,2,10,17272.69,Cash,Completed,Maria Santos
+ORD-00599,2025-05-04,Joann Mason,Bacoor,Razer BlackShark V2 Pro,Gaming Headset,9169.86,1,10,8252.87,Bank Transfer,Completed,Maria Santos
+ORD-00600,2025-03-06,Jacob Bradford,Antipolo,Logitech G Pro X Superlight 2,Gaming Mouse,5960.99,3,15,15200.52,Cash,Completed,Ramon Flores
+ORD-00601,2025-01-30,Jessica Price,Paranaque,Corsair K100 RGB,Gaming Keyboard,9328.18,1,10,8395.36,Cash,Completed,Jenny Castro
+ORD-00602,2025-07-31,Valerie Figueroa PhD,Las Pinas,Elden Ring,PC Game,2210.72,2,20,3537.15,Credit Card,Pending,Jose Dela Cruz
+ORD-00603,2025-12-16,Molly Swanson,Dasmarinas,Phanteks Eclipse P500A,PC Case,7699.21,2,0,15398.42,Maya,Completed,Grace Villanueva
+ORD-00604,2026-01-05,Emily Blanchard,Antipolo,Elden Ring,PC Game,2339.88,2,5,4445.77,Cash,Completed,Jose Dela Cruz
+ORD-00605,2025-05-03,Renee Gonzalez,Davao City,Corsair Dark Core RGB Pro,Gaming Mouse,3272.63,1,0,3272.63,GCash,Shipped,Miguel Torres
+ORD-00606,2024-07-07,Chase Hobbs,Pasig,WD Blue 2TB,HDD,2677.98,1,10,2410.18,Debit Card,Cancelled,Jenny Castro
+ORD-00607,2025-08-23,Carl Thomas,Bacoor,Corsair TC100 Relaxed,Gaming Chair,8657.86,1,15,7359.18,Cash,Completed,Miguel Torres
+ORD-00608,2026-04-27,Jason Baker,Taguig,Razer BlackShark V2 Pro,Gaming Headset,8812.76,3,0,26438.28,Credit Card,Completed,Grace Villanueva
+ORD-00609,2025-12-13,Sean Holland PhD,Pasig,Cyberpunk 2077,PC Game,1849.5,4,0,7398.0,Installment,Completed,Liza Aquino
+ORD-00610,2025-05-03,Lisa Robinson,Mandaluyong,Corsair 4000D Airflow,PC Case,6498.45,1,10,5848.6,Maya,Cancelled,Ana Bautista
+ORD-00611,2024-06-25,Margaret Koch MD,Pasig,AMD RX 7800 XT,GPU,29302.6,1,0,29302.6,Cash,Completed,Maria Santos
+ORD-00612,2024-11-14,Michele Lee,Dasmarinas,GTA V Premium,PC Game,1214.63,3,15,3097.31,Debit Card,Completed,Jenny Castro
+ORD-00613,2025-12-26,Kevin Espinoza,Cebu City,MSI PRO B660M,Motherboard,7306.4,2,0,14612.8,Cash,Completed,Grace Villanueva
+ORD-00614,2026-03-23,Travis Baker,Cebu City,G.Skill Trident Z 16GB DDR4,RAM,4699.94,1,10,4229.95,Credit Card,Completed,Jose Dela Cruz
+ORD-00615,2026-02-24,John Moore,Bacoor,NZXT Kraken Z73,CPU Cooler,9359.13,3,15,23865.78,Bank Transfer,Completed,Miguel Torres
+ORD-00616,2024-05-10,Sarah Peterson,Davao City,NVIDIA RTX 4080,GPU,66129.73,2,20,105807.57,Installment,Completed,Ramon Flores
+ORD-00617,2025-11-23,Matthew Welch,Makati,"Samsung Odyssey G7 27""",Monitor,23522.23,1,10,21170.01,Maya,Pending,Liza Aquino
+ORD-00618,2026-04-19,Victoria Noble,Cebu City,Corsair TC100 Relaxed,Gaming Chair,8315.84,1,0,8315.84,GCash,Completed,Carlos Reyes
+ORD-00619,2025-05-03,Sarah Jones,Cebu City,MSI PRO B660M,Motherboard,8092.04,3,15,20634.7,Cash,Completed,Maria Santos
+ORD-00620,2025-03-12,Molly Knight,Caloocan,TeamGroup T-Force 32GB DDR4,RAM,7596.69,3,0,22790.07,Cash,Cancelled,Maria Santos
+ORD-00621,2025-02-26,Margaret Jackson,Paranaque,AMD RX 7900 XTX,GPU,57689.99,3,10,155762.97,Installment,Shipped,Ramon Flores
+ORD-00622,2024-06-08,Melissa Gonzalez,Davao City,NZXT Kraken Z73,CPU Cooler,9050.01,1,15,7692.51,Installment,Completed,Jenny Castro
+ORD-00623,2024-05-07,Lauren Allen DVM,Antipolo,SteelSeries Apex Pro,Gaming Keyboard,8020.62,3,20,19249.49,GCash,Shipped,Ramon Flores
+ORD-00624,2024-11-12,Susan Porter,Antipolo,Kingston Fury 64GB DDR5,RAM,16345.14,1,20,13076.11,Cash,Completed,Ramon Flores
+ORD-00625,2026-01-11,Anthony Martinez,Caloocan,WD Black SN850X 1TB,SSD,5704.92,3,20,13691.81,GCash,Completed,Paolo Mendoza
+ORD-00626,2024-08-02,Michael Williams,Pasig,AMD Ryzen 9 7950X,CPU,39830.91,3,20,95594.18,GCash,Completed,Jose Dela Cruz
+ORD-00627,2025-11-09,Linda Simmons,Antipolo,Thermaltake Toughpower 850W,Power Supply,5928.27,3,5,16895.57,Credit Card,Pending,Ramon Flores
+ORD-00628,2025-02-24,Tiffany Key,Caloocan,Logitech G915 TKL,Gaming Keyboard,9107.86,3,5,25957.4,Cash,Completed,Jenny Castro
+ORD-00629,2025-03-02,Rebecca Hendrix,Las Pinas,Seagate FireCuda 530 4TB,SSD,18659.66,3,5,53180.03,Installment,Shipped,Maria Santos
+ORD-00630,2025-04-21,Shane Jackson,Caloocan,Razer DeathAdder V3 Pro,Gaming Mouse,4881.55,3,0,14644.65,Debit Card,Completed,Liza Aquino
+ORD-00631,2024-08-07,Kaitlyn Braun,Taguig,Corsair K100 RGB,Gaming Keyboard,9899.99,3,15,25244.97,Bank Transfer,Completed,Carlos Reyes
+ORD-00632,2026-01-04,Jennifer Bradley,Quezon City,Keychron Q1 Pro,Gaming Keyboard,9124.65,2,10,16424.37,Credit Card,Completed,Ana Bautista
+ORD-00633,2026-04-26,Michael Obrien,Taguig,Seagate Barracuda 4TB,HDD,4165.42,3,5,11871.45,Cash,Cancelled,Paolo Mendoza
+ORD-00634,2025-07-27,Angela Watkins MD,Manila,Crucial P5 Plus 2TB,SSD,7189.65,1,15,6111.2,Maya,Completed,Paolo Mendoza
+ORD-00635,2024-12-05,Julie Clark,Davao City,WD Black SN850X 1TB,SSD,5730.25,3,10,15471.67,Cash,Completed,Jose Dela Cruz
+ORD-00636,2025-08-04,Ronald Kelly,Makati,Hogwarts Legacy,PC Game,2509.9,1,0,2509.9,Installment,Completed,Ramon Flores
+ORD-00637,2025-11-07,Andrew Clark,Bacoor,WD Red Plus 4TB,HDD,5054.09,1,10,4548.68,GCash,Completed,Maria Santos
+ORD-00638,2026-03-14,Dana Thomas,Las Pinas,Corsair H150i Elite Capellix,CPU Cooler,8471.37,3,10,22872.7,Credit Card,Completed,Ana Bautista
+ORD-00639,2024-06-27,Tiffany Curtis,Cebu City,"Samsung Odyssey G7 27""",Monitor,22400.7,2,10,40321.26,Debit Card,Completed,Paolo Mendoza
+ORD-00640,2024-11-11,Maria Thompson,Imus,AMD RX 7800 XT,GPU,26904.02,2,0,53808.04,Cash,Cancelled,Miguel Torres
+ORD-00641,2024-05-22,Mark Powell,Taguig,AndaSeat Kaiser 3,Gaming Chair,19295.5,3,0,57886.5,Cash,Pending,Jenny Castro
+ORD-00642,2026-01-20,Crystal Downs,Antipolo,Logitech G915 TKL,Gaming Keyboard,9572.59,2,15,16273.4,Installment,Completed,Carlos Reyes
+ORD-00643,2026-01-10,Christopher Bryant,Davao City,Lian Li O11 Dynamic EVO,PC Case,8403.72,2,15,14286.32,Bank Transfer,Shipped,Ana Bautista
+ORD-00644,2026-03-26,Joseph Smith,Bacoor,Razer BlackWidow V4 Pro,Gaming Keyboard,7588.98,2,10,13660.16,Installment,Completed,Miguel Torres
+ORD-00645,2025-03-11,Angela Reeves,Quezon City,Gigabyte B650 AORUS,Motherboard,13495.32,3,15,34413.07,Cash,Shipped,Jose Dela Cruz
+ORD-00646,2025-02-02,Logan Bonilla,Bacoor,Fractal Design Torrent,PC Case,9027.28,3,0,27081.84,Bank Transfer,Completed,Ana Bautista
+ORD-00647,2025-07-24,Michael Craig,Davao City,NZXT H510 Flow,PC Case,5418.76,1,20,4335.01,Maya,Completed,Ana Bautista
+ORD-00648,2025-09-22,Olivia Taylor,Dasmarinas,HyperX Cloud Alpha Wireless,Gaming Headset,7023.83,1,0,7023.83,Bank Transfer,Cancelled,Jenny Castro
+ORD-00649,2025-09-08,Mr. Joe Mathews,Pasig,LG 27GN950-B 4K 144Hz,Monitor,29809.83,3,0,89429.49,Cash,Shipped,Liza Aquino
+ORD-00650,2026-02-22,Deanna Martinez,Paranaque,Phanteks Eclipse P500A,PC Case,8102.36,2,0,16204.72,Cash,Refunded,Miguel Torres
+ORD-00651,2024-09-19,Nicholas Willis,Taguig,EVGA SuperNOVA 850W,Power Supply,7437.68,1,0,7437.68,Debit Card,Completed,Paolo Mendoza
+ORD-00652,2025-12-15,Stanley Williams,Quezon City,AMD Ryzen 7 7700X,CPU,20041.87,3,20,48100.49,Bank Transfer,Completed,Paolo Mendoza
+ORD-00653,2025-05-01,Kimberly Rogers,Antipolo,Fractal Design Torrent,PC Case,9480.43,1,15,8058.37,GCash,Completed,Liza Aquino
+ORD-00654,2024-12-26,Tracy Mitchell,Makati,Seagate IronWolf 8TB,HDD,10253.12,1,10,9227.81,Debit Card,Completed,Grace Villanueva
+ORD-00655,2025-11-27,Deanna Daniels,Imus,Toshiba P300 6TB,HDD,6354.32,2,0,12708.64,Credit Card,Completed,Liza Aquino
+ORD-00656,2026-01-28,Rebecca Winters,Antipolo,Logitech G535,Gaming Headset,4959.72,1,10,4463.75,Bank Transfer,Completed,Ana Bautista
+ORD-00657,2024-12-21,Thomas Williams,Taguig,Sony WH-1000XM5,Gaming Headset,19046.2,1,10,17141.58,Maya,Completed,Jose Dela Cruz
+ORD-00658,2024-11-12,Sarah Alexander,Cebu City,Logitech G915 TKL,Gaming Keyboard,9188.53,1,0,9188.53,Installment,Completed,Paolo Mendoza
+ORD-00659,2024-08-07,Zachary Richardson,Antipolo,Corsair H150i Elite Capellix,CPU Cooler,8542.4,2,0,17084.8,GCash,Pending,Ramon Flores
+ORD-00660,2025-10-13,Dana Tate,Las Pinas,NVIDIA RTX 4060,GPU,19490.03,1,20,15592.02,Bank Transfer,Completed,Maria Santos
+ORD-00661,2025-10-09,Charles Jackson,Imus,Fractal Design Torrent,PC Case,8900.69,2,10,16021.24,Credit Card,Pending,Liza Aquino
+ORD-00662,2025-05-18,Cheryl White,Antipolo,AMD Ryzen 9 7950X,CPU,36791.05,3,10,99335.83,Bank Transfer,Completed,Paolo Mendoza
+ORD-00663,2025-09-26,Todd Collins,Bacoor,Kingston Fury 64GB DDR5,RAM,16052.26,3,10,43341.1,Debit Card,Completed,Maria Santos
+ORD-00664,2024-07-14,Mr. Stephen Robinson MD,Dasmarinas,Thermaltake Toughpower 850W,Power Supply,5957.87,3,0,17873.61,Installment,Cancelled,Liza Aquino
+ORD-00665,2024-09-26,Lauren York,Davao City,Thermaltake Toughpower 850W,Power Supply,6214.47,1,0,6214.47,Credit Card,Completed,Liza Aquino
+ORD-00666,2024-05-25,Abigail Klein,Paranaque,Red Dead Redemption 2,PC Game,2113.13,5,15,8980.8,Debit Card,Completed,Liza Aquino
+ORD-00667,2025-02-21,Chelsea Lewis,Las Pinas,HyperX Pulsefire Haste 2,Gaming Mouse,2878.79,2,5,5469.7,GCash,Completed,Jose Dela Cruz
+ORD-00668,2025-11-13,Stacy Taylor,Davao City,Razer DeathAdder V3 Pro,Gaming Mouse,5036.66,3,15,12843.48,Maya,Shipped,Ramon Flores
+ORD-00669,2024-06-21,Aaron Hensley,Imus,NVIDIA RTX 4090,GPU,86361.2,2,10,155450.16,Debit Card,Completed,Paolo Mendoza
+ORD-00670,2024-08-18,Richard Bell,Paranaque,Keychron Q1 Pro,Gaming Keyboard,8207.51,3,0,24622.53,Debit Card,Completed,Miguel Torres
+ORD-00671,2025-01-16,Amber Warren,Caloocan,MSI MEG Z790 ACE,Motherboard,29697.89,2,15,50486.41,Installment,Completed,Jose Dela Cruz
+ORD-00672,2025-11-19,Rachel Macias,Las Pinas,Intel Core i9-14900K,CPU,36733.63,2,20,58773.81,Cash,Completed,Miguel Torres
+ORD-00673,2025-03-21,Cathy Jackson,Antipolo,NZXT Kraken Z73,CPU Cooler,8732.41,3,10,23577.51,Debit Card,Completed,Grace Villanueva
+ORD-00674,2025-02-25,Jason Gillespie,Mandaluyong,Thermaltake Toughpower 850W,Power Supply,6275.81,3,0,18827.43,Cash,Cancelled,Ana Bautista
+ORD-00675,2026-01-12,Sharon George,Makati,Keychron Q1 Pro,Gaming Keyboard,8638.37,2,5,16412.9,GCash,Completed,Carlos Reyes
+ORD-00676,2024-08-18,Lori Adams,Paranaque,be quiet! Dark Rock Pro 4,CPU Cooler,4507.12,2,10,8112.82,Debit Card,Completed,Jenny Castro
+ORD-00677,2024-05-28,Christopher Blevins,Manila,Samsung 990 Pro 2TB,SSD,9583.92,2,10,17251.06,Cash,Completed,Liza Aquino
+ORD-00678,2025-10-28,Ariel Mcclure,Bacoor,ASUS TUF B760M,Motherboard,9740.92,2,5,18507.75,Bank Transfer,Completed,Ramon Flores
+ORD-00679,2024-06-10,Jordan Hernandez,Caloocan,Logitech G535,Gaming Headset,4915.44,1,5,4669.67,Installment,Pending,Grace Villanueva
+ORD-00680,2025-11-03,Mary Gilmore,Taguig,Razer BlackWidow V4 Pro,Gaming Keyboard,7445.26,3,10,20102.2,Maya,Shipped,Maria Santos
+ORD-00681,2026-03-10,Alison Farrell,Makati,G.Skill Trident Z 16GB DDR4,RAM,4470.48,3,5,12740.87,Bank Transfer,Pending,Grace Villanueva
+ORD-00682,2026-02-09,Raymond Reynolds,Manila,NZXT H510 Flow,PC Case,5489.53,1,0,5489.53,Maya,Refunded,Maria Santos
+ORD-00683,2026-01-05,Ryan Goodman,Quezon City,Seagate FireCuda 530 4TB,SSD,17437.61,2,15,29643.94,Maya,Completed,Carlos Reyes
+ORD-00684,2024-11-23,Tamara Mclaughlin,Pasig,NZXT H510 Flow,PC Case,5507.08,2,20,8811.33,Debit Card,Shipped,Carlos Reyes
+ORD-00685,2024-09-13,Mary Williams,Taguig,Seagate Barracuda 4TB,HDD,4306.13,1,0,4306.13,GCash,Completed,Paolo Mendoza
+ORD-00686,2025-10-22,Michael Hall,Manila,NZXT H510 Flow,PC Case,5383.56,2,20,8613.7,GCash,Completed,Ana Bautista
+ORD-00687,2026-01-27,Jay Wright,Imus,be quiet! Dark Power 12 1000W,Power Supply,10857.82,1,0,10857.82,GCash,Completed,Paolo Mendoza
+ORD-00688,2025-10-25,Henry Gamble,Bacoor,GTA V Premium,PC Game,1225.11,3,0,3675.33,GCash,Completed,Paolo Mendoza
+ORD-00689,2024-09-13,Keith Gilmore,Paranaque,Noctua NH-D15,CPU Cooler,5433.98,3,0,16301.94,GCash,Completed,Ana Bautista
+ORD-00690,2026-01-05,Dr. Jeffrey Wright,Makati,NVIDIA RTX 4080,GPU,67920.86,2,0,135841.72,Cash,Completed,Maria Santos
+ORD-00691,2026-02-27,Brandon Bell,Mandaluyong,EVGA SuperNOVA 850W,Power Supply,6659.38,1,10,5993.44,Bank Transfer,Shipped,Grace Villanueva
+ORD-00692,2024-05-01,Danielle Anderson,Dasmarinas,Kingston Fury 64GB DDR5,RAM,17049.91,1,0,17049.91,Cash,Completed,Liza Aquino
+ORD-00693,2025-07-14,Antonio Hodges,Imus,Secretlab Titan Evo 2022,Gaming Chair,21097.26,3,0,63291.78,GCash,Shipped,Jose Dela Cruz
+ORD-00694,2026-01-27,Dr. Katherine Bender,Pasig,NZXT H510 Flow,PC Case,5486.31,3,20,13167.14,Installment,Pending,Jenny Castro
+ORD-00695,2026-04-15,Dalton Schmidt,Makati,Razer DeathAdder V3 Pro,Gaming Mouse,4575.37,2,0,9150.74,GCash,Shipped,Jenny Castro
+ORD-00696,2025-10-27,Scott Carr,Antipolo,Corsair Dark Core RGB Pro,Gaming Mouse,3101.56,3,15,7908.98,Maya,Completed,Paolo Mendoza
+ORD-00697,2024-08-28,Raymond Anderson,Paranaque,Toshiba P300 6TB,HDD,6889.09,2,20,11022.54,Installment,Shipped,Paolo Mendoza
+ORD-00698,2025-01-23,Hannah Wang MD,Caloocan,Corsair Vengeance 32GB DDR5,RAM,8752.2,2,0,17504.4,Credit Card,Shipped,Jenny Castro
+ORD-00699,2024-10-23,Brenda Barber,Antipolo,AMD Ryzen 5 7600X,CPU,14362.51,3,0,43087.53,Installment,Cancelled,Liza Aquino
+ORD-00700,2024-07-03,Kenneth Powell,Caloocan,Corsair K100 RGB,Gaming Keyboard,9365.27,3,0,28095.81,Installment,Pending,Ramon Flores
+ORD-00701,2024-08-25,Kristin Hamilton,Pasig,MSI PRO B660M,Motherboard,7893.63,3,0,23680.89,Debit Card,Pending,Liza Aquino
+ORD-00702,2026-04-01,Jonathan Walls,Cebu City,NVIDIA RTX 4090,GPU,92563.21,1,0,92563.21,Maya,Shipped,Carlos Reyes
+ORD-00703,2026-02-22,Megan Conner,Las Pinas,ASUS ROG Maximus Z790,Motherboard,32729.78,1,0,32729.78,Debit Card,Pending,Jenny Castro
+ORD-00704,2025-06-01,James Savage,Antipolo,DeepCool AK620,CPU Cooler,3693.19,2,0,7386.38,Bank Transfer,Completed,Maria Santos
+ORD-00705,2026-01-24,Brian Hester,Manila,Intel Core i7-14700K,CPU,23063.97,1,5,21910.77,Credit Card,Shipped,Paolo Mendoza
+ORD-00706,2024-05-13,Cindy Combs,Makati,Corsair Dark Core RGB Pro,Gaming Mouse,3219.91,3,0,9659.73,Cash,Shipped,Carlos Reyes
+ORD-00707,2025-09-08,Jennifer Miller,Quezon City,Logitech G Pro X Superlight 2,Gaming Mouse,5913.43,1,0,5913.43,GCash,Refunded,Ana Bautista
+ORD-00708,2024-07-21,Matthew Wilson,Dasmarinas,NZXT Kraken Z73,CPU Cooler,8805.77,3,15,22454.71,Maya,Completed,Paolo Mendoza
+ORD-00709,2026-01-28,Margaret Ramirez,Pasig,HyperX Pulsefire Haste 2,Gaming Mouse,2834.38,1,20,2267.5,Bank Transfer,Pending,Jenny Castro
+ORD-00710,2025-02-17,Shelia Wolfe,Taguig,Corsair Dark Core RGB Pro,Gaming Mouse,3247.27,1,20,2597.82,Cash,Completed,Liza Aquino
+ORD-00711,2025-04-28,Kelly Gonzalez,Paranaque,Elden Ring,PC Game,2266.19,5,5,10764.4,Credit Card,Cancelled,Paolo Mendoza
+ORD-00712,2024-05-12,Lori Jennings,Pasig,Toshiba P300 6TB,HDD,6577.03,3,5,18744.54,Cash,Shipped,Ana Bautista
+ORD-00713,2024-07-07,Donna Day,Mandaluyong,BenQ MOBIUZ EX2710Q,Monitor,15713.43,3,15,40069.25,Debit Card,Completed,Ramon Flores
+ORD-00714,2025-09-30,Denise Hunt,Cebu City,AMD Ryzen 5 7600X,CPU,13372.79,2,10,24071.02,Credit Card,Completed,Carlos Reyes
+ORD-00715,2024-10-31,Anna Doyle,Bacoor,WD Black SN850X 1TB,SSD,5893.34,2,0,11786.68,Installment,Shipped,Miguel Torres
+ORD-00716,2025-10-09,Robert Townsend,Manila,AndaSeat Kaiser 3,Gaming Chair,18480.43,3,10,49897.16,Debit Card,Completed,Liza Aquino
+ORD-00717,2025-12-26,David Bell,Imus,G.Skill Trident Z 16GB DDR4,RAM,4453.87,3,0,13361.61,Credit Card,Completed,Maria Santos
+ORD-00718,2024-12-09,Jason Cook,Pasig,"Dell S2722DGM 27""",Monitor,14495.04,1,15,12320.78,Installment,Completed,Jenny Castro
+ORD-00719,2026-02-18,Rodney Phelps,Paranaque,TeamGroup T-Force 32GB DDR4,RAM,7516.99,3,15,19168.32,GCash,Pending,Grace Villanueva
+ORD-00720,2025-12-26,Tammy Newton,Manila,Red Dead Redemption 2,PC Game,1911.21,5,5,9078.25,Installment,Completed,Liza Aquino
+ORD-00721,2025-12-23,Gloria Curtis,Bacoor,WD Red Plus 4TB,HDD,5062.39,1,20,4049.91,Bank Transfer,Shipped,Grace Villanueva
+ORD-00722,2025-10-11,Donna Cobb,Caloocan,Secretlab Titan Evo 2022,Gaming Chair,22991.83,3,5,65526.72,GCash,Completed,Liza Aquino
+ORD-00723,2025-10-22,John Gray,Manila,DeepCool AK620,CPU Cooler,3403.53,3,15,8679.0,Bank Transfer,Completed,Ramon Flores
+ORD-00724,2024-09-19,Kyle Robinson,Imus,Phanteks Eclipse P500A,PC Case,7772.16,1,0,7772.16,Debit Card,Completed,Jose Dela Cruz
+ORD-00725,2024-12-02,Rachel Carter,Taguig,Kingston Fury 64GB DDR5,RAM,15398.11,3,15,39265.18,Credit Card,Completed,Maria Santos
+ORD-00726,2025-09-09,Michelle Brennan,Mandaluyong,Thermaltake Toughpower 850W,Power Supply,6091.04,3,0,18273.12,Cash,Shipped,Ana Bautista
+ORD-00727,2025-06-15,Daniel Figueroa,Bacoor,Corsair 4000D Airflow,PC Case,6287.02,1,10,5658.32,Cash,Pending,Ana Bautista
+ORD-00728,2026-04-22,Jennifer Fox,Antipolo,ASUS ROG Maximus Z790,Motherboard,31678.03,2,0,63356.06,GCash,Pending,Maria Santos
+ORD-00729,2024-09-17,Aaron Martin,Antipolo,Battlefield 2042,PC Game,1013.53,3,0,3040.59,Bank Transfer,Completed,Carlos Reyes
+ORD-00730,2026-02-28,Billy Barber,Imus,Razer BlackWidow V4 Pro,Gaming Keyboard,7315.41,2,10,13167.74,Debit Card,Shipped,Grace Villanueva
+ORD-00731,2025-04-30,Michael Ortiz,Cebu City,TeamGroup T-Force 32GB DDR4,RAM,6697.12,1,0,6697.12,Installment,Pending,Maria Santos
+ORD-00732,2024-12-25,Frank Castillo,Las Pinas,NVIDIA RTX 4060,GPU,19163.61,3,0,57490.83,Credit Card,Cancelled,Carlos Reyes
+ORD-00733,2025-09-21,Mr. Jeremy Richardson MD,Bacoor,Seagate Barracuda 4TB,HDD,3983.07,2,0,7966.14,Cash,Completed,Ana Bautista
+ORD-00734,2025-02-23,Andrew Hall,Bacoor,MSI PRO B660M,Motherboard,7713.67,2,10,13884.61,Maya,Completed,Carlos Reyes
+ORD-00735,2024-11-29,Joy Wyatt,Manila,Thermaltake Toughpower 850W,Power Supply,6515.44,3,0,19546.32,Credit Card,Completed,Ana Bautista
+ORD-00736,2025-12-13,Lisa Webb,Quezon City,Corsair K100 RGB,Gaming Keyboard,9411.58,2,15,15999.69,Debit Card,Cancelled,Miguel Torres
+ORD-00737,2025-02-21,Heidi Farrell,Dasmarinas,The Witcher 3 GOTY,PC Game,1619.46,1,0,1619.46,Debit Card,Cancelled,Ana Bautista
+ORD-00738,2025-09-30,Amy Murphy,Antipolo,Thermaltake Toughpower 850W,Power Supply,6578.95,1,0,6578.95,Cash,Completed,Maria Santos
+ORD-00739,2026-04-18,Rebecca Davis,Manila,G.Skill Trident Z 16GB DDR4,RAM,4612.94,2,10,8303.29,GCash,Cancelled,Ana Bautista
+ORD-00740,2025-01-03,Latoya Anthony,Manila,AndaSeat Kaiser 3,Gaming Chair,17923.3,2,5,34054.27,Credit Card,Shipped,Liza Aquino
+ORD-00741,2025-04-15,Joshua Downs,Dasmarinas,Toshiba P300 6TB,HDD,6405.3,3,0,19215.9,Credit Card,Shipped,Ramon Flores
+ORD-00742,2025-11-10,Ann Sullivan,Paranaque,Secretlab Titan Evo 2022,Gaming Chair,24015.65,2,0,48031.3,Debit Card,Completed,Jose Dela Cruz
+ORD-00743,2026-03-30,Teresa Mayer,Dasmarinas,NVIDIA RTX 4060,GPU,20146.62,3,10,54395.87,Maya,Cancelled,Ramon Flores
+ORD-00744,2025-11-27,Peter Smith DDS,Caloocan,MSI PRO B660M,Motherboard,7296.84,2,10,13134.31,Maya,Completed,Ana Bautista
+ORD-00745,2024-12-11,Richard Zuniga,Bacoor,Elden Ring,PC Game,2281.74,2,20,3650.78,Bank Transfer,Completed,Paolo Mendoza
+ORD-00746,2025-06-01,April Brown,Paranaque,DXRacer Formula Series,Gaming Chair,12174.12,1,15,10348.0,Maya,Cancelled,Liza Aquino
+ORD-00747,2025-09-10,Scott Flores,Las Pinas,AMD RX 7800 XT,GPU,28838.44,3,0,86515.32,Maya,Completed,Carlos Reyes
+ORD-00748,2025-04-19,Kayla Alvarado,Bacoor,Razer BlackWidow V4 Pro,Gaming Keyboard,8115.15,2,5,15418.79,Installment,Completed,Miguel Torres
+ORD-00749,2024-11-06,Andrea Lin,Antipolo,G.Skill Trident Z 16GB DDR4,RAM,4347.07,1,0,4347.07,Cash,Shipped,Miguel Torres
+ORD-00750,2026-01-18,Kenneth Smith,Manila,BenQ MOBIUZ EX2710Q,Monitor,16669.67,3,0,50009.01,Credit Card,Completed,Maria Santos
+ORD-00751,2025-05-29,Jacob Christian,Pasig,Corsair Dark Core RGB Pro,Gaming Mouse,2910.34,3,5,8294.47,Maya,Shipped,Ramon Flores
+ORD-00752,2024-12-11,Christopher Smith,Imus,Corsair 4000D Airflow,PC Case,5823.76,1,0,5823.76,GCash,Completed,Miguel Torres
+ORD-00753,2026-03-27,Nicole Brewer,Cebu City,EVGA SuperNOVA 850W,Power Supply,7429.48,1,20,5943.58,Debit Card,Completed,Grace Villanueva
+ORD-00754,2026-03-13,Donald Smith,Manila,Fractal Design Torrent,PC Case,9720.15,1,5,9234.14,Cash,Completed,Ramon Flores
+ORD-00755,2025-05-31,William Conner,Caloocan,SteelSeries Rival 650,Gaming Mouse,3531.93,3,10,9536.21,Bank Transfer,Pending,Carlos Reyes
+ORD-00756,2024-07-08,Mark Gardner,Taguig,Noctua NH-D15,CPU Cooler,5597.58,1,0,5597.58,Bank Transfer,Completed,Carlos Reyes
+ORD-00757,2024-11-30,Sara Jones,Mandaluyong,NZXT Kraken Z73,CPU Cooler,9246.77,3,0,27740.31,Debit Card,Completed,Miguel Torres
+ORD-00758,2024-06-22,Thomas Irwin,Manila,Razer BlackWidow V4 Pro,Gaming Keyboard,7644.02,2,0,15288.04,Bank Transfer,Pending,Paolo Mendoza
+ORD-00759,2025-09-19,Corey Perry,Caloocan,DXRacer Formula Series,Gaming Chair,12234.44,3,5,34868.15,GCash,Completed,Jose Dela Cruz
+ORD-00760,2025-10-05,David Adams,Taguig,Corsair K100 RGB,Gaming Keyboard,10361.43,3,10,27975.86,Credit Card,Completed,Jenny Castro
+ORD-00761,2025-07-03,Jennifer Burke,Quezon City,Intel Core i7-14700K,CPU,22397.15,3,0,67191.45,Credit Card,Cancelled,Liza Aquino
+ORD-00762,2024-09-06,Philip Kelley,Mandaluyong,Razer DeathAdder V3 Pro,Gaming Mouse,5077.23,1,0,5077.23,Bank Transfer,Completed,Liza Aquino
+ORD-00763,2024-06-13,Christopher Fowler,Antipolo,AMD RX 7800 XT,GPU,29570.57,3,20,70969.37,Maya,Refunded,Ramon Flores
+ORD-00764,2025-06-21,Trevor Hoffman,Dasmarinas,NZXT Kraken Z73,CPU Cooler,8609.27,1,0,8609.27,Installment,Pending,Jose Dela Cruz
+ORD-00765,2025-12-20,Edward Williamson,Makati,G.Skill Trident Z 16GB DDR4,RAM,4395.74,3,0,13187.22,Bank Transfer,Completed,Jenny Castro
+ORD-00766,2024-08-15,Selena Stewart,Imus,WD Black SN850X 1TB,SSD,5805.8,1,0,5805.8,Credit Card,Completed,Carlos Reyes
+ORD-00767,2025-09-17,Angela Lopez,Paranaque,Corsair 4000D Airflow,PC Case,6469.87,3,20,15527.69,Debit Card,Completed,Ana Bautista
+ORD-00768,2025-08-02,Michael Garcia,Antipolo,MSI PRO B660M,Motherboard,7866.9,2,5,14947.11,Cash,Completed,Carlos Reyes
+ORD-00769,2025-08-18,Mark Johnston,Davao City,MSI PRO B660M,Motherboard,7437.88,3,10,20082.28,GCash,Shipped,Jose Dela Cruz
+ORD-00770,2025-04-23,John Guerrero,Dasmarinas,Corsair Vengeance 32GB DDR5,RAM,8907.93,1,0,8907.93,Cash,Cancelled,Grace Villanueva
+ORD-00771,2025-05-24,Kimberly Simpson,Cebu City,Seagate FireCuda 530 4TB,SSD,19585.04,1,0,19585.04,Maya,Completed,Miguel Torres
+ORD-00772,2026-03-27,Jason Brown,Bacoor,BenQ MOBIUZ EX2710Q,Monitor,16573.48,3,0,49720.44,Cash,Refunded,Liza Aquino
+ORD-00773,2024-09-28,Steven Ramos,Taguig,Secretlab Titan Evo 2022,Gaming Chair,21207.32,2,0,42414.64,Installment,Completed,Maria Santos
+ORD-00774,2024-08-12,Logan Baker,Quezon City,SteelSeries Apex Pro,Gaming Keyboard,8611.97,1,0,8611.97,Bank Transfer,Completed,Miguel Torres
+ORD-00775,2024-07-27,Megan Arnold,Manila,Seagate IronWolf 8TB,HDD,9614.61,1,15,8172.42,GCash,Completed,Grace Villanueva
+ORD-00776,2025-01-13,Kenneth Oconnor,Paranaque,HyperX Pulsefire Haste 2,Gaming Mouse,3074.62,2,15,5226.85,Installment,Pending,Miguel Torres
+ORD-00777,2024-05-11,Sharon Lee,Antipolo,Thermaltake Toughpower 850W,Power Supply,6463.02,2,10,11633.44,Credit Card,Pending,Jose Dela Cruz
+ORD-00778,2025-01-27,Kevin Clark,Imus,BenQ MOBIUZ EX2710Q,Monitor,16391.35,3,15,41797.94,Maya,Completed,Grace Villanueva
+ORD-00779,2026-01-25,Devon Ross,Dasmarinas,Gigabyte B650 AORUS,Motherboard,15356.44,1,0,15356.44,Installment,Completed,Maria Santos
+ORD-00780,2024-12-13,James Douglas,Pasig,Razer DeathAdder V3 Pro,Gaming Mouse,5135.69,2,5,9757.81,Cash,Completed,Ana Bautista
+ORD-00781,2024-06-11,Jennifer Hughes,Makati,AMD Ryzen 5 7600X,CPU,13722.49,2,0,27444.98,Credit Card,Shipped,Paolo Mendoza
+ORD-00782,2024-11-27,Joseph Johnson,Taguig,Corsair H150i Elite Capellix,CPU Cooler,8520.44,1,15,7242.37,Bank Transfer,Completed,Grace Villanueva
+ORD-00783,2025-12-31,Kelly Lane,Paranaque,LG 27GN950-B 4K 144Hz,Monitor,30094.58,1,0,30094.58,Bank Transfer,Shipped,Jenny Castro
+ORD-00784,2024-07-23,Eric Chapman,Dasmarinas,Corsair TC100 Relaxed,Gaming Chair,8556.71,3,0,25670.13,Debit Card,Completed,Paolo Mendoza
+ORD-00785,2026-01-13,John Johnson,Caloocan,Herman Miller Embody,Gaming Chair,86646.49,2,15,147299.03,Credit Card,Completed,Grace Villanueva
+ORD-00786,2025-08-11,Christopher Horne,Pasig,SteelSeries Rival 650,Gaming Mouse,3616.47,1,0,3616.47,Installment,Pending,Liza Aquino
+ORD-00787,2024-10-24,Dustin Everett,Dasmarinas,NVIDIA RTX 4080,GPU,64484.49,1,0,64484.49,Cash,Refunded,Jose Dela Cruz
+ORD-00788,2025-01-05,Timothy Harrison,Imus,BenQ MOBIUZ EX2710Q,Monitor,16134.96,3,0,48404.88,Credit Card,Cancelled,Liza Aquino
+ORD-00789,2025-08-30,Keith Thomas,Pasig,Logitech G Pro X Superlight 2,Gaming Mouse,5448.99,1,5,5176.54,Debit Card,Cancelled,Miguel Torres
+ORD-00790,2025-09-15,Thomas Hoover,Imus,MSI PRO B660M,Motherboard,7465.11,1,0,7465.11,Maya,Shipped,Maria Santos
+ORD-00791,2024-07-21,Tina Walter,Pasig,Phanteks Eclipse P500A,PC Case,7153.05,2,10,12875.49,Debit Card,Completed,Paolo Mendoza
+ORD-00792,2024-12-21,Christopher Rich,Caloocan,Seagate FireCuda 530 4TB,SSD,17486.9,1,20,13989.52,Bank Transfer,Refunded,Jose Dela Cruz
+ORD-00793,2025-01-15,Brian Schmidt,Manila,ASUS ROG Maximus Z790,Motherboard,32604.97,3,20,78251.93,Credit Card,Completed,Carlos Reyes
+ORD-00794,2024-08-25,Megan Boyd,Quezon City,Starfield,PC Game,2701.95,3,5,7700.56,Cash,Cancelled,Miguel Torres
+ORD-00795,2025-03-09,Janice Bowen,Davao City,AMD Ryzen 7 7700X,CPU,21275.48,3,0,63826.44,Credit Card,Completed,Miguel Torres
+ORD-00796,2026-04-27,Stephen Gray,Cebu City,Corsair H150i Elite Capellix,CPU Cooler,8527.34,3,0,25582.02,Credit Card,Completed,Maria Santos
+ORD-00797,2024-07-15,Mark Shaw,Caloocan,AMD Ryzen 7 7700X,CPU,20678.88,1,0,20678.88,Credit Card,Completed,Miguel Torres
+ORD-00798,2025-03-23,Charles Kim,Paranaque,Kingston Fury 64GB DDR5,RAM,16577.8,1,0,16577.8,Credit Card,Completed,Paolo Mendoza
+ORD-00799,2024-06-03,Brian Miller,Taguig,Lian Li O11 Dynamic EVO,PC Case,8240.84,2,15,14009.43,GCash,Completed,Maria Santos
+ORD-00800,2025-02-19,Aaron Jones,Bacoor,be quiet! Dark Power 12 1000W,Power Supply,10745.32,3,10,29012.36,Bank Transfer,Pending,Jenny Castro
+ORD-00801,2025-08-25,Regina Harrison,Imus,ASUS ROG Swift PG279QM,Monitor,31899.72,1,15,27114.76,Cash,Shipped,Maria Santos
+ORD-00802,2026-02-19,Barbara Bishop,Bacoor,Corsair TC100 Relaxed,Gaming Chair,8281.35,1,20,6625.08,Debit Card,Shipped,Maria Santos
+ORD-00803,2024-08-09,Richard Mercado,Davao City,Fractal Design Torrent,PC Case,9474.05,3,20,22737.72,Maya,Completed,Jose Dela Cruz
+ORD-00804,2025-01-27,Alicia Randall DDS,Paranaque,HyperX Cloud Alpha Wireless,Gaming Headset,6920.96,2,5,13149.82,Bank Transfer,Completed,Liza Aquino
+ORD-00805,2025-11-14,Angela Taylor,Pasig,Razer BlackWidow V4 Pro,Gaming Keyboard,7634.94,1,0,7634.94,Debit Card,Completed,Jenny Castro
+ORD-00806,2025-05-11,Melissa Wright,Caloocan,SteelSeries Arctis Nova Pro,Gaming Headset,11908.06,2,10,21434.51,GCash,Pending,Ramon Flores
+ORD-00807,2025-06-26,Vanessa Simmons,Caloocan,Sony WH-1000XM5,Gaming Headset,17979.85,3,0,53939.55,Debit Card,Shipped,Ramon Flores
+ORD-00808,2025-10-28,Steven Waters,Mandaluyong,"Dell S2722DGM 27""",Monitor,13801.01,1,10,12420.91,Debit Card,Completed,Maria Santos
+ORD-00809,2025-11-23,Suzanne Kelly,Taguig,WD Blue 2TB,HDD,3001.84,3,5,8555.24,Cash,Shipped,Liza Aquino
+ORD-00810,2026-02-24,Deborah Williams,Bacoor,be quiet! Dark Rock Pro 4,CPU Cooler,4391.83,3,0,13175.49,Cash,Shipped,Jenny Castro
+ORD-00811,2025-08-14,Jennifer Rose,Mandaluyong,AMD RX 7800 XT,GPU,29103.52,2,10,52386.34,Maya,Completed,Miguel Torres
+ORD-00812,2024-06-06,Matthew Callahan,Las Pinas,Corsair RM1000x 1000W,Power Supply,9877.52,3,20,23706.05,Debit Card,Pending,Liza Aquino
+ORD-00813,2026-03-17,Rachel Vance,Dasmarinas,Lian Li O11 Dynamic EVO,PC Case,8190.43,1,10,7371.39,Installment,Cancelled,Carlos Reyes
+ORD-00814,2025-08-13,Joshua Acosta,Antipolo,Logitech G915 TKL,Gaming Keyboard,9442.19,2,10,16995.94,Cash,Completed,Jenny Castro
+ORD-00815,2025-12-14,Jon Baker,Paranaque,MSI MEG Z790 ACE,Motherboard,29462.37,2,0,58924.74,Bank Transfer,Pending,Miguel Torres
+ORD-00816,2024-07-09,Jason Jefferson,Antipolo,Corsair TC100 Relaxed,Gaming Chair,8461.35,2,0,16922.7,Cash,Pending,Ramon Flores
+ORD-00817,2025-06-27,Donna Wallace,Manila,SteelSeries Arctis Nova Pro,Gaming Headset,12934.51,1,0,12934.51,GCash,Cancelled,Paolo Mendoza
+ORD-00818,2025-10-14,Laura Pierce,Taguig,Razer BlackShark V2 Pro,Gaming Headset,8214.87,2,20,13143.79,Bank Transfer,Completed,Grace Villanueva
+ORD-00819,2025-04-01,Julie Bruce,Davao City,Seasonic Focus GX 750W,Power Supply,6868.98,2,5,13051.06,Bank Transfer,Completed,Jose Dela Cruz
+ORD-00820,2024-11-10,Thomas Hammond,Las Pinas,NZXT H510 Flow,PC Case,5380.29,2,20,8608.46,Debit Card,Cancelled,Jose Dela Cruz
+ORD-00821,2025-08-23,Tracy Green,Bacoor,WD Black SN850X 1TB,SSD,5820.85,1,15,4947.72,Debit Card,Completed,Ramon Flores
+ORD-00822,2026-01-27,Alex Johnson,Imus,Corsair Vengeance 32GB DDR5,RAM,8249.96,2,20,13199.94,Bank Transfer,Completed,Grace Villanueva
+ORD-00823,2025-03-11,James Jensen,Las Pinas,Corsair TC100 Relaxed,Gaming Chair,8347.9,2,10,15026.22,Debit Card,Completed,Ramon Flores
+ORD-00824,2025-05-20,Andrew Smith,Las Pinas,WD Blue 2TB,HDD,2738.03,3,0,8214.09,Bank Transfer,Pending,Ana Bautista
+ORD-00825,2024-05-15,Joyce Lee,Manila,HyperX Pulsefire Haste 2,Gaming Mouse,2773.09,3,10,7487.34,Cash,Completed,Jenny Castro
+ORD-00826,2024-09-18,Jennifer Andrews,Bacoor,SteelSeries Rival 650,Gaming Mouse,3384.41,2,15,5753.5,Bank Transfer,Completed,Paolo Mendoza
+ORD-00827,2025-12-25,Michael Mcdonald,Quezon City,Razer BlackShark V2 Pro,Gaming Headset,8667.79,1,10,7801.01,Maya,Cancelled,Jenny Castro
+ORD-00828,2025-05-02,Melissa Chavez,Antipolo,Cyberpunk 2077,PC Game,1894.7,5,20,7578.8,GCash,Pending,Liza Aquino
+ORD-00829,2025-07-01,Amanda Huang,Pasig,Noctua NH-D15,CPU Cooler,5611.82,3,5,15993.69,Debit Card,Pending,Liza Aquino
+ORD-00830,2026-01-04,Patrick Dean,Bacoor,Razer BlackWidow V4 Pro,Gaming Keyboard,7450.36,1,15,6332.81,Credit Card,Cancelled,Grace Villanueva
+ORD-00831,2024-12-22,Joshua Brooks,Dasmarinas,Samsung 990 Pro 2TB,SSD,9399.56,3,0,28198.68,Credit Card,Pending,Grace Villanueva
+ORD-00832,2024-11-19,Amber Elliott,Imus,Intel Core i5-14600K,CPU,16363.42,1,10,14727.08,Credit Card,Completed,Miguel Torres
+ORD-00833,2024-08-29,Brooke Meyer,Antipolo,Crucial 16GB DDR4,RAM,3472.51,2,0,6945.02,Maya,Shipped,Grace Villanueva
+ORD-00834,2025-05-04,Tiffany Ewing,Imus,Razer DeathAdder V3 Pro,Gaming Mouse,5034.59,2,20,8055.34,Bank Transfer,Completed,Ana Bautista
+ORD-00835,2024-08-11,Drew Edwards,Cebu City,NZXT H510 Flow,PC Case,5884.48,1,0,5884.48,Cash,Refunded,Jose Dela Cruz
+ORD-00836,2024-06-18,Christopher Owen,Dasmarinas,Logitech G535,Gaming Headset,5314.57,2,20,8503.31,Debit Card,Completed,Jose Dela Cruz
+ORD-00837,2025-06-20,Elizabeth Becker,Imus,MSI PRO B660M,Motherboard,7951.16,2,0,15902.32,Installment,Pending,Maria Santos
+ORD-00838,2024-10-16,Anthony Carter,Imus,Intel Core i7-14700K,CPU,22431.25,2,0,44862.5,Cash,Completed,Ana Bautista
+ORD-00839,2025-05-23,Dustin Lee,Manila,be quiet! Dark Power 12 1000W,Power Supply,11233.07,1,10,10109.76,Credit Card,Cancelled,Jenny Castro
+ORD-00840,2025-02-12,Terri Murray,Caloocan,Seasonic Focus GX 750W,Power Supply,7112.72,3,0,21338.16,Bank Transfer,Completed,Liza Aquino
+ORD-00841,2024-12-30,Alexis Snyder,Makati,Logitech G535,Gaming Headset,5207.86,3,20,12498.86,Credit Card,Completed,Maria Santos
+ORD-00842,2025-11-07,Steven Smith,Dasmarinas,Crucial P5 Plus 2TB,SSD,7565.05,3,15,19290.88,Cash,Completed,Ana Bautista
+ORD-00843,2025-05-25,Pamela Hopkins,Dasmarinas,Corsair H150i Elite Capellix,CPU Cooler,8413.26,1,0,8413.26,GCash,Completed,Maria Santos
+ORD-00844,2025-10-14,Ms. Becky Jones,Davao City,AMD Ryzen 9 7950X,CPU,36656.88,1,15,31158.35,Bank Transfer,Completed,Miguel Torres
+ORD-00845,2025-12-23,Billy Blackburn,Antipolo,WD Black SN850X 1TB,SSD,5730.64,3,0,17191.92,Bank Transfer,Completed,Ana Bautista
+ORD-00846,2025-12-24,Bradley Berry,Cebu City,LG 27GN950-B 4K 144Hz,Monitor,29573.92,1,0,29573.92,Debit Card,Cancelled,Grace Villanueva
+ORD-00847,2026-01-19,Debra Mason,Mandaluyong,Logitech G915 TKL,Gaming Keyboard,9759.6,3,0,29278.8,Bank Transfer,Completed,Maria Santos
+ORD-00848,2025-03-14,Carol Mccoy,Paranaque,Call of Duty MW3,PC Game,3047.53,3,20,7314.07,Bank Transfer,Completed,Liza Aquino
+ORD-00849,2024-10-25,Ariana Weaver,Taguig,WD Black SN850X 1TB,SSD,6402.66,2,20,10244.26,Credit Card,Completed,Carlos Reyes
+ORD-00850,2025-10-06,Lucas Medina,Davao City,Seagate FireCuda 530 4TB,SSD,17580.41,1,5,16701.39,Cash,Refunded,Ramon Flores
+ORD-00851,2024-05-02,Linda Brown,Antipolo,TeamGroup T-Force 32GB DDR4,RAM,6763.85,3,20,16233.24,Bank Transfer,Completed,Maria Santos
+ORD-00852,2024-06-11,Tasha Cox,Antipolo,Corsair TC100 Relaxed,Gaming Chair,8458.48,1,0,8458.48,Bank Transfer,Completed,Miguel Torres
+ORD-00853,2025-10-22,Mitchell Perkins,Manila,SteelSeries Apex Pro,Gaming Keyboard,7622.52,2,0,15245.04,GCash,Pending,Ramon Flores
+ORD-00854,2025-09-17,Terri House,Bacoor,WD Black SN850X 1TB,SSD,6330.05,2,10,11394.09,Installment,Completed,Jenny Castro
+ORD-00855,2025-04-26,Peter Smith,Quezon City,Corsair 4000D Airflow,PC Case,6063.52,3,20,14552.45,Cash,Shipped,Ana Bautista
+ORD-00856,2025-09-17,Nathan Tucker,Paranaque,AMD Ryzen 9 7950X,CPU,41538.69,2,0,83077.38,Credit Card,Pending,Liza Aquino
+ORD-00857,2024-09-27,Wendy Nielsen,Pasig,Red Dead Redemption 2,PC Game,2020.18,1,0,2020.18,GCash,Completed,Jenny Castro
+ORD-00858,2024-08-30,Michael Woodard,Taguig,Razer BlackWidow V4 Pro,Gaming Keyboard,7853.77,1,10,7068.39,Bank Transfer,Completed,Ana Bautista
+ORD-00859,2024-06-06,Frank Williams,Quezon City,Kingston KC3000 1TB,SSD,5964.58,3,15,15209.68,Bank Transfer,Completed,Jenny Castro
+ORD-00860,2025-10-28,Cheryl Williams,Antipolo,Razer DeathAdder V3 Pro,Gaming Mouse,4660.76,1,0,4660.76,Maya,Shipped,Jenny Castro
+ORD-00861,2025-06-12,Nathan Gamble,Las Pinas,Corsair RM1000x 1000W,Power Supply,10154.65,3,0,30463.95,Installment,Completed,Jenny Castro
+ORD-00862,2026-04-23,Shawn Allison,Taguig,Intel Core i9-14900K,CPU,35031.25,2,20,56050.0,GCash,Shipped,Ana Bautista
+ORD-00863,2025-07-11,Ashley Torres,Cebu City,Corsair K100 RGB,Gaming Keyboard,9678.18,3,20,23227.63,Bank Transfer,Cancelled,Grace Villanueva
+ORD-00864,2024-10-28,Gail Wilson,Mandaluyong,ASUS ROG Maximus Z790,Motherboard,30577.01,1,5,29048.16,Cash,Pending,Carlos Reyes
+ORD-00865,2024-05-15,Jon Mcdonald,Las Pinas,MSI MEG Z790 ACE,Motherboard,26660.33,3,0,79980.99,Installment,Cancelled,Maria Santos
+ORD-00866,2025-07-09,Louis Moore,Quezon City,Phanteks Eclipse P500A,PC Case,7317.03,3,0,21951.09,GCash,Shipped,Jenny Castro
+ORD-00867,2025-10-18,Crystal Lee,Las Pinas,BenQ MOBIUZ EX2710Q,Monitor,15729.37,1,5,14942.9,Bank Transfer,Completed,Ramon Flores
+ORD-00868,2025-05-11,James Smith,Las Pinas,Seagate Barracuda 4TB,HDD,4385.51,3,10,11840.88,Installment,Completed,Ana Bautista
+ORD-00869,2025-03-26,Antonio Cortez,Cebu City,Keychron Q1 Pro,Gaming Keyboard,8831.18,2,0,17662.36,Installment,Completed,Ramon Flores
+ORD-00870,2024-07-12,Ashley Tucker,Manila,Kingston Fury 64GB DDR5,RAM,16528.18,2,0,33056.36,Maya,Cancelled,Maria Santos
+ORD-00871,2024-11-26,Pamela George,Quezon City,Corsair K100 RGB,Gaming Keyboard,9560.99,1,0,9560.99,GCash,Cancelled,Carlos Reyes
+ORD-00872,2025-06-20,Summer Mclaughlin,Imus,Corsair Vengeance 32GB DDR5,RAM,8976.1,3,0,26928.3,Installment,Completed,Jenny Castro
+ORD-00873,2025-03-08,Michael Snyder,Taguig,Razer DeathAdder V3 Pro,Gaming Mouse,4708.44,3,0,14125.32,Maya,Completed,Jose Dela Cruz
+ORD-00874,2026-01-10,Angelica Hughes,Quezon City,LG 27GN950-B 4K 144Hz,Monitor,29104.34,3,5,82947.37,Bank Transfer,Pending,Miguel Torres
+ORD-00875,2026-04-16,Steven Duarte,Caloocan,WD Red Plus 4TB,HDD,4753.43,1,0,4753.43,GCash,Completed,Grace Villanueva
+ORD-00876,2026-01-20,Lisa Gonzales,Davao City,Seagate IronWolf 8TB,HDD,9748.25,2,20,15597.2,Credit Card,Pending,Carlos Reyes
+ORD-00877,2024-11-21,Justin Johnson,Mandaluyong,ASUS ROG Maximus Z790,Motherboard,34223.74,3,20,82136.98,Debit Card,Refunded,Jose Dela Cruz
+ORD-00878,2025-11-30,Lisa Foster,Makati,Corsair Vengeance 32GB DDR5,RAM,8143.89,2,0,16287.78,Credit Card,Completed,Grace Villanueva
+ORD-00879,2024-09-01,Paul Thomas,Cebu City,SteelSeries Apex Pro,Gaming Keyboard,7651.98,3,0,22955.94,Maya,Cancelled,Carlos Reyes
+ORD-00880,2025-05-24,Mark Taylor,Antipolo,Phanteks Eclipse P500A,PC Case,7255.57,1,15,6167.23,Credit Card,Completed,Ramon Flores
+ORD-00881,2024-11-18,Calvin Clark,Davao City,Gigabyte B650 AORUS,Motherboard,13783.13,1,0,13783.13,Bank Transfer,Completed,Ramon Flores
+ORD-00882,2024-10-01,Carla Cole,Mandaluyong,SteelSeries Arctis Nova Pro,Gaming Headset,12075.96,1,0,12075.96,GCash,Completed,Ramon Flores
+ORD-00883,2024-06-17,Kimberly Richards,Cebu City,G.Skill Trident Z 16GB DDR4,RAM,4901.32,2,0,9802.64,Debit Card,Completed,Ana Bautista
+ORD-00884,2025-02-25,Albert Mclean,Bacoor,The Witcher 3 GOTY,PC Game,1644.5,2,0,3289.0,Cash,Completed,Carlos Reyes
+ORD-00885,2026-01-17,Mrs. Mary Mcgee,Imus,WD Black SN850X 1TB,SSD,5800.0,2,5,11020.0,Credit Card,Completed,Ana Bautista
+ORD-00886,2024-05-16,Paul Martinez DDS,Antipolo,Herman Miller Embody,Gaming Chair,88446.36,3,10,238805.17,Cash,Cancelled,Ana Bautista
+ORD-00887,2024-08-08,Christian James,Antipolo,AMD RX 7900 XTX,GPU,59320.03,2,20,94912.05,Debit Card,Refunded,Jenny Castro
+ORD-00888,2025-02-10,April Vasquez,Pasig,Samsung 990 Pro 2TB,SSD,9535.52,3,20,22885.25,Debit Card,Completed,Grace Villanueva
+ORD-00889,2024-09-10,Tanya Norton,Manila,MSI PRO B660M,Motherboard,8189.53,3,0,24568.59,GCash,Completed,Jenny Castro
+ORD-00890,2025-04-18,Natalie Lang,Imus,HyperX Pulsefire Haste 2,Gaming Mouse,2674.12,3,5,7621.24,Bank Transfer,Completed,Maria Santos
+ORD-00891,2026-03-22,Robert Flores,Bacoor,Corsair 4000D Airflow,PC Case,5916.46,3,20,14199.5,Debit Card,Completed,Ana Bautista
+ORD-00892,2024-10-12,Melissa Steele,Dasmarinas,Kingston Fury 64GB DDR5,RAM,15909.9,3,0,47729.7,Credit Card,Completed,Jose Dela Cruz
+ORD-00893,2025-05-01,Steven Young,Mandaluyong,Corsair Dark Core RGB Pro,Gaming Mouse,3236.06,3,10,8737.36,Debit Card,Completed,Jose Dela Cruz
+ORD-00894,2025-05-06,Matthew Johnson,Dasmarinas,Logitech G535,Gaming Headset,4888.71,2,15,8310.81,GCash,Completed,Maria Santos
+ORD-00895,2025-04-25,Daniel Gomez,Bacoor,Seasonic Focus GX 750W,Power Supply,6692.65,2,5,12716.04,Cash,Shipped,Paolo Mendoza
+ORD-00896,2024-05-02,Jessica Harris,Bacoor,"Samsung Odyssey G7 27""",Monitor,23499.38,1,10,21149.44,GCash,Cancelled,Paolo Mendoza
+ORD-00897,2025-05-31,Stephen Reynolds DVM,Antipolo,Herman Miller Embody,Gaming Chair,92071.72,1,5,87468.13,GCash,Completed,Liza Aquino
+ORD-00898,2024-11-17,Heather Curtis,Imus,WD Blue 2TB,HDD,2932.23,3,0,8796.69,Maya,Pending,Jose Dela Cruz
+ORD-00899,2025-12-23,Evelyn Chang,Imus,WD Blue 2TB,HDD,2886.65,3,5,8226.95,Cash,Shipped,Ana Bautista
+ORD-00900,2026-02-11,Mark Rogers,Makati,Logitech G915 TKL,Gaming Keyboard,8982.63,2,10,16168.73,GCash,Pending,Maria Santos
+ORD-00901,2024-08-15,Monica Green,Mandaluyong,Toshiba P300 6TB,HDD,6616.1,3,10,17863.47,Bank Transfer,Shipped,Paolo Mendoza
+ORD-00902,2025-05-21,Gabriel Manning,Dasmarinas,FIFA 24,PC Game,2386.82,4,10,8592.55,Bank Transfer,Completed,Maria Santos
+ORD-00903,2024-09-22,Casey Bender,Quezon City,ASUS TUF B760M,Motherboard,8667.87,2,0,17335.74,GCash,Completed,Jose Dela Cruz
+ORD-00904,2025-10-24,Joseph Johnson,Caloocan,Samsung 990 Pro 2TB,SSD,9491.06,2,0,18982.12,Bank Transfer,Cancelled,Carlos Reyes
+ORD-00905,2025-01-01,Brian Morris,Taguig,Kingston KC3000 1TB,SSD,6024.9,3,0,18074.7,Debit Card,Completed,Carlos Reyes
+ORD-00906,2024-07-04,Dylan Fleming,Dasmarinas,WD Black SN850X 1TB,SSD,5756.65,1,20,4605.32,Credit Card,Cancelled,Ramon Flores
+ORD-00907,2026-03-22,Holly Burgess,Bacoor,ASUS ROG Swift PG279QM,Monitor,33547.65,2,5,63740.54,Cash,Pending,Paolo Mendoza
+ORD-00908,2025-07-27,Jessica Smith,Imus,Corsair 4000D Airflow,PC Case,5973.67,1,20,4778.94,Credit Card,Completed,Ana Bautista
+ORD-00909,2025-11-18,Mrs. Kara Johnson,Mandaluyong,Fractal Design Torrent,PC Case,9860.48,1,0,9860.48,Maya,Completed,Grace Villanueva
+ORD-00910,2025-06-29,Bob Barnett,Las Pinas,DXRacer Formula Series,Gaming Chair,12681.26,2,0,25362.52,Bank Transfer,Refunded,Jose Dela Cruz
+ORD-00911,2025-04-08,Chris Clark,Makati,G.Skill Trident Z 16GB DDR4,RAM,4353.92,2,10,7837.06,Credit Card,Completed,Jose Dela Cruz
+ORD-00912,2026-02-02,Jason Walton,Cebu City,MSI PRO B660M,Motherboard,7920.53,3,0,23761.59,Credit Card,Refunded,Jenny Castro
+ORD-00913,2026-01-12,Christina Scott,Mandaluyong,be quiet! Dark Rock Pro 4,CPU Cooler,4635.21,1,0,4635.21,Installment,Completed,Jose Dela Cruz
+ORD-00914,2026-04-12,Haley Acevedo,Pasig,Fractal Design Torrent,PC Case,8760.67,3,10,23653.81,Bank Transfer,Refunded,Miguel Torres
+ORD-00915,2026-02-23,Jordan Chavez,Antipolo,Fractal Design Torrent,PC Case,9858.97,3,15,25140.37,Bank Transfer,Completed,Jenny Castro
+ORD-00916,2025-03-11,Vanessa Webster,Quezon City,Seagate Barracuda 4TB,HDD,4238.98,1,0,4238.98,Credit Card,Pending,Carlos Reyes
+ORD-00917,2024-12-04,Daniel Adams,Manila,Thermaltake Toughpower 850W,Power Supply,6456.79,2,0,12913.58,Cash,Completed,Ana Bautista
+ORD-00918,2026-01-22,Brenda Jenkins,Caloocan,BenQ MOBIUZ EX2710Q,Monitor,15733.15,2,0,31466.3,Installment,Completed,Jenny Castro
+ORD-00919,2025-10-24,Alicia French,Antipolo,Cyberpunk 2077,PC Game,1973.48,4,0,7893.92,Cash,Completed,Paolo Mendoza
+ORD-00920,2026-04-09,Deborah Hammond,Pasig,AMD Ryzen 5 7600X,CPU,14058.24,1,15,11949.5,Debit Card,Cancelled,Liza Aquino
+ORD-00921,2025-04-12,Jamie Bennett,Quezon City,Intel Core i5-14600K,CPU,16027.81,2,5,30452.84,Maya,Cancelled,Jenny Castro
+ORD-00922,2025-10-26,Denise Jones,Paranaque,Corsair Dark Core RGB Pro,Gaming Mouse,3211.66,2,0,6423.32,Debit Card,Shipped,Ramon Flores
+ORD-00923,2024-06-12,Adrian Mills,Las Pinas,Crucial 16GB DDR4,RAM,3638.92,1,0,3638.92,Cash,Completed,Liza Aquino
+ORD-00924,2026-04-05,Kimberly Smith,Paranaque,AMD RX 7800 XT,GPU,29775.68,1,0,29775.68,Credit Card,Completed,Ramon Flores
+ORD-00925,2024-10-10,Autumn Davis,Davao City,Crucial 16GB DDR4,RAM,3567.61,3,20,8562.26,Maya,Cancelled,Ramon Flores
+ORD-00926,2025-10-22,Kathleen Wade,Mandaluyong,Crucial P5 Plus 2TB,SSD,7676.91,2,20,12283.06,Cash,Pending,Jenny Castro
+ORD-00927,2024-07-03,John Dalton,Dasmarinas,ASUS ROG Maximus Z790,Motherboard,34197.85,1,0,34197.85,Installment,Completed,Jenny Castro
+ORD-00928,2024-11-12,Alex Anderson,Paranaque,NVIDIA RTX 4060,GPU,20997.74,2,5,39895.71,Bank Transfer,Completed,Ana Bautista
+ORD-00929,2024-06-01,Mike Lee DVM,Pasig,Intel Core i9-14900K,CPU,37264.77,2,0,74529.54,Cash,Pending,Jenny Castro
+ORD-00930,2024-07-27,Christopher Mcguire,Bacoor,"Dell S2722DGM 27""",Monitor,15123.53,3,15,38565.0,Installment,Completed,Maria Santos
+ORD-00931,2025-09-22,David Fletcher,Antipolo,Seagate IronWolf 8TB,HDD,10069.46,1,20,8055.57,GCash,Completed,Jose Dela Cruz
+ORD-00932,2026-03-10,Benjamin Moreno,Makati,WD Red Plus 4TB,HDD,5408.74,1,0,5408.74,Credit Card,Completed,Ramon Flores
+ORD-00933,2024-05-24,Zachary Frost,Quezon City,The Witcher 3 GOTY,PC Game,1435.96,3,10,3877.09,Cash,Pending,Ana Bautista
+ORD-00934,2024-09-19,Shaun Walker,Pasig,Logitech G915 TKL,Gaming Keyboard,9582.33,3,20,22997.59,Installment,Completed,Liza Aquino
+ORD-00935,2024-07-22,Karen Clark,Caloocan,Razer BlackShark V2 Pro,Gaming Headset,8421.11,3,15,21473.83,Cash,Completed,Liza Aquino
+ORD-00936,2024-06-22,Mathew Rodriguez,Mandaluyong,SteelSeries Arctis Nova Pro,Gaming Headset,11423.22,3,0,34269.66,Debit Card,Completed,Liza Aquino
+ORD-00937,2026-01-22,Kristina Woods,Davao City,DXRacer Formula Series,Gaming Chair,11584.35,1,10,10425.92,Installment,Completed,Paolo Mendoza
+ORD-00938,2025-05-03,Tonya Collins,Imus,BenQ MOBIUZ EX2710Q,Monitor,17230.57,3,10,46522.54,GCash,Shipped,Ramon Flores
+ORD-00939,2024-12-25,Taylor Reyes,Makati,Lian Li O11 Dynamic EVO,PC Case,8223.62,1,0,8223.62,Bank Transfer,Completed,Liza Aquino
+ORD-00940,2025-01-06,Thomas Aguilar,Pasig,TeamGroup T-Force 32GB DDR4,RAM,7584.21,3,10,20477.37,Maya,Shipped,Miguel Torres
+ORD-00941,2025-05-07,Kathleen Jenkins,Cebu City,AMD Ryzen 5 7600X,CPU,15010.61,1,0,15010.61,Bank Transfer,Cancelled,Ana Bautista
+ORD-00942,2024-05-03,Dennis Morrow,Imus,WD Black SN850X 1TB,SSD,5888.86,1,5,5594.42,GCash,Pending,Maria Santos
+ORD-00943,2025-08-13,Angela Butler,Imus,AMD Ryzen 9 7950X,CPU,40416.8,1,0,40416.8,Bank Transfer,Completed,Paolo Mendoza
+ORD-00944,2026-03-09,Karen Gilmore,Dasmarinas,LG 27GN950-B 4K 144Hz,Monitor,28570.15,2,0,57140.3,GCash,Completed,Maria Santos
+ORD-00945,2026-03-08,Sabrina Morris,Cebu City,Keychron Q1 Pro,Gaming Keyboard,9248.13,1,10,8323.32,Bank Transfer,Cancelled,Liza Aquino
+ORD-00946,2026-01-09,Donald Wilson,Pasig,Intel Core i9-14900K,CPU,34014.17,3,0,102042.51,Credit Card,Cancelled,Jose Dela Cruz
+ORD-00947,2024-06-26,Caroline King,Quezon City,HyperX Cloud Alpha Wireless,Gaming Headset,7469.84,3,0,22409.52,GCash,Completed,Grace Villanueva
+ORD-00948,2025-02-23,Claudia Ryan,Cebu City,Keychron Q1 Pro,Gaming Keyboard,8749.27,3,0,26247.81,Installment,Refunded,Paolo Mendoza
+ORD-00949,2025-12-18,Mark Phillips,Mandaluyong,AMD Ryzen 5 7600X,CPU,13507.24,1,10,12156.52,Credit Card,Cancelled,Grace Villanueva
+ORD-00950,2025-02-26,Xavier Jimenez,Taguig,TeamGroup T-Force 32GB DDR4,RAM,7357.2,1,0,7357.2,Debit Card,Shipped,Ana Bautista
+ORD-00951,2026-03-28,Joseph King,Caloocan,be quiet! Dark Rock Pro 4,CPU Cooler,4550.12,2,0,9100.24,Maya,Completed,Jenny Castro
+ORD-00952,2026-02-23,Jesus Casey,Pasig,Razer BlackWidow V4 Pro,Gaming Keyboard,7917.82,3,15,20190.44,Debit Card,Completed,Maria Santos
+ORD-00953,2026-02-04,Derrick Martinez,Las Pinas,Seasonic Focus GX 750W,Power Supply,6620.52,3,0,19861.56,Debit Card,Pending,Ana Bautista
+ORD-00954,2025-04-13,Martin Mullen,Paranaque,NZXT Kraken Z73,CPU Cooler,8942.3,2,0,17884.6,Installment,Cancelled,Jenny Castro
+ORD-00955,2025-03-15,Debbie Gaines,Mandaluyong,The Witcher 3 GOTY,PC Game,1465.34,4,15,4982.16,Cash,Completed,Maria Santos
+ORD-00956,2026-01-20,Dillon Walker,Bacoor,NVIDIA RTX 4080,GPU,65599.41,3,10,177118.41,Maya,Refunded,Maria Santos
+ORD-00957,2026-02-10,Sean Young,Quezon City,WD Blue 2TB,HDD,2802.23,3,20,6725.35,Maya,Refunded,Ramon Flores
+ORD-00958,2025-05-07,Amber Ayala,Makati,Corsair Dark Core RGB Pro,Gaming Mouse,2975.33,3,20,7140.79,Installment,Pending,Ramon Flores
+ORD-00959,2024-08-14,Andrew Boyer,Cebu City,WD Red Plus 4TB,HDD,5250.01,2,5,9975.02,Installment,Completed,Jenny Castro
+ORD-00960,2025-03-24,Frank Peters,Cebu City,NVIDIA RTX 4090,GPU,88884.31,2,0,177768.62,GCash,Pending,Maria Santos
+ORD-00961,2026-03-25,Melissa Thompson,Cebu City,Logitech G Pro X Superlight 2,Gaming Mouse,5910.01,2,15,10047.02,Debit Card,Completed,Grace Villanueva
+ORD-00962,2024-09-05,Andrew Koch,Quezon City,The Witcher 3 GOTY,PC Game,1459.37,5,10,6567.17,Bank Transfer,Completed,Paolo Mendoza
+ORD-00963,2025-11-04,Daniel Bowman,Mandaluyong,SteelSeries Apex Pro,Gaming Keyboard,8551.28,1,0,8551.28,Cash,Pending,Miguel Torres
+ORD-00964,2025-09-26,Hannah Hall,Imus,Corsair H150i Elite Capellix,CPU Cooler,8571.38,3,10,23142.73,GCash,Completed,Ramon Flores
+ORD-00965,2025-10-02,Kelly Obrien,Mandaluyong,Secretlab Titan Evo 2022,Gaming Chair,22165.98,2,20,35465.57,GCash,Completed,Carlos Reyes
+ORD-00966,2025-04-03,Jerry Ramirez Jr.,Taguig,Crucial 16GB DDR4,RAM,3671.19,2,15,6241.02,Maya,Completed,Miguel Torres
+ORD-00967,2026-01-23,Robert Jones,Dasmarinas,Corsair Dark Core RGB Pro,Gaming Mouse,3069.35,1,10,2762.41,Cash,Pending,Paolo Mendoza
+ORD-00968,2024-08-02,Joshua Huang,Makati,"Dell S2722DGM 27""",Monitor,14299.41,1,10,12869.47,Debit Card,Completed,Grace Villanueva
+ORD-00969,2024-05-10,Jessica Russell,Antipolo,Thermaltake Toughpower 850W,Power Supply,6308.84,2,0,12617.68,GCash,Completed,Jose Dela Cruz
+ORD-00970,2025-03-29,Jessica Johnson,Paranaque,Razer BlackShark V2 Pro,Gaming Headset,8519.82,3,10,23003.51,Bank Transfer,Completed,Liza Aquino
+ORD-00971,2025-10-15,Tom Rivera,Dasmarinas,Corsair RM1000x 1000W,Power Supply,9635.11,2,5,18306.71,Maya,Completed,Ana Bautista
+ORD-00972,2025-10-09,Ms. Rachel Stout,Quezon City,Gigabyte B650 AORUS,Motherboard,14544.32,3,0,43632.96,Credit Card,Cancelled,Jose Dela Cruz
+ORD-00973,2024-05-17,William Boyd,Antipolo,AMD Ryzen 7 7700X,CPU,19978.35,2,15,33963.19,Cash,Cancelled,Ramon Flores
+ORD-00974,2025-07-13,Deborah Marquez,Taguig,Samsung 990 Pro 2TB,SSD,9489.54,3,0,28468.62,Cash,Refunded,Ramon Flores
+ORD-00975,2025-03-25,Brooke Smith,Davao City,Seagate IronWolf 8TB,HDD,9164.26,2,0,18328.52,Credit Card,Pending,Jenny Castro
+ORD-00976,2025-10-10,James Garner,Davao City,Corsair H150i Elite Capellix,CPU Cooler,7799.95,2,0,15599.9,Debit Card,Refunded,Maria Santos
+ORD-00977,2026-01-25,Robin Ruiz,Antipolo,HyperX Cloud Alpha Wireless,Gaming Headset,6874.78,2,0,13749.56,Debit Card,Completed,Ana Bautista
+ORD-00978,2024-09-24,Oscar Gonzalez MD,Makati,LG 27GN950-B 4K 144Hz,Monitor,29614.37,3,0,88843.11,GCash,Pending,Grace Villanueva
+ORD-00979,2025-08-03,Deanna Jordan,Dasmarinas,Corsair K100 RGB,Gaming Keyboard,9702.26,1,0,9702.26,Installment,Shipped,Miguel Torres
+ORD-00980,2025-02-14,Frank Martin,Taguig,Corsair H150i Elite Capellix,CPU Cooler,8119.49,3,0,24358.47,Credit Card,Completed,Grace Villanueva
+ORD-00981,2025-08-05,Amanda Nguyen,Dasmarinas,NZXT Kraken Z73,CPU Cooler,9456.61,3,0,28369.83,Bank Transfer,Cancelled,Paolo Mendoza
+ORD-00982,2024-05-18,Mckenzie Turner,Bacoor,SteelSeries Arctis Nova Pro,Gaming Headset,12438.32,1,15,10572.57,Debit Card,Refunded,Miguel Torres
+ORD-00983,2026-04-14,Ryan Ford,Manila,AndaSeat Kaiser 3,Gaming Chair,19284.12,2,10,34711.42,Cash,Shipped,Ana Bautista
+ORD-00984,2025-09-03,Jody Olsen,Makati,WD Red Plus 4TB,HDD,4860.81,1,15,4131.69,Installment,Pending,Ramon Flores
+ORD-00985,2025-03-22,Melissa Boone,Taguig,Seasonic Focus GX 750W,Power Supply,7013.68,1,15,5961.63,Credit Card,Completed,Miguel Torres
+ORD-00986,2024-08-14,Erik Johnson,Quezon City,Elden Ring,PC Game,2174.63,5,0,10873.15,Maya,Completed,Ana Bautista
+ORD-00987,2025-12-25,Valerie Brady,Taguig,Intel Core i7-14700K,CPU,23530.25,2,5,44707.47,Debit Card,Completed,Carlos Reyes
+ORD-00988,2024-10-16,Pamela Brown,Makati,MSI MEG Z790 ACE,Motherboard,27745.39,1,0,27745.39,Bank Transfer,Shipped,Paolo Mendoza
+ORD-00989,2026-03-16,Michael Oliver,Las Pinas,Corsair Vengeance 32GB DDR5,RAM,9303.83,2,20,14886.13,GCash,Completed,Liza Aquino
+ORD-00990,2024-06-24,Zachary James,Paranaque,ASUS ROG Swift PG279QM,Monitor,34562.42,2,0,69124.84,GCash,Pending,Ramon Flores
+ORD-00991,2024-10-22,Brianna Sexton,Quezon City,SteelSeries Arctis Nova Pro,Gaming Headset,11824.87,3,15,30153.42,Cash,Completed,Grace Villanueva
+ORD-00992,2025-01-30,Pamela Cooper,Imus,Corsair K100 RGB,Gaming Keyboard,9383.83,1,0,9383.83,Installment,Pending,Liza Aquino
+ORD-00993,2026-04-19,Valerie Day,Taguig,Seagate IronWolf 8TB,HDD,10075.56,3,15,25692.68,Maya,Completed,Jose Dela Cruz
+ORD-00994,2024-11-15,Jason Smith,Las Pinas,NVIDIA RTX 4080,GPU,63837.56,2,5,121291.36,Cash,Completed,Carlos Reyes
+ORD-00995,2025-12-14,Allison Mora,Mandaluyong,Phanteks Eclipse P500A,PC Case,7546.54,1,0,7546.54,Bank Transfer,Completed,Ana Bautista
+ORD-00996,2024-08-28,Patricia Castaneda,Manila,WD Black SN850X 1TB,SSD,6026.7,3,0,18080.1,Bank Transfer,Shipped,Grace Villanueva
+ORD-00997,2024-12-21,Francisco Martin,Dasmarinas,AMD Ryzen 5 7600X,CPU,14690.67,1,15,12487.07,Maya,Cancelled,Miguel Torres
+ORD-00998,2025-08-10,Shawn Hicks,Dasmarinas,NZXT Kraken Z73,CPU Cooler,8967.51,3,0,26902.53,GCash,Cancelled,Paolo Mendoza
+ORD-00999,2025-12-19,Teresa Gutierrez,Taguig,SteelSeries Arctis Nova Pro,Gaming Headset,12943.76,2,0,25887.52,Credit Card,Cancelled,Miguel Torres
+ORD-01000,2024-06-15,Alexandra Brown,Paranaque,NVIDIA RTX 4080,GPU,64649.87,1,5,61417.38,Installment,Pending,Ramon Flores
+ORD-01001,2024-08-20,Andrew Palmer,Mandaluyong,Keychron Q1 Pro,Gaming Keyboard,8424.4,1,20,6739.52,Debit Card,Shipped,Ramon Flores
+ORD-01002,2026-01-23,Jacqueline Doyle,Makati,Herman Miller Embody,Gaming Chair,89896.67,1,20,71917.34,Cash,Completed,Maria Santos
+ORD-01003,2025-11-04,Karen Young,Bacoor,WD Red Plus 4TB,HDD,5201.59,3,15,13264.05,GCash,Completed,Carlos Reyes
+ORD-01004,2024-08-19,Amber Liu,Dasmarinas,Elden Ring,PC Game,2297.95,2,0,4595.9,Credit Card,Completed,Liza Aquino
+ORD-01005,2025-02-08,Luke Perry,Imus,LG 27GN950-B 4K 144Hz,Monitor,27065.48,1,10,24358.93,Installment,Shipped,Jose Dela Cruz
+ORD-01006,2025-06-02,Felicia Hood,Bacoor,HyperX Cloud Alpha Wireless,Gaming Headset,7370.04,2,5,14003.08,Maya,Completed,Miguel Torres
+ORD-01007,2025-11-14,David Johnson,Pasig,Crucial 16GB DDR4,RAM,3759.05,2,0,7518.1,Maya,Completed,Ramon Flores
+ORD-01008,2024-12-20,Antonio Rivera,Manila,Corsair TC100 Relaxed,Gaming Chair,8733.71,3,0,26201.13,Cash,Completed,Grace Villanueva
+ORD-01009,2026-04-20,Melissa Howard,Las Pinas,GTA V Premium,PC Game,1303.23,4,0,5212.92,Maya,Completed,Carlos Reyes
+ORD-01010,2024-11-08,Nicholas Soto,Pasig,Thermaltake Toughpower 850W,Power Supply,6086.01,2,0,12172.02,Maya,Completed,Grace Villanueva
+ORD-01011,2025-03-05,Joshua Smith,Mandaluyong,NVIDIA RTX 4090,GPU,95200.88,2,20,152321.41,Installment,Cancelled,Jenny Castro
+ORD-01012,2024-06-05,Amy Potter,Makati,NVIDIA RTX 4080,GPU,68707.25,1,20,54965.8,Credit Card,Shipped,Jenny Castro
+ORD-01013,2025-04-14,Jeffrey Moore,Las Pinas,EVGA SuperNOVA 850W,Power Supply,7102.87,1,10,6392.58,Credit Card,Completed,Ana Bautista
+ORD-01014,2024-06-07,James Moreno,Makati,EVGA SuperNOVA 850W,Power Supply,7078.95,1,0,7078.95,Maya,Completed,Grace Villanueva
+ORD-01015,2024-05-14,Sean Durham,Manila,NZXT H510 Flow,PC Case,5529.95,3,15,14101.37,Debit Card,Completed,Jose Dela Cruz
+ORD-01016,2025-11-19,Stanley Thornton,Taguig,Razer BlackShark V2 Pro,Gaming Headset,9317.36,2,15,15839.51,Bank Transfer,Completed,Ramon Flores
+ORD-01017,2024-08-28,Lindsay Ruiz,Pasig,HyperX Pulsefire Haste 2,Gaming Mouse,2767.61,1,10,2490.85,Maya,Completed,Jenny Castro
+ORD-01018,2025-12-29,Holly Clark,Bacoor,Herman Miller Embody,Gaming Chair,93458.43,3,20,224300.23,Installment,Pending,Carlos Reyes
+ORD-01019,2025-04-09,Deborah Lewis,Dasmarinas,Intel Core i5-14600K,CPU,16410.9,2,0,32821.8,Credit Card,Refunded,Jose Dela Cruz
+ORD-01020,2025-07-16,Alexander Jones,Mandaluyong,AndaSeat Kaiser 3,Gaming Chair,17211.04,1,0,17211.04,Credit Card,Completed,Jenny Castro
+ORD-01021,2026-02-24,James Zimmerman,Quezon City,Corsair Vengeance 32GB DDR5,RAM,8479.58,3,5,24166.8,Credit Card,Completed,Carlos Reyes
+ORD-01022,2026-04-10,Mary Hill,Taguig,TeamGroup T-Force 32GB DDR4,RAM,7565.26,2,15,12860.94,Credit Card,Completed,Miguel Torres
+ORD-01023,2025-12-03,Edward Curry,Mandaluyong,ASUS ROG Swift PG279QM,Monitor,32881.47,2,0,65762.94,Installment,Completed,Jose Dela Cruz
+ORD-01024,2025-03-24,David Montes,Manila,NZXT Kraken Z73,CPU Cooler,8621.85,1,0,8621.85,Debit Card,Completed,Miguel Torres
+ORD-01025,2026-01-14,Colleen Freeman,Bacoor,TeamGroup T-Force 32GB DDR4,RAM,7108.25,2,0,14216.5,Cash,Completed,Jenny Castro
+ORD-01026,2025-05-10,Connie Vazquez,Pasig,Corsair 4000D Airflow,PC Case,5801.24,3,20,13922.98,GCash,Completed,Ana Bautista
+ORD-01027,2024-12-17,Katie Diaz,Makati,Razer BlackShark V2 Pro,Gaming Headset,8305.34,1,15,7059.54,Cash,Completed,Grace Villanueva
+ORD-01028,2025-11-09,Ashley Kennedy,Cebu City,MSI PRO B660M,Motherboard,8247.76,1,10,7422.98,Debit Card,Shipped,Maria Santos
+ORD-01029,2025-07-25,Erin Fletcher,Dasmarinas,ASUS TUF B760M,Motherboard,9463.83,2,0,18927.66,GCash,Completed,Ramon Flores
+ORD-01030,2024-11-21,Joseph Nelson,Manila,Seagate IronWolf 8TB,HDD,10349.04,1,20,8279.23,GCash,Completed,Jenny Castro
+ORD-01031,2024-09-22,Jeffrey Ford,Pasig,Logitech G535,Gaming Headset,5090.54,2,10,9162.97,GCash,Pending,Grace Villanueva
+ORD-01032,2026-02-17,Rhonda Elliott,Davao City,Fractal Design Torrent,PC Case,9829.01,3,20,23589.62,Installment,Pending,Carlos Reyes
+ORD-01033,2025-06-27,Keith Miller MD,Antipolo,Razer BlackWidow V4 Pro,Gaming Keyboard,7488.57,1,15,6365.28,Debit Card,Completed,Maria Santos
+ORD-01034,2026-01-20,Brianna Johnson,Davao City,Seasonic Focus GX 750W,Power Supply,6348.56,2,0,12697.12,Maya,Completed,Ramon Flores
+ORD-01035,2024-10-27,Kathleen Sharp,Mandaluyong,SteelSeries Apex Pro,Gaming Keyboard,7941.92,3,0,23825.76,Installment,Completed,Ramon Flores
+ORD-01036,2025-09-21,Austin Evans,Quezon City,SteelSeries Rival 650,Gaming Mouse,3799.46,3,0,11398.38,Installment,Completed,Liza Aquino
+ORD-01037,2025-01-01,Terri Jones,Antipolo,be quiet! Dark Rock Pro 4,CPU Cooler,4605.5,2,5,8750.45,Debit Card,Completed,Maria Santos
+ORD-01038,2025-03-22,Elijah Johnson,Taguig,SteelSeries Apex Pro,Gaming Keyboard,8573.19,3,0,25719.57,GCash,Completed,Carlos Reyes
+ORD-01039,2026-01-26,Thomas Miller,Bacoor,Corsair H150i Elite Capellix,CPU Cooler,8767.93,3,0,26303.79,Maya,Pending,Jenny Castro
+ORD-01040,2025-11-05,Brianna Parker,Imus,DeepCool AK620,CPU Cooler,3369.08,2,5,6401.25,Debit Card,Completed,Miguel Torres
+ORD-01041,2024-06-03,Kaylee Skinner,Taguig,G.Skill Trident Z 16GB DDR4,RAM,4736.91,2,20,7579.06,Credit Card,Completed,Grace Villanueva
+ORD-01042,2024-07-06,Brianna Delgado,Taguig,AMD Ryzen 7 7700X,CPU,19229.6,1,10,17306.64,Debit Card,Completed,Maria Santos
+ORD-01043,2025-01-13,Brittany Conner DDS,Imus,Phanteks Eclipse P500A,PC Case,8039.43,2,0,16078.86,Cash,Pending,Carlos Reyes
+ORD-01044,2025-02-05,Jeremy Clarke,Taguig,NVIDIA RTX 4060,GPU,20984.73,1,20,16787.78,GCash,Completed,Maria Santos
+ORD-01045,2024-10-29,Bryan Dickerson,Mandaluyong,Seasonic Focus GX 750W,Power Supply,6481.1,3,5,18471.13,Cash,Shipped,Miguel Torres
+ORD-01046,2026-02-03,Kendra Hernandez,Makati,WD Blue 2TB,HDD,2748.65,1,15,2336.35,Installment,Refunded,Maria Santos
+ORD-01047,2025-12-24,Aaron Simmons,Dasmarinas,Thermaltake Toughpower 850W,Power Supply,5716.12,2,0,11432.24,Debit Card,Completed,Jenny Castro
+ORD-01048,2026-04-13,Deborah Ortiz,Makati,Corsair Dark Core RGB Pro,Gaming Mouse,3240.95,3,10,8750.57,Cash,Shipped,Grace Villanueva
+ORD-01049,2025-12-05,Carol Wright,Davao City,WD Red Plus 4TB,HDD,5353.48,1,0,5353.48,GCash,Completed,Carlos Reyes
+ORD-01050,2025-09-13,Dennis Wells,Dasmarinas,Razer DeathAdder V3 Pro,Gaming Mouse,5178.49,1,5,4919.57,Maya,Pending,Ramon Flores
+ORD-01051,2024-09-08,Jesse Hall,Mandaluyong,HyperX Cloud Alpha Wireless,Gaming Headset,6850.46,2,20,10960.74,Debit Card,Completed,Carlos Reyes
+ORD-01052,2025-04-04,Gail Caldwell,Mandaluyong,NVIDIA RTX 4080,GPU,70548.55,3,15,179898.8,Debit Card,Completed,Carlos Reyes
+ORD-01053,2025-11-10,Gina Roy,Las Pinas,Logitech G535,Gaming Headset,5188.92,1,0,5188.92,Debit Card,Pending,Carlos Reyes
+ORD-01054,2026-02-15,Timothy Knox,Las Pinas,Seagate Barracuda 4TB,HDD,3861.6,3,5,11005.56,Debit Card,Refunded,Grace Villanueva
+ORD-01055,2025-08-17,Jennifer Massey,Caloocan,BenQ MOBIUZ EX2710Q,Monitor,17597.66,1,5,16717.78,Cash,Completed,Grace Villanueva
+ORD-01056,2024-06-07,Jordan Murray,Antipolo,Corsair TC100 Relaxed,Gaming Chair,7878.29,1,10,7090.46,Credit Card,Completed,Paolo Mendoza
+ORD-01057,2024-07-02,Martin Williams,Antipolo,NVIDIA RTX 4070 Ti,GPU,48776.92,2,5,92676.15,Bank Transfer,Completed,Liza Aquino
+ORD-01058,2026-02-22,Justin Johnson,Pasig,Corsair 4000D Airflow,PC Case,5718.73,2,15,9721.84,Debit Card,Completed,Ana Bautista
+ORD-01059,2026-04-17,Lori Thomas,Las Pinas,be quiet! Dark Rock Pro 4,CPU Cooler,4671.67,3,0,14015.01,Installment,Cancelled,Jenny Castro
+ORD-01060,2025-08-27,Jennifer Pitts,Dasmarinas,Kingston Fury 64GB DDR5,RAM,16935.19,2,5,32176.86,Bank Transfer,Shipped,Liza Aquino
+ORD-01061,2025-03-28,Emily King,Bacoor,SteelSeries Apex Pro,Gaming Keyboard,8559.71,1,10,7703.74,Bank Transfer,Completed,Maria Santos
+ORD-01062,2024-12-05,John Ramirez,Quezon City,Call of Duty MW3,PC Game,2714.22,2,0,5428.44,Installment,Pending,Ramon Flores
+ORD-01063,2024-12-28,Cathy Davis,Pasig,Fractal Design Torrent,PC Case,8866.87,3,0,26600.61,Credit Card,Refunded,Liza Aquino
+ORD-01064,2026-02-13,Elijah Harrison,Pasig,Elden Ring,PC Game,2147.66,5,0,10738.3,Debit Card,Shipped,Maria Santos
+ORD-01065,2026-01-27,Lisa Aguilar,Pasig,"Samsung Odyssey G7 27""",Monitor,21298.27,1,5,20233.36,Installment,Completed,Liza Aquino
+ORD-01066,2025-07-06,Keith Moore,Las Pinas,Keychron Q1 Pro,Gaming Keyboard,9056.87,3,0,27170.61,Bank Transfer,Cancelled,Paolo Mendoza
+ORD-01067,2025-08-28,Bradley Ross,Las Pinas,LG 27GN950-B 4K 144Hz,Monitor,29566.9,2,20,47307.04,Installment,Completed,Maria Santos
+ORD-01068,2024-10-09,Richard Roberts,Caloocan,AMD RX 7800 XT,GPU,29160.55,1,20,23328.44,GCash,Pending,Jose Dela Cruz
+ORD-01069,2026-03-10,Victoria Short,Bacoor,Cyberpunk 2077,PC Game,1945.13,3,0,5835.39,Debit Card,Shipped,Paolo Mendoza
+ORD-01070,2025-06-24,Ana Clark,Quezon City,Lian Li O11 Dynamic EVO,PC Case,8271.73,2,0,16543.46,Installment,Shipped,Ana Bautista
+ORD-01071,2025-12-29,Patricia Parks,Mandaluyong,Corsair 4000D Airflow,PC Case,6392.3,1,0,6392.3,Credit Card,Shipped,Miguel Torres
+ORD-01072,2024-07-03,Adam Thompson,Pasig,be quiet! Dark Rock Pro 4,CPU Cooler,4332.53,2,15,7365.3,Bank Transfer,Shipped,Ana Bautista
+ORD-01073,2025-09-12,Michael Hansen,Taguig,Crucial 16GB DDR4,RAM,3546.4,1,0,3546.4,Debit Card,Shipped,Jenny Castro
+ORD-01074,2026-03-21,James Woods,Imus,HyperX Cloud Alpha Wireless,Gaming Headset,7484.34,2,0,14968.68,GCash,Completed,Paolo Mendoza
+ORD-01075,2025-06-25,Michelle Williams,Manila,NVIDIA RTX 4090,GPU,90067.1,2,20,144107.36,Debit Card,Completed,Carlos Reyes
+ORD-01076,2025-11-27,Paul Martin,Imus,Elden Ring,PC Game,2387.83,1,15,2029.66,Bank Transfer,Refunded,Paolo Mendoza
+ORD-01077,2025-11-07,Patrick Garcia,Makati,Kingston KC3000 1TB,SSD,5556.65,3,15,14169.46,Bank Transfer,Pending,Liza Aquino
+ORD-01078,2024-10-02,Nathan Hogan,Cebu City,Herman Miller Embody,Gaming Chair,80850.75,2,10,145531.35,Bank Transfer,Pending,Ramon Flores
+ORD-01079,2024-06-28,Valerie Baldwin,Mandaluyong,NZXT H510 Flow,PC Case,5957.25,3,20,14297.4,Bank Transfer,Pending,Liza Aquino
+ORD-01080,2024-10-11,Brianna Butler,Pasig,Corsair TC100 Relaxed,Gaming Chair,8530.48,2,0,17060.96,Debit Card,Completed,Jose Dela Cruz
+ORD-01081,2025-01-06,Dr. Justin Fox,Caloocan,DeepCool AK620,CPU Cooler,3474.06,1,10,3126.65,Credit Card,Pending,Jose Dela Cruz
+ORD-01082,2025-02-11,Amanda Farmer,Las Pinas,Intel Core i9-14900K,CPU,37924.18,3,10,102395.29,Installment,Completed,Miguel Torres
+ORD-01083,2025-03-01,Jessica Patton,Pasig,Corsair Dark Core RGB Pro,Gaming Mouse,3294.13,1,15,2800.01,Credit Card,Completed,Paolo Mendoza
+ORD-01084,2026-01-02,Jordan Yu,Antipolo,Seagate Barracuda 4TB,HDD,3828.64,3,0,11485.92,Bank Transfer,Completed,Carlos Reyes
+ORD-01085,2026-03-18,Jonathan Peters,Paranaque,Fractal Design Torrent,PC Case,9876.98,3,10,26667.85,Bank Transfer,Pending,Paolo Mendoza
+ORD-01086,2026-03-11,Amanda David,Las Pinas,HyperX Cloud Alpha Wireless,Gaming Headset,6895.53,2,0,13791.06,Bank Transfer,Pending,Grace Villanueva
+ORD-01087,2025-10-04,Amanda Griffith,Pasig,Elden Ring,PC Game,2325.74,5,15,9884.4,Cash,Completed,Grace Villanueva
+ORD-01088,2025-08-08,Kayla Montes,Taguig,Gigabyte B650 AORUS,Motherboard,14254.05,1,15,12115.94,GCash,Completed,Maria Santos
+ORD-01089,2025-12-06,David Williams,Pasig,AMD Ryzen 9 7950X,CPU,41164.5,2,0,82329.0,Bank Transfer,Completed,Paolo Mendoza
+ORD-01090,2024-11-26,Edwin Weeks,Mandaluyong,Thermaltake Toughpower 850W,Power Supply,6203.07,2,20,9924.91,Bank Transfer,Completed,Ramon Flores
+ORD-01091,2025-12-13,Tyler Tucker,Caloocan,Corsair 4000D Airflow,PC Case,6358.55,2,20,10173.68,Maya,Completed,Jenny Castro
+ORD-01092,2024-05-19,Diana Wilson,Quezon City,Corsair Dark Core RGB Pro,Gaming Mouse,2908.22,3,10,7852.19,Bank Transfer,Cancelled,Ana Bautista
+ORD-01093,2024-10-08,Amber Cooper,Quezon City,Corsair 4000D Airflow,PC Case,5729.35,1,10,5156.42,Cash,Completed,Ramon Flores
+ORD-01094,2025-12-28,Julia Bright,Quezon City,NVIDIA RTX 4090,GPU,90489.41,2,0,180978.82,Credit Card,Completed,Miguel Torres
+ORD-01095,2024-07-14,Amy Hunt,Imus,Toshiba P300 6TB,HDD,6461.63,1,20,5169.3,Cash,Completed,Ramon Flores
+ORD-01096,2025-09-29,Linda Hudson,Mandaluyong,Intel Core i5-14600K,CPU,17333.74,1,0,17333.74,GCash,Shipped,Maria Santos
+ORD-01097,2025-04-10,John Robinson,Makati,Corsair H150i Elite Capellix,CPU Cooler,7681.08,1,5,7297.03,Cash,Completed,Jenny Castro
+ORD-01098,2025-05-24,Richard Moss,Antipolo,Herman Miller Embody,Gaming Chair,90712.2,2,20,145139.52,Maya,Shipped,Jose Dela Cruz
+ORD-01099,2024-08-22,Holly Kane,Bacoor,NZXT Kraken Z73,CPU Cooler,9578.27,3,5,27298.07,Credit Card,Completed,Maria Santos
+ORD-01100,2025-03-06,Lydia Rivers,Taguig,Corsair K100 RGB,Gaming Keyboard,9971.92,2,5,18946.65,Credit Card,Completed,Paolo Mendoza
+ORD-01101,2025-04-02,Kathryn Harper,Las Pinas,AMD Ryzen 5 7600X,CPU,15169.09,3,0,45507.27,Maya,Pending,Carlos Reyes
+ORD-01102,2024-11-28,Karen Smith,Davao City,ASUS ROG Swift PG279QM,Monitor,33093.01,1,15,28129.06,Cash,Pending,Paolo Mendoza
+ORD-01103,2025-08-22,Melissa Johnson,Caloocan,LG 27GN950-B 4K 144Hz,Monitor,30620.63,3,0,91861.89,GCash,Shipped,Maria Santos
+ORD-01104,2025-04-26,Joel Crane,Davao City,FIFA 24,PC Game,2149.32,1,0,2149.32,Installment,Shipped,Grace Villanueva
+ORD-01105,2024-10-12,Kimberly Rich,Manila,Lian Li O11 Dynamic EVO,PC Case,9103.82,3,0,27311.46,Debit Card,Completed,Carlos Reyes
+ORD-01106,2026-04-21,Ryan Taylor,Taguig,WD Red Plus 4TB,HDD,4885.38,1,20,3908.3,Credit Card,Completed,Maria Santos
+ORD-01107,2024-10-13,Brittany Le,Imus,NVIDIA RTX 4090,GPU,92814.02,2,0,185628.04,GCash,Completed,Jose Dela Cruz
+ORD-01108,2024-10-06,Daniel Thompson,Cebu City,Kingston KC3000 1TB,SSD,5784.85,1,10,5206.36,GCash,Refunded,Carlos Reyes
+ORD-01109,2025-09-06,Mary Lloyd DVM,Makati,Kingston KC3000 1TB,SSD,5306.46,1,5,5041.14,Debit Card,Cancelled,Maria Santos
+ORD-01110,2025-01-25,Mark Browning,Caloocan,Intel Core i7-14700K,CPU,21690.76,3,10,58565.05,Installment,Completed,Paolo Mendoza
+ORD-01111,2025-09-26,Nancy Smith,Quezon City,Corsair RM1000x 1000W,Power Supply,9408.73,2,5,17876.59,Debit Card,Pending,Carlos Reyes
+ORD-01112,2026-01-27,Michael Graham,Antipolo,EVGA SuperNOVA 850W,Power Supply,7609.42,1,0,7609.42,Bank Transfer,Pending,Maria Santos
+ORD-01113,2024-09-19,Carlos Simpson,Mandaluyong,MSI PRO B660M,Motherboard,7857.99,1,0,7857.99,GCash,Pending,Paolo Mendoza
+ORD-01114,2025-10-20,Sean Davis,Taguig,MSI MEG Z790 ACE,Motherboard,28167.88,1,20,22534.3,Cash,Completed,Jenny Castro
+ORD-01115,2024-12-21,Laura Harris,Cebu City,Intel Core i9-14900K,CPU,37516.38,3,0,112549.14,GCash,Pending,Carlos Reyes
+ORD-01116,2026-04-16,Nancy Gregory,Pasig,Corsair TC100 Relaxed,Gaming Chair,7927.96,2,20,12684.74,Installment,Pending,Ana Bautista
+ORD-01117,2025-01-16,Ronald Kent,Quezon City,BenQ MOBIUZ EX2710Q,Monitor,15875.15,1,15,13493.88,Credit Card,Completed,Maria Santos
+ORD-01118,2025-04-08,Candice Black,Paranaque,Corsair RM1000x 1000W,Power Supply,10208.46,3,10,27562.84,Debit Card,Refunded,Ana Bautista
+ORD-01119,2025-04-22,Beth Robinson,Dasmarinas,BenQ MOBIUZ EX2710Q,Monitor,17497.8,2,15,29746.26,Credit Card,Cancelled,Jenny Castro
+ORD-01120,2025-11-01,Christine Walls,Antipolo,WD Black SN850X 1TB,SSD,6296.05,2,0,12592.1,Credit Card,Completed,Carlos Reyes
+ORD-01121,2024-06-29,Derek Kelly,Paranaque,DXRacer Formula Series,Gaming Chair,12563.6,1,10,11307.24,GCash,Completed,Jose Dela Cruz
+ORD-01122,2025-08-30,Cory Simmons,Caloocan,Thermaltake Toughpower 850W,Power Supply,6505.74,3,5,18541.36,GCash,Shipped,Maria Santos
+ORD-01123,2025-08-04,Derek Jones,Pasig,Noctua NH-D15,CPU Cooler,5961.37,3,5,16989.9,Installment,Pending,Ramon Flores
+ORD-01124,2025-01-24,Mark Collins,Bacoor,HyperX Cloud Alpha Wireless,Gaming Headset,7025.86,1,20,5620.69,GCash,Shipped,Maria Santos
+ORD-01125,2026-02-18,Ryan Evans,Manila,Fractal Design Torrent,PC Case,9813.93,2,0,19627.86,Installment,Completed,Miguel Torres
+ORD-01126,2025-07-21,Kimberly Cole,Bacoor,The Witcher 3 GOTY,PC Game,1468.09,5,15,6239.38,Maya,Completed,Ana Bautista
+ORD-01127,2024-11-03,Christina Bryan,Davao City,Fractal Design Torrent,PC Case,8599.67,2,15,14619.44,GCash,Shipped,Ana Bautista
+ORD-01128,2024-06-23,Sharon Reyes,Cebu City,Logitech G535,Gaming Headset,4833.21,2,10,8699.78,Cash,Completed,Ana Bautista
+ORD-01129,2026-02-07,Tara Guerrero,Antipolo,Starfield,PC Game,2627.07,5,10,11821.81,Maya,Completed,Maria Santos
+ORD-01130,2026-04-24,Caitlin Butler,Makati,Kingston Fury 64GB DDR5,RAM,17440.55,1,10,15696.49,Maya,Shipped,Carlos Reyes
+ORD-01131,2024-08-09,Rodney Jones,Manila,HyperX Pulsefire Haste 2,Gaming Mouse,2918.07,3,10,7878.79,Debit Card,Cancelled,Carlos Reyes
+ORD-01132,2025-12-15,Mrs. Sarah Grant,Caloocan,Razer BlackShark V2 Pro,Gaming Headset,8626.5,2,0,17253.0,Debit Card,Completed,Jenny Castro
+ORD-01133,2025-04-19,Amanda Dean,Paranaque,Seagate IronWolf 8TB,HDD,10106.61,3,0,30319.83,Debit Card,Completed,Paolo Mendoza
+ORD-01134,2026-04-28,Andrew Ellis,Antipolo,Fractal Design Torrent,PC Case,8556.97,1,0,8556.97,Installment,Completed,Carlos Reyes
+ORD-01135,2025-11-22,Jonathan Lewis,Davao City,Razer DeathAdder V3 Pro,Gaming Mouse,5264.23,2,0,10528.46,Maya,Cancelled,Liza Aquino
+ORD-01136,2025-05-10,John Mcbride,Imus,Samsung 990 Pro 2TB,SSD,9395.09,1,0,9395.09,GCash,Completed,Grace Villanueva
+ORD-01137,2024-09-18,Brett Rogers,Pasig,Razer BlackWidow V4 Pro,Gaming Keyboard,8070.57,1,0,8070.57,Installment,Completed,Carlos Reyes
+ORD-01138,2025-12-09,Jenna Fuller,Antipolo,Razer BlackShark V2 Pro,Gaming Headset,8737.59,1,0,8737.59,Debit Card,Shipped,Maria Santos
+ORD-01139,2024-09-17,Peter Lloyd,Taguig,Call of Duty MW3,PC Game,2903.15,1,0,2903.15,Credit Card,Cancelled,Maria Santos
+ORD-01140,2024-06-20,Lindsay Gonzales,Dasmarinas,Logitech G915 TKL,Gaming Keyboard,8633.7,2,0,17267.4,Debit Card,Completed,Maria Santos
+ORD-01141,2026-01-24,Kaitlyn Osborne,Taguig,NVIDIA RTX 4060,GPU,19167.37,1,0,19167.37,GCash,Shipped,Grace Villanueva
+ORD-01142,2024-06-08,Jane Powell,Manila,SteelSeries Apex Pro,Gaming Keyboard,7879.73,3,20,18911.35,Debit Card,Pending,Ramon Flores
+ORD-01143,2026-01-21,Douglas Ward,Dasmarinas,Corsair 4000D Airflow,PC Case,6491.94,3,0,19475.82,Installment,Completed,Carlos Reyes
+ORD-01144,2025-04-13,Wayne Wilson,Antipolo,Phanteks Eclipse P500A,PC Case,7494.22,1,0,7494.22,Bank Transfer,Completed,Maria Santos
+ORD-01145,2025-08-06,Matthew Cooper,Pasig,"Samsung Odyssey G7 27""",Monitor,23884.42,1,15,20301.76,Debit Card,Completed,Jenny Castro
+ORD-01146,2025-02-11,Keith Gonzalez,Manila,HyperX Pulsefire Haste 2,Gaming Mouse,2846.74,1,0,2846.74,Maya,Shipped,Miguel Torres
+ORD-01147,2025-06-08,Keith Morrison,Antipolo,"Dell S2722DGM 27""",Monitor,14377.56,3,20,34506.14,Cash,Completed,Jose Dela Cruz
+ORD-01148,2024-08-26,Michelle Todd,Manila,TeamGroup T-Force 32GB DDR4,RAM,6974.11,2,0,13948.22,Cash,Completed,Grace Villanueva
+ORD-01149,2026-02-02,Laura Rivers,Las Pinas,Elden Ring,PC Game,2108.91,5,20,8435.64,GCash,Shipped,Ramon Flores
+ORD-01150,2025-11-27,Mark Molina,Pasig,WD Blue 2TB,HDD,3070.13,3,0,9210.39,Maya,Shipped,Jenny Castro
+ORD-01151,2025-05-23,Amber Hicks,Pasig,Corsair Dark Core RGB Pro,Gaming Mouse,3119.89,2,20,4991.82,Cash,Pending,Miguel Torres
+ORD-01152,2024-06-21,Blake Wallace,Mandaluyong,Seasonic Focus GX 750W,Power Supply,6333.22,2,20,10133.15,Maya,Cancelled,Carlos Reyes
+ORD-01153,2025-08-10,Michael Roberts,Mandaluyong,GTA V Premium,PC Game,1264.78,4,10,4553.21,Bank Transfer,Completed,Liza Aquino
+ORD-01154,2025-02-17,Roger Freeman,Pasig,SteelSeries Apex Pro,Gaming Keyboard,7846.38,1,20,6277.1,GCash,Refunded,Maria Santos
+ORD-01155,2024-08-28,Craig Hughes,Dasmarinas,Seagate Barracuda 4TB,HDD,4132.81,1,0,4132.81,Cash,Completed,Liza Aquino
+ORD-01156,2024-07-23,Michele Salinas,Makati,Intel Core i9-14900K,CPU,34295.4,2,0,68590.8,Bank Transfer,Completed,Jose Dela Cruz
+ORD-01157,2025-10-24,Andrew Saunders,Makati,Seagate IronWolf 8TB,HDD,9375.5,1,0,9375.5,GCash,Completed,Carlos Reyes
+ORD-01158,2025-10-26,Michael Nguyen,Makati,SteelSeries Arctis Nova Pro,Gaming Headset,12082.06,1,0,12082.06,Debit Card,Cancelled,Ana Bautista
+ORD-01159,2025-06-22,Brittany Mercer,Paranaque,Toshiba P300 6TB,HDD,6819.39,3,20,16366.54,Debit Card,Refunded,Maria Santos
+ORD-01160,2025-06-24,Richard Johnson,Caloocan,NVIDIA RTX 4080,GPU,70356.55,1,20,56285.24,Debit Card,Completed,Liza Aquino
+ORD-01161,2024-09-10,Katrina Velasquez,Imus,Seagate IronWolf 8TB,HDD,9637.09,3,0,28911.27,Cash,Cancelled,Grace Villanueva
+ORD-01162,2024-05-26,Ronald Francis,Dasmarinas,MSI PRO B660M,Motherboard,7455.96,1,0,7455.96,Installment,Completed,Miguel Torres
+ORD-01163,2024-08-09,Alex Johnston,Quezon City,SteelSeries Arctis Nova Pro,Gaming Headset,12932.7,3,5,36858.19,Installment,Completed,Jenny Castro
+ORD-01164,2026-01-29,Ronald English,Dasmarinas,Corsair K100 RGB,Gaming Keyboard,9117.44,3,5,25984.7,Installment,Shipped,Paolo Mendoza
+ORD-01165,2024-10-04,Jennifer Reyes,Caloocan,WD Red Plus 4TB,HDD,5139.17,1,0,5139.17,Bank Transfer,Shipped,Jenny Castro
+ORD-01166,2025-04-16,Debra Stewart,Imus,Corsair Dark Core RGB Pro,Gaming Mouse,3063.19,3,5,8730.09,Cash,Pending,Carlos Reyes
+ORD-01167,2025-07-18,Amber Henry,Davao City,MSI MEG Z790 ACE,Motherboard,30358.52,2,20,48573.63,Credit Card,Completed,Ramon Flores
+ORD-01168,2025-06-20,Amy Flores,Cebu City,Corsair TC100 Relaxed,Gaming Chair,8285.64,2,0,16571.28,Installment,Pending,Maria Santos
+ORD-01169,2024-07-03,Brenda Gilmore,Caloocan,Kingston KC3000 1TB,SSD,5653.03,1,10,5087.73,Cash,Completed,Liza Aquino
+ORD-01170,2026-02-16,Levi Austin,Pasig,be quiet! Dark Power 12 1000W,Power Supply,11221.46,2,0,22442.92,Credit Card,Shipped,Ramon Flores
+ORD-01171,2024-09-05,Rachel Valentine,Paranaque,Intel Core i7-14700K,CPU,22357.57,2,15,38007.87,GCash,Completed,Miguel Torres
+ORD-01172,2024-07-22,Penny Ramirez,Paranaque,HyperX Cloud Alpha Wireless,Gaming Headset,7188.43,3,0,21565.29,Maya,Shipped,Maria Santos
+ORD-01173,2025-02-28,Amanda Chapman,Dasmarinas,NVIDIA RTX 4090,GPU,90363.2,3,0,271089.6,Credit Card,Completed,Miguel Torres
+ORD-01174,2025-01-05,Sara Olsen,Imus,Seagate FireCuda 530 4TB,SSD,17614.73,3,0,52844.19,Bank Transfer,Refunded,Paolo Mendoza
+ORD-01175,2025-05-05,Brian Martin,Imus,Herman Miller Embody,Gaming Chair,80858.81,2,0,161717.62,Debit Card,Shipped,Ramon Flores
+ORD-01176,2024-07-07,Sheila Benjamin,Imus,HyperX Cloud Alpha Wireless,Gaming Headset,7445.7,1,5,7073.41,Maya,Pending,Ramon Flores
+ORD-01177,2025-02-27,Julie Velazquez,Antipolo,MSI MEG Z790 ACE,Motherboard,29638.01,1,5,28156.11,Installment,Completed,Paolo Mendoza
+ORD-01178,2024-06-14,Danielle Brown,Pasig,SteelSeries Apex Pro,Gaming Keyboard,8467.01,2,0,16934.02,Installment,Shipped,Ana Bautista
+ORD-01179,2025-01-19,Alyssa Murphy,Pasig,be quiet! Dark Power 12 1000W,Power Supply,10795.81,2,20,17273.3,Maya,Pending,Grace Villanueva
+ORD-01180,2025-08-21,Brian Campbell,Dasmarinas,SteelSeries Arctis Nova Pro,Gaming Headset,11950.03,3,0,35850.09,Installment,Completed,Liza Aquino
+ORD-01181,2025-06-08,Nicholas Hernandez,Imus,WD Blue 2TB,HDD,2836.04,3,20,6806.5,Bank Transfer,Completed,Paolo Mendoza
+ORD-01182,2025-01-22,Shirley Cunningham,Cebu City,Seagate FireCuda 530 4TB,SSD,18684.78,3,20,44843.47,Maya,Completed,Liza Aquino
+ORD-01183,2026-01-10,Emily Cervantes,Taguig,BenQ MOBIUZ EX2710Q,Monitor,17393.01,3,20,41743.22,Maya,Completed,Ramon Flores
+ORD-01184,2025-10-29,Daniel Aguirre,Mandaluyong,AMD RX 7800 XT,GPU,28223.02,2,0,56446.04,Bank Transfer,Completed,Miguel Torres
+ORD-01185,2026-03-24,Manuel Goodman,Bacoor,NVIDIA RTX 4080,GPU,62767.05,3,0,188301.15,Cash,Completed,Jenny Castro
+ORD-01186,2025-10-23,Michael Taylor,Makati,Intel Core i7-14700K,CPU,21556.7,2,0,43113.4,Bank Transfer,Completed,Paolo Mendoza
+ORD-01187,2025-03-23,Joseph Sims,Las Pinas,AMD RX 7900 XTX,GPU,52723.99,3,0,158171.97,Debit Card,Completed,Ramon Flores
+ORD-01188,2024-08-16,Marie Gordon,Taguig,Corsair Vengeance 32GB DDR5,RAM,8239.65,2,5,15655.33,Installment,Shipped,Ana Bautista
+ORD-01189,2024-12-09,Jeffery Yates,Antipolo,G.Skill Trident Z 16GB DDR4,RAM,4484.09,3,15,11434.43,Cash,Completed,Miguel Torres
+ORD-01190,2025-01-16,Lisa Russell,Manila,"Samsung Odyssey G7 27""",Monitor,22558.17,3,5,64290.78,Maya,Completed,Jenny Castro
+ORD-01191,2024-11-22,Mrs. Wanda Hill,Antipolo,AMD RX 7900 XTX,GPU,57240.0,1,10,51516.0,Debit Card,Completed,Jenny Castro
+ORD-01192,2026-02-05,Lori Greene,Paranaque,Phanteks Eclipse P500A,PC Case,7168.97,1,0,7168.97,Debit Card,Pending,Liza Aquino
+ORD-01193,2025-11-08,Alan Wade,Paranaque,SteelSeries Rival 650,Gaming Mouse,3530.32,1,5,3353.8,Cash,Completed,Ramon Flores
+ORD-01194,2025-04-06,Lindsay Smith,Taguig,Corsair 4000D Airflow,PC Case,6519.75,1,15,5541.79,Bank Transfer,Pending,Carlos Reyes
+ORD-01195,2026-02-14,Edward Brown,Paranaque,MSI MEG Z790 ACE,Motherboard,27749.86,3,10,74924.62,GCash,Completed,Ana Bautista
+ORD-01196,2024-11-09,Danielle Glass,Quezon City,Corsair TC100 Relaxed,Gaming Chair,8093.53,3,0,24280.59,Installment,Refunded,Maria Santos
+ORD-01197,2026-01-09,Johnny Greer,Manila,Corsair H150i Elite Capellix,CPU Cooler,8092.12,1,0,8092.12,Debit Card,Completed,Carlos Reyes
+ORD-01198,2024-06-13,Sydney Parsons,Bacoor,NVIDIA RTX 4060,GPU,21083.46,3,5,60087.86,Debit Card,Completed,Ana Bautista
+ORD-01199,2026-01-01,Philip Rice,Pasig,Corsair RM1000x 1000W,Power Supply,9040.3,1,15,7684.25,Bank Transfer,Cancelled,Jenny Castro
+ORD-01200,2025-09-01,Angela Moore,Mandaluyong,Corsair 4000D Airflow,PC Case,5761.41,3,15,14691.6,Maya,Completed,Jenny Castro
